@@ -1,0 +1,8 @@
+# Tareas 041 · Ensayo público en Oracle Cloud Always Free
+
+- [x] T001 Regla de migraciones compatibles en `AGENTS.md` y verificación previa (`DROP`, `RENAME`, `ALTER ... TYPE`) en `scripts/desplegar.mjs`, con prueba en `tests/integration/piloto-041.test.mjs`. FR-01. AC-09. [Desplegar](../../scripts/desplegar.mjs)
+- [x] T002 Scripts locales de respaldo y vigilancia: `scripts/traer-respaldos-oracle.ps1` y `scripts/vigilar-oracle.mjs` con prueba local en `tests/integration/piloto-041.test.mjs`. FR-04, FR-05. AC-06, AC-07. [Vigilar Oracle](../../scripts/vigilar-oracle.mjs)
+- [ ] T003 Endurecer VM de Oracle Cloud (Ubuntu 24.04 aarch64, SSH solo llave, `fail2ban`, `iptables`, swap 2 GB, Docker oficial) y copiar proyecto a `/opt/qatu`. FR-02. AC-05. [Guía Oracle](../../sdd/operacion/despliegue-oracle.md)
+- [ ] T004 Configurar `/opt/qatu/.env.produccion` y `Caddyfile.produccion`, validar `comprobar-publicacion.mjs --consultar-base`, desplegar con `desplegar.mjs`, ejecutar `preparar-produccion.mjs`, `crear-admin.mjs` interactivo con Luis y `sembrar-ensayo-publico.mjs`. FR-03. AC-01, AC-02, AC-03, AC-08. [Comprobador](../../scripts/comprobar-publicacion.mjs)
+- [ ] T005 Configurar respaldo diario cifrado en VM + traslado con `traer-respaldos-oracle.ps1` + restauración local y vigilancia con `vigilar-oracle.mjs`. FR-04, FR-05. AC-06, AC-07. [Traer respaldos](../../scripts/traer-respaldos-oracle.ps1)
+- [ ] T006 Pruebas en sitio público (`ensayo-docker.mjs --conservar`, flujo web y APK firmado con `firmar-apk.ps1`, 10 compras, revisión TLS, puertos, `cerrar-ensayo-publico.mjs`), actualizar `despliegue-oracle.md` y escribir `planes/041-resultado.md`. FR-06. AC-04, AC-08, AC-10. [Resultado 041](../../planes/041-resultado.md)

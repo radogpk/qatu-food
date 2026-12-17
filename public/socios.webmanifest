@@ -1,0 +1,17 @@
+{
+  "id": "/gestion",
+  "name": "Qatu Food Socios",
+  "short_name": "Socios",
+  "lang": "es-PE",
+  "description": "Pedidos, carta, pausa y ventas del día de tu local en Qatu Food.",
+  "start_url": "/gestion",
+  "scope": "/gestion",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#faf5ec",
+  "theme_color": "#1d1b2f",
+  "icons": [
+    { "src": "/marca/qatu-socios-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/marca/qatu-socios-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

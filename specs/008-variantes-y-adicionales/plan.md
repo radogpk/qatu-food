@@ -1,0 +1,7 @@
+# Plan técnico de variantes y adicionales
+
+La migración `db/migrations/013-variantes-de-carta.sql` añade `option_groups jsonb NOT NULL DEFAULT '[]'::jsonb` a `products` y agrega `line_key text` y `selected_options jsonb NOT NULL DEFAULT '[]'::jsonb` a `order_items`, sustituyendo la clave primaria `(order_id, product_id)` por `(order_id, line_key)` para admitir distintas configuraciones del mismo plato dentro de un mismo pedido conservando la llave foránea hacia `products`.
+
+En `src/lib/variantes.ts` se centralizan la validación de grupos y opciones, la generación determinista de `lineKey`, el cálculo en céntimos del precio unitario (`precioBase + suma de recargos`) y el texto legible para pedido y cocina. `src/gestion/carta.ts` valida y persiste `gruposOpciones` bajo `versionEsperada` y `creation_attempt`. `src/compra-servidor/compras.ts` valida y congela la selección en `carts.items` y `order_items`, detecta cambios de recargo, deshabilitación de opciones o nuevas restricciones obligatorias al confirmar, y mantiene compatibilidad con llamadas simples sin `options`.
+
+En la capa de interfaz (`src/compra/variantes.tsx`, `src/compra/carta.tsx`, `src/app/gestion/carta-gestion.tsx` y `movil/lib/compra.dart`) los platos sin variantes conservan la adición directa en un clic y los platos configurables abren un selector modal accesible con actualización del precio unitario en vivo. [Especificación](spec.md) · [Escenarios](aceptacion.md)

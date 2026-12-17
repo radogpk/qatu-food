@@ -1,0 +1,18 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "AYP · plataforma local (puerto 3000)",
+      "type": "shell",
+      "command": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/servicio-local.ps1",
+      "problemMatcher": []
+    },
+    {
+      "label": "AYP · adb reverse 3000",
+      "type": "shell",
+      "command": "& \"$env:LOCALAPPDATA\Android\Sdk\platform-tools\adb.exe\" reverse tcp:3000 tcp:3000",
+      "options": { "shell": { "executable": "powershell.exe", "args": ["-NoProfile", "-Command"] } },
+      "problemMatcher": []
+    }
+  ]
+}

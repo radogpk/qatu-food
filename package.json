@@ -1,0 +1,62 @@
+{
+  "name": "qatu-food",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.5.1",
+  "engines": {
+    "node": "24.x"
+  },
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1",
+    "typecheck": "next typegen && tsc --noEmit",
+    "build": "next build",
+    "start": "next start --hostname 127.0.0.1",
+    "db:migrate": "node --env-file=.env.local scripts/db.mjs migrate",
+    "db:seed": "node --env-file=.env.local scripts/db.mjs seed",
+    "db:demo": "node --env-file=.env.local scripts/db.mjs demo",
+    "admin:crear": "node --env-file=.env.local scripts/db.mjs admin",
+    "test:integracion": "node --env-file=.env.local --test tests/integration/alta.test.mjs tests/integration/recojo.test.mjs tests/integration/gestion.test.mjs tests/integration/ensayo-delivery.test.mjs tests/integration/despacho.test.mjs tests/integration/liquidacion.test.mjs tests/integration/cobertura.test.mjs tests/integration/caja-plataforma.test.mjs tests/integration/evaluacion-corredor.test.mjs tests/integration/carta-gestion.test.mjs tests/integration/medios-pago.test.mjs tests/integration/variantes-carta.test.mjs tests/integration/horarios-pausa.test.mjs tests/integration/despacho-externo.test.mjs tests/integration/avisos.test.mjs tests/integration/administracion.test.mjs tests/integration/reclamaciones.test.mjs tests/integration/pagos-digitales.test.mjs tests/integration/cuentas-comprador.test.mjs tests/integration/reparto-distancia.test.mjs tests/integration/seguimiento-en-vivo.test.mjs tests/integration/resenas.test.mjs tests/integration/reportes.test.mjs tests/integration/cupones.test.mjs tests/integration/mensualidad.test.mjs tests/integration/ciudades.test.mjs tests/integration/proveedores.test.mjs tests/integration/publicacion.test.mjs tests/integration/portada.test.mjs tests/integration/marca.test.mjs tests/integration/promocion-envio.test.mjs tests/integration/envios.test.mjs tests/integration/modos.test.mjs tests/integration/repartidores.test.mjs tests/integration/reparto-030.test.mjs tests/integration/mapa-rutas.test.mjs tests/integration/soporte.test.mjs tests/integration/tiempos.test.mjs tests/integration/marketing.test.mjs tests/integration/saldo-lotes.test.mjs tests/integration/limites.test.mjs tests/integration/cola.test.mjs tests/integration/piloto-a1.test.mjs tests/integration/piloto.test.mjs tests/integration/piloto-037.test.mjs tests/integration/piloto-038.test.mjs tests/integration/piloto-040.test.mjs tests/integration/piloto-041.test.mjs",
+    "caja": "node --env-file=.env.local scripts/corte-negocio.mjs",
+    "telefono": "node scripts/acceso-telefono.mjs",
+    "test:carga": "node --env-file=.env.local scripts/ensayar-carga.mjs",
+    "test:navegador": "node --env-file=.env.local tests/e2e/ejecutar.mjs",
+    "test:avisos": "node --env-file=.env.local --test tests/integration/avisos.test.mjs && node --env-file=.env.local tests/e2e/ejecutar.mjs tests/e2e/avisos.test.mjs",
+    "test": "pnpm run test:integracion && pnpm run build && pnpm run test:navegador",
+    "reclamaciones:depurar": "node --env-file=.env.local scripts/depurar-reclamaciones.mjs",
+    "test:reclamaciones": "node --env-file=.env.local --test tests/integration/reclamaciones.test.mjs && node --env-file=.env.local tests/e2e/ejecutar.mjs tests/e2e/reclamaciones.test.mjs",
+    "test:pagos": "node --env-file=.env.local --test tests/integration/pagos-digitales.test.mjs && node --env-file=.env.local tests/e2e/ejecutar.mjs tests/e2e/pagos-digitales.test.mjs",
+    "test:cuentas": "node --env-file=.env.local --test tests/integration/cuentas-comprador.test.mjs && node --env-file=.env.local tests/e2e/ejecutar.mjs tests/e2e/cuentas-comprador.test.mjs",
+    "test:reparto": "node --env-file=.env.local --test tests/integration/reparto-distancia.test.mjs && node --env-file=.env.local tests/e2e/ejecutar.mjs tests/e2e/reparto-distancia.test.mjs",
+    "test:en-vivo": "node --env-file=.env.local --test tests/integration/seguimiento-en-vivo.test.mjs && node --env-file=.env.local tests/e2e/ejecutar.mjs tests/e2e/seguimiento-en-vivo.test.mjs",
+    "posiciones:depurar": "node --env-file=.env.local scripts/depurar-posiciones.mjs",
+    "test:resenas": "node --env-file=.env.local --test tests/integration/resenas.test.mjs && node --env-file=.env.local tests/e2e/ejecutar.mjs tests/e2e/resenas.test.mjs",
+    "test:reportes": "node --env-file=.env.local --test tests/integration/reportes.test.mjs && node --env-file=.env.local tests/e2e/ejecutar.mjs tests/e2e/reportes.test.mjs",
+    "test:cupones": "node --env-file=.env.local --test tests/integration/cupones.test.mjs && node --env-file=.env.local tests/e2e/ejecutar.mjs tests/e2e/cupones.test.mjs",
+    "test:mapa": "node --env-file=.env.local --test tests/integration/mapa-rutas.test.mjs && node --env-file=.env.local tests/e2e/ejecutar.mjs tests/e2e/mapa-rutas.test.mjs",
+    "test:soporte": "node --env-file=.env.local --test tests/integration/soporte.test.mjs && node --env-file=.env.local tests/e2e/ejecutar.mjs tests/e2e/soporte.test.mjs",
+    "test:tiempos": "node --env-file=.env.local --test tests/integration/tiempos.test.mjs && node --env-file=.env.local tests/e2e/ejecutar.mjs tests/e2e/tiempos.test.mjs",
+    "test:marketing": "node --env-file=.env.local --test tests/integration/marketing.test.mjs && node --env-file=.env.local tests/e2e/ejecutar.mjs tests/e2e/marketing.test.mjs"
+  },
+  "dependencies": {
+    "maplibre-gl": "^6.22.0",
+    "next": "16.5.1",
+    "pg": "8.23.1",
+    "qrcode": "1.5.4",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "sharp": "0.35.5"
+  },
+  "devDependencies": {
+    "@fontsource/barlow": "^5.3.0",
+    "@fontsource/barlow-condensed": "^5.3.0",
+    "@types/node": "26.6.3",
+    "@types/pg": "8.23.1",
+    "@types/qrcode": "1.5.6",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "axe-core": "4.14.0",
+    "playwright-core": "1.63.0",
+    "typescript": "6.0.3"
+  }
+}

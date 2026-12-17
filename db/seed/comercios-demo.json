@@ -1,0 +1,26 @@
+[
+  {
+    "id": "A", "name": "Pollería Prueba", "slug": "polleria", "domain": "polleria.test", "legalName": "Pollería Prueba S.A.C. (ficticia)", "ruc": "20000000001",
+    "design": "polleria-v1", "category": "Pollería", "cuisines": ["pollo-a-la-brasa"], "tagline": "Pollería de prueba", "coverImage": "/imagenes/pollo.jpg", "plan": "Negocio", "rateBps": 400,
+    "branch": { "id": "A1", "name": "Sede A1", "address": "Calle Prueba 100" },
+    "products": [
+      { "id": "A-P01", "name": "Combo familiar", "priceCents": 4000, "available": true, "image": "/imagenes/pollo.jpg" },
+      { "id": "A-P02", "name": "Papas", "priceCents": 800, "available": true, "image": "/imagenes/papas.jpg" }
+    ],
+    "staff": [
+      { "id": "A-D", "login": "dueno.a", "role": "dueno" },
+      { "id": "A-E", "login": "encargado.a", "role": "encargado" },
+      { "id": "A-C", "login": "cocina.a", "role": "cocina" }
+    ]
+  },
+  {
+    "id": "B", "name": "Pizzería Prueba", "slug": "pizzeria", "domain": "pizzeria.test", "legalName": "Pizzería Prueba E.I.R.L. (ficticia)", "ruc": "20000000002",
+    "design": "pizzeria-v1", "category": "Pizzería", "cuisines": ["pizza"], "tagline": "Pizzería de prueba", "coverImage": "/imagenes/pizza.jpg", "plan": "Negocio", "rateBps": 400,
+    "branch": { "id": "B1", "name": "Sede B1", "address": "Calle Prueba 200" },
+    "products": [
+      { "id": "B-P01", "name": "Pizza clásica", "priceCents": 3200, "available": true, "image": "/imagenes/pizza.jpg" },
+      { "id": "B-P02", "name": "Pizza especial", "priceCents": 4500, "available": true, "image": "/imagenes/pizza-especial.jpg" }
+    ],
+    "staff": [{ "id": "B-D", "login": "dueno.b", "role": "dueno" }]
+  }
+]

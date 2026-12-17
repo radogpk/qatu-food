@@ -23,6 +23,28 @@ Copia esta ficha para cada alta. Sustituye los campos entre corchetes y marca «
 
 ## Catálogo y operación
 
+### Dar de alta un negocio de ensayo en la instalación local
+
+Copiar el [JSON de muestra](../db/seed/comercios-demo.json) a un archivo local de trabajo, por ejemplo `.ayp-local/mi-comercio.json`. Conservar la lista exterior y dejar un solo comercio en la copia. Completar las decisiones de esta tabla y reflejarlas en ese archivo.
+
+| Campos | Qué hay que definir |
+| --- | --- |
+| `id`, `slug`, `domain`, `branch.id` | [Clave estable del comercio], [ruta pública corta], [dominio de ensayo] y [clave estable de sede]. Usar valores propios y únicos. |
+| `name`, `branch.name`, `branch.address`, `design`, `plan`, `rateBps` | [Nombre de marca], [sede y dirección de recojo], [versión del diseño disponible], [plan] y [tasa de marketplace en puntos básicos]. Un plan de 4% equivale a 400. |
+| `category`, `coverImage` y `products[].image` | [Categoría], [portada del local] y [foto de cada plato]. Guardar los archivos autorizados en `public/imagenes/`, por ejemplo `public/imagenes/mi-comercio/plato.jpg`. En el JSON usar `/imagenes/mi-comercio/plato.jpg`. Se aceptan JPG, JPEG, PNG, WebP y AVIF. Documentar autor y permiso en esta ficha. |
+| `products[]` y `staff[]` | Dar a cada producto su propio código, nombre, disponibilidad y precio entero en céntimos. S/ 18.00 se guarda como 1800. Asignar ID y login únicos a cada usuario, su rol y `passwordEnv`, por ejemplo `AYP_CLAVE_MI_COMERCIO_DUENO`. Configurar ese nombre en el entorno local con una clave individual de 12 caracteres o más. |
+
+Con el clúster activo y las migraciones aplicadas, importar primero el borrador. Mientras el comercio sea borrador, se puede corregir el archivo y repetir el primer comando. Al publicar localmente, el importador conserva su configuración en posteriores ejecuciones.
+
+```powershell
+node --env-file=.env.local scripts/db.mjs draft .ayp-local/mi-comercio.json
+node --env-file=.env.local scripts/db.mjs seed .ayp-local/mi-comercio.json
+```
+
+Verificar la nueva ficha en la vitrina, la web en `/tienda/SLUG`, su entrada directa en `/r/SLUG`, el acceso al panel con la cuenta de esa sede y el total de un producto. Esta carga en el entorno de ensayo usa fotos y pedidos de prueba. La autorización de una alta comercial y las condiciones de lanzamiento quedan en los campos de aceptación. [Entorno y accesos](../sdd/desarrollo-local.md)
+
+### Levantamiento de catálogo
+
 Importar desde [referencia a carta aprobada]. Repetir una fila por producto y documentar cada grupo de opciones. Validar precio, moneda, vigencia, disponibilidad por sede y topes de unidades antes de publicar.
 
 | ID o SKU | Categoría y producto de muestra | Precio | Disponibilidad | Grupo de opciones y reglas |

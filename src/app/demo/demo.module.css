@@ -1,0 +1,47 @@
+/* 028 · Demostración de todos los modos (solo local). */
+.demo { max-width: 72rem; margin: 0 auto; padding: clamp(1rem, 4vw, 2.5rem) clamp(1rem, 4vw, 2rem) 4rem; color: var(--tinta); }
+.cabecera { padding: clamp(1.4rem, 5vw, 2.6rem); border-radius: var(--radio-l); background: var(--tinta); color: var(--marfil); margin-bottom: 1.6rem; }
+.cabecera h1 { font: 700 clamp(2.2rem, 8vw, 3.8rem)/.95 var(--titular); margin: .7rem 0 .6rem; }
+.cabecera p { max-width: 38rem; color: #e9e2d6; }
+.sello { display: inline-block; padding: .3rem .7rem; border-radius: 999px; background: var(--ocre); color: var(--tinta); font-weight: 800; font-size: .85rem; }
+.error { padding: .8rem 1rem; border-radius: var(--radio-m); background: var(--arcilla-tenue); color: var(--arcilla-oscura); font-weight: 700; }
+.tituloFila { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.demo h2 { font: 700 clamp(1.6rem, 5vw, 2.1rem)/1 var(--titular); margin: 0; }
+.recorrido { padding: clamp(1rem, 4vw, 1.6rem); border-radius: var(--radio-l); background: var(--papel); box-shadow: var(--sombra-1); margin-bottom: 2rem; }
+.recorrido ol { list-style: none; margin: 1.2rem 0 0; padding: 0; display: grid; gap: .2rem; }
+.recorrido li { display: grid; grid-template-columns: 2.4rem 1fr; gap: .9rem; padding: .8rem 0; position: relative; }
+.recorrido li::before { content: ""; position: absolute; left: 1.15rem; top: 3.1rem; bottom: -.6rem; width: 2px; background: var(--borde); }
+.recorrido li:last-child::before { display: none; }
+.recorrido li > i { display: grid; place-items: center; width: 2.4rem; height: 2.4rem; border-radius: 50%; background: var(--hundido); font: 700 1.1rem/1 var(--titular); font-style: normal; color: var(--pardo); position: relative; z-index: 1; }
+.recorrido li[data-estado="hecho"] > i { background: var(--hoja); color: #fff; }
+.recorrido li[data-estado="actual"] > i { background: var(--arcilla); color: #fff; box-shadow: 0 0 0 5px var(--arcilla-tenue); }
+.recorrido li[data-estado="luego"] h3, .recorrido li[data-estado="hecho"] h3 { color: var(--pardo); }
+.recorrido h3 { font: 700 1.3rem/1.1 var(--titular); margin: .45rem 0 .2rem; }
+.recorrido li p { margin: 0; color: var(--pardo); max-width: 40rem; }
+.recorrido li[data-estado="luego"] p:not(.como) { display: none; }
+.como { font-size: .9rem; margin-top: .25rem !important; }
+.acciones { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: .8rem; }
+.primario, .secundario, .entrar, .reiniciar { min-height: 2.9rem; padding: .6rem 1.1rem; border-radius: 999px; font: inherit; font-weight: 700; cursor: pointer; }
+.primario, .entrar { border: 0; background: var(--arcilla); color: #fff; }
+.secundario, .reiniciar { border: 2px solid var(--control); background: transparent; color: var(--tinta); }
+:is(.primario, .secundario, .entrar, .reiniciar):focus-visible { outline: 3px solid var(--ocre); outline-offset: 2px; }
+:is(.primario, .entrar):disabled { opacity: .6; cursor: progress; }
+.fin { margin-top: 1rem; padding: .8rem 1rem; border-radius: var(--radio-m); background: var(--hoja-tenue); color: var(--hoja); font-weight: 700; }
+.grupo { margin-bottom: 1.8rem; }
+.roles { list-style: none; margin: .9rem 0 0; padding: 0; display: grid; gap: .8rem; }
+@media (min-width: 44rem) { .roles { grid-template-columns: repeat(auto-fill, minmax(20rem, 1fr)); } }
+.roles li { display: grid; grid-template-columns: auto 1fr; gap: .4rem .9rem; padding: 1rem; border-radius: var(--radio-l); background: var(--papel); box-shadow: var(--sombra-1); border-top: 5px solid var(--tono, var(--arcilla)); }
+.roles li[data-tono="grana"] { --tono: #d6084c; }
+.roles li[data-tono="tinta"] { --tono: #1d1b2f; }
+.roles li[data-tono="naranja"] { --tono: #f28c1b; }
+.roles li[data-tono="hoja"] { --tono: var(--hoja); }
+.roles li[data-tono="papel"] { --tono: var(--ocre); }
+.icono { display: grid; place-items: center; width: 2.9rem; height: 2.9rem; border-radius: .9rem; background: var(--tono); color: #fff; }
+.roles li[data-tono="papel"] .icono { color: var(--tinta); }
+.app { font-size: .8rem; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; color: var(--pardo); }
+.roles h3 { font: 700 1.35rem/1.1 var(--titular); margin: .1rem 0 .25rem; }
+.roles p { margin: 0; color: var(--pardo); }
+.cuenta { font-size: .88rem; margin-top: .35rem !important; }
+.cuenta code { font-weight: 700; color: var(--tinta); }
+.entrar { grid-column: 1 / -1; margin-top: .5rem; }
+.nota { color: var(--pardo); font-size: .92rem; }

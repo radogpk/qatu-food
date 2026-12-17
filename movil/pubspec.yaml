@@ -1,0 +1,33 @@
+name: qatu_food
+description: Cliente local de compradores de AYP Huamanga.
+publish_to: none
+version: 0.1.0+1
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_map: ^8.4.0
+  latlong2: ^0.10.1
+  material_ui: ^1.12.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: Barlow
+      fonts:
+        - asset: assets/fuentes/barlow-400.ttf
+        - asset: assets/fuentes/barlow-500.ttf
+          weight: 500
+        - asset: assets/fuentes/barlow-600.ttf
+          weight: 600
+        - asset: assets/fuentes/barlow-700.ttf
+          weight: 700
+    - family: Barlow Condensed
+      fonts:
+        - asset: assets/fuentes/barlow-condensed-600.ttf
+          weight: 600
+        - asset: assets/fuentes/barlow-condensed-700.ttf
+          weight: 700

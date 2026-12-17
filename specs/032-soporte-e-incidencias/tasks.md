@@ -1,0 +1,6 @@
+# Tareas de 032
+
+- [x] T001 Parte A (A1–A5): límites por IP en mapa, buscador Flutter, capturas A3, reloj `ahoraLima()` y control de `datos/mapa/`. FR-01. AC-01. [Integración mapa](../../tests/integration/mapa-rutas.test.mjs)
+- [x] T002 Migración `035-soporte-incidencias.sql` y motor servidor (`src/soporte/{saldo,cancelaciones,chat,soporte}.ts`), integrados en `compras.ts`, `turno.ts`, `ciclo.ts` y `liquidaciones/`. FR-02, FR-03, FR-04, FR-05. AC-02, AC-03, AC-04, AC-05, AC-06, AC-07, AC-08, AC-09. [Motor soporte](../../src/soporte/soporte.ts)
+- [x] T003 Rutas API y UI Web (`AyudaPedido.tsx`, `ChatPedido.tsx`, `cuenta.tsx`, `carta.tsx`, `gestion/panel.tsx`, `aliado/portal.tsx`, `admin/soporte.tsx`, `/demo`) e integración en Flutter (`movil/`). FR-02, FR-03, FR-04, FR-05. AC-02, AC-03, AC-04, AC-05, AC-06, AC-07, AC-08, AC-09. [E2E soporte](../../tests/e2e/soporte.test.mjs)
+- [x] T004 Pruebas de integración (`soporte.test.mjs`), E2E (`soporte.test.mjs`), axe, capturas 412×915, carga (`ensayar-carga.mjs`), respaldo (`ensayar-respaldo.mjs`), acta y estado. FR-01, FR-02, FR-03, FR-04, FR-05. AC-01, AC-02, AC-03, AC-04, AC-05, AC-06, AC-07, AC-08, AC-09. [Acta 032](../../sdd/evaluacion/acta-032-soporte-e-incidencias.md)

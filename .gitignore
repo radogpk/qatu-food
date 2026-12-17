@@ -3,7 +3,32 @@
 !.env.example
 node_modules/
 .next/
+.ayp-local/
+next-env.d.ts
+*.tsbuildinfo
 coverage/
 playwright-report/
 test-results/
 /sdd/investigacion/privado/
+
+# Entrega del repositorio: nada local, secreto ni compilado
+.obsidian/
+.specify/extensions/.cache/
+*.log
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+key.properties
+local.properties
+id_rsa*
+id_ed25519*
+*.dump
+*.bak
+build/
+.dart_tool/
+
+# Material de entrega del curso (se entrega aparte)
+entrega/

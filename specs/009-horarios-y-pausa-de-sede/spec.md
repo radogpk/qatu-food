@@ -1,0 +1,9 @@
+# 009 · Horarios de atención y pausa temporal por sede
+
+Durante un turno real en Huamanga, un restaurante necesita definir su horario semanal por sede y poder pausar temporalmente nuevos pedidos (o pausar únicamente el delivery manteniendo el recojo en local) ante saturación de cocina o falta de motorizados, sin interrumpir los pedidos ya confirmados. [Plan](plan.md) · [Aceptación](aceptacion.md) · [Tareas](tasks.md)
+
+- FR-01 — El dueño puede configurar el horario semanal de atención de su sede en hora de Lima (`America/Lima`, días `0..6` con estado abierta/cerrada y rango `HH:MM` de apertura y cierre). Tanto dueño como encargado pueden activar o desactivar en caliente `pedidosPausados`, `deliveryPausado` y un `motivoPausa` breve (máximo 160 caracteres); `cocina` recibe `403` y otras sedes quedan aisladas (`403`/`404`).
+- FR-02 — La API de catálogo, la web propia del comercio y la vitrina común exponen el estado de atención vigente de la sede (`abierta`, `pedidosPausados`, `deliveryPausado`, `motivoPausa`, `horarios`) calculado en tiempo real según la hora de Lima.
+- FR-03 — Si la sede está cerrada por horario o tiene `pedidosPausados = true`, el servidor rechaza abrir/revisar/confirmar nuevos pedidos con `409` (`SEDE_CERRADA` o `SEDE_PAUSADA`) y muestra al comprador el estado y horario de atención. Si solo `deliveryPausado = true`, el servidor rechaza cotizar o confirmar delivery (`409 DELIVERY_PAUSADO`) pero permite comprar con recojo en local.
+- FR-04 — Un pedido ya confirmado antes de una pausa o cierre conserva intactos su reintento idempotente, su preparación en cocina, su despacho aliado, su entrega, su seguimiento privado y su liquidación.
+- FR-05 — Los comercios semilla conservan un horario abierto por defecto (`00:00`–`23:59` sin pausas) para compatibilidad con entregas anteriores, y el contrato móvil contempla los códigos `SEDE_PAUSADA`, `SEDE_CERRADA` y `DELIVERY_PAUSADO`.

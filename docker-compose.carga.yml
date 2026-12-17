@@ -1,0 +1,17 @@
+services:
+  postgres:
+    ports:
+      - "127.0.0.1:55433:5432"
+
+  app1:
+    environment:
+      QATU_PROXIES_CONFIABLES: "2"
+
+  app2:
+    environment:
+      QATU_PROXIES_CONFIABLES: "2"
+
+  caddy:
+    volumes:
+      - ./Caddyfile.carga:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data

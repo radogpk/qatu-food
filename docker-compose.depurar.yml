@@ -1,0 +1,10 @@
+# Override solo para depuración local: expone app1 y app2 directamente sin pasar por Caddy.
+# Uso: docker compose -f docker-compose.ensayo.yml -f docker-compose.depurar.yml up -d
+services:
+  app1:
+    ports:
+      - "3001:3000"
+
+  app2:
+    ports:
+      - "3002:3000"

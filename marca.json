@@ -1,0 +1,13 @@
+{
+  "nombre": "Qatu Food",
+  "logotipo": [
+    "Qatu",
+    "Food"
+  ],
+  "lema": "Comer en Huamanga",
+  "descripcion": "Pide a los negocios de Huamanga para recojo o delivery.",
+  "prefijoReferencia": "QF",
+  "identificadorApp": "pe.qatu.food",
+  "paqueteDart": "qatu_food",
+  "esquemaLocal": "qatu-local"
+}

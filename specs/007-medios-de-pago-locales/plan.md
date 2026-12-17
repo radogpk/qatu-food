@@ -1,0 +1,7 @@
+# Plan técnico de medios de pago locales
+
+Se añade la migración `db/migrations/012-medios-de-pago.sql` para almacenar `payment_methods text[]` en `branches` (por defecto `['efectivo','yape','plin']`), y `payment_method` + `cash_tendered_cents` en `carts` y `orders`, así como `medio_pago` en la vista `entregas_para_liquidar`. El cálculo de `vueltoCentimos` permanece derivado en céntimos enteros (`cash_tendered_cents - (total_cents + envio_centimos)` cuando `cash_tendered_cents IS NOT NULL`).
+
+El catálogo público (`src/catalogo/catalogo.ts`) expone `paymentMethods` por sede. En `src/compra-servidor/compras.ts`, `reviewCart` y `resumeCart` validan y persisten la elección (con respaldo automático a un medio habilitado si un cliente antiguo omite `medioPago`), y `confirmOrder` verifica que el medio siga habilitado antes de crear la orden y congela `payment_method` y `cash_tendered_cents` en `orders`. El seguimiento (`/api/v1/seguimiento/[token]`), gestión (`/api/v1/gestion/*`), aliado (`/api/v1/operador/*`) y liquidaciones (`/api/v1/liquidaciones`) proyectan estos datos respetando el aislamiento de `cocina` y los totales de `003`.
+
+En la interfaz web (`src/compra/`, `src/app/gestion/`, `src/app/aliado/`, `src/app/gestion/liquidaciones/`) y en el controlador móvil (`movil/lib/compra.dart`) se incorporan los selectores accesibles y resúmenes sin alterar el contraste mínimo ni la compatibilidad de las pruebas existentes. [Especificación](spec.md) · [Escenarios](aceptacion.md)

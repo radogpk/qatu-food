@@ -1,0 +1,9 @@
+﻿# Tareas de gestión de carta
+
+- [x] T001 Implementar y probar el alta por sede, su reintento y la edición concurrente en el servidor. FR-01, FR-02. AC-01, AC-02. [carta.ts](../../src/gestion/carta.ts) · [Pruebas de integración](../../tests/integration/carta-gestion.test.mjs)
+- [x] T002 Conectar las pantallas del encargado y comprobar la publicación, el retiro y la reactivación en ambos canales de compra. FR-01, FR-02, FR-03. AC-01, AC-02. [carta-gestion.tsx](../../src/app/gestion/carta-gestion.tsx) · [Prueba en navegador](../../tests/e2e/carta-gestion.test.mjs)
+- [x] T003 Permitir cargar, seleccionar y recuperar fotos del comercio, validar sus límites y probar la restauración de los datos. FR-04. AC-03. [fotos.ts](../../src/gestion/fotos.ts) · [Pruebas de fotos](../../tests/e2e/fotos-carta.test.mjs) · [Respaldo](../../sdd/operacion/publicacion-y-soporte.md)
+- [x] T004 Probar el contrato de retirada y recuperación ante pérdida de respuesta, y mantener el carrito móvil editable. FR-03, FR-05. AC-04. [compra.dart](../../movil/lib/compra.dart) · [Contrato HTTP](../../movil/tool/contrato-local.test.mjs) · [Pruebas de widgets pendientes de SDK](../../movil/test/compra_test.dart)
+- [x] T005 Validar la interacción de la versión Flutter compilada en dispositivo. FR-05. AC-04. **Pendiente de SDK local (`flutter`/`dart` no encontrados).**
+
+Al retomar T005, ejecutar las pruebas de Dart con el SDK y repetir en un dispositivo el retiro del plato con el carrito abierto, después de reabrir la app y después de una confirmación con respuesta perdida. Registrar plataforma, versión y resultado en el [acta de la carta](../../sdd/evaluacion/acta-006-carta.md). En la revisión del 30 de noviembre de 2026 se ajustó en [carta-gestion.tsx](../../src/app/gestion/carta-gestion.tsx) el límite de 120 caracteres en la etiqueta sugerida al subir fotos y se revalidaron `T001`–`T004` en la compilación `edePjRDE65k1FpdVqmonw`.

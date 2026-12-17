@@ -1,15 +1,15 @@
 # Cómo desarrollar y evaluar AYP Huamanga con SDD
 
-El trabajo empieza con dos actividades que pueden avanzar esta semana. El fundador observa cómo recibe pedidos un restaurante y cuánto le cuesta atenderlos. En paralelo, el equipo revisa una compra concreta con recojo desde la web propia o la app común. El primer resultado comercial será evidencia de campo. El primer resultado técnico será una compra reproducible en dos comercios con diseños distintos.
+La entrega activa es **006 · Gestión de la carta**. El equipo prueba con comercios ficticios cómo crear un plato desde gestión, publicarlo en ambos canales, retirarlo durante el turno y recuperar su histórico. El fundador podrá validar este recorrido con un encargado cuando autorice el trabajo de campo. [Expediente activo](../specs/006-gestion-de-carta/spec.md) · [Tareas](../specs/006-gestion-de-carta/tasks.md)
 
-**Estado inicial, 19 de noviembre de 2026.** Spec Kit está configurado para Codex y PowerShell en un repositorio Git local. La entrega 001 tiene especificación, plan, tareas y aceptación preparados para revisión. Las casillas de implementación, el registro de campo y el acta de piloto quedan abiertos. El aliado, sus tarifas y su capacidad por franja están pendientes de confirmación.
+**Para retomar el trabajo**, abrir el [estado del proyecto](../ESTADO_DEL_PROYECTO.md). Para ubicar la tarea en el ciclo completo, consultar la [ruta hasta operación](ruta-hasta-operacion.md). Esta guía describe el método que se reutilizará en cada entrega.
 
 ## Dónde empezar según tu trabajo
 
-| Quién | Acción inmediata | Documento de trabajo |
+| Quién | Acción en la etapa correspondiente | Documento de trabajo |
 | --- | --- | --- |
-| Fundador con un dueño y un encargado | Observar un turno habitual, reconstruir un pedido e identificar quién mantiene la carta, quién cobra y en qué paso se repite trabajo. Anotar fecha, franja, volumen observado y cuánto pagaría el comercio por una oferta concreta. | [Plan de campo](investigacion/plan-de-campo.md) y [registro de evidencia](investigacion/registro-de-evidencia.md) |
-| Fundador con un operador candidato | Elegir una sede, un destino y una hora punta. Pedir una cotización concreta, preguntar quién podría aceptar el viaje y ensayar qué ocurre si se queda sin moto. Registrar qué confirmó y qué sigue abierto. | [Preparación del delivery](investigacion/preparacion-del-delivery.md) y [plan operativo del aliado](../08_Plan_SDD_Delivery.md) |
+| Fundador | Preparar la ficha del turno. Una vez abierta la etapa de campo, observar con el encargado un pedido y anotar quién mantiene la carta, quién cobra, qué tareas se repiten y cuánto le cuestan al comercio. | [Plan de campo](investigacion/plan-de-campo.md), [análisis de competencia](investigacion/analisis-de-competencia.md) y [registro de evidencia](investigacion/registro-de-evidencia.md) |
+| Fundador | Preparar un caso ficticio con sede, destino, hora punta y falta de moto. Cuando se autorice el contacto, pedir al operador una cotización para ese caso y registrar qué condiciones puede cumplir. | [Preparación del delivery](investigacion/preparacion-del-delivery.md) y [plan operativo del aliado](../08_Plan_SDD_Delivery.md) |
 | Responsable de producto y desarrollador | Recorrer con el encargado el QR, el descubrimiento en la app, el rechazo y el cobro de S/ 40 en el local. Comparar quién hace cada paso con los casos previstos. Registrar acuerdos o corregir la especificación antes de programar. | [Especificación 001](../specs/001-pedido-con-recojo/spec.md), [aceptación](../specs/001-pedido-con-recojo/aceptacion.md), [plan técnico](../specs/001-pedido-con-recojo/plan.md) y [tareas](../specs/001-pedido-con-recojo/tasks.md) |
 | Responsable del alta | Recoger dominio, marca, sede, carta, horarios, personal y alcance visual. Probar que la segunda web puede cambiar completamente de diseño usando las mismas reglas de pedidos y cobros. | [Guía de implementación](../10_Implementacion_por_Negocio.md) y [ficha reutilizable por comercio](../plantillas/Ficha_de_alta_de_comercio.md) |
 | Diseñador y responsable de producto | Aplicar la identidad ayacuchana a una compra en la vitrina. Comprobar con un comprador que reconoce el negocio, distingue el recojo y sabe cuánto pagará. | [Guía visual y láminas de referencia](diseno/guia-visual-ayacucho.md) y [escenario de aceptación AC-13](../specs/001-pedido-con-recojo/aceptacion.md) |
@@ -19,22 +19,24 @@ El trabajo empieza con dos actividades que pueden avanzar esta semana. El fundad
 
 Un solo repositorio mantiene el panel de gestión, los servicios de pedidos y los contratos de los canales públicos. Cada tienda puede encargar una web exclusiva. La app común reúne los comercios y usa el mismo catálogo de cada sede. En el negocio se mide por separado el rendimiento de las suscripciones y servicios web, la captación por marketplace y el despacho con el aliado. [Modelo económico](../09_Modelo_de_Negocio_Huamanga.md) · [Principios de desarrollo](../.specify/memory/constitution.md)
 
-| Orden propuesto | Resultado que habilita | Evidencia para avanzar |
+| Entrega | Capacidad de la instalación local | Evidencia y próximo hito |
 | --- | --- | --- |
-| **001 · Pedido con recojo** | Alta repetible, dos webs, vitrina común, carta, pedido, bandeja y comisiones por origen. Permite probar el servicio sin esperar motorizados. | Los dos comercios de ensayo completan los escenarios, conservan sus permisos y pueden revertir un diseño. |
-| **002 · Despacho con aliado** | Solicitar desde cualquiera de los canales un viaje cotizado por sede, zona y franja. Preparar primero la modalidad manual si el candidato opera sin API. | Acuerdo operativo para el alcance a probar, cupo, responsables y ensayo de rechazo, duplicado y fallo tras el recojo. El mecanismo de cierre debe estar probado antes del primer envío real. |
-| **003 · Liquidación y ajustes** | Conciliar por pedido lo cobrado, la venta del comercio, la comisión, el servicio del operador y la diferencia pendiente. Automatizar el cierre que se haya ensayado con el socio. | Contrastar la liquidación con cobros y rendiciones en un periodo acordado. Si queda diferencia, identificarla por referencia y asignarle responsable. |
-| **App instalable de compradores** | Una base de código en Dart con Flutter para Android e iOS. La entrega 001 ya contempla la compra desde el navegador móvil. | Abrir su propia especificación cuando la recompra, la necesidad del comprador y el costo de mantener las dos distribuciones justifiquen la inversión. [Decisión de arquitectura móvil](arquitectura/app-movil.md) |
+| [001 · Pedido con recojo](../specs/001-pedido-con-recojo/spec.md) | Dos webs de marca y la vitrina comparten carta y panel. El turno distingue origen y comisión de cada pedido. | El primer expediente queda como ejemplo histórico de SDD. Sigue abierta la evaluación en teléfono con lector de pantalla. [Acta de recojo](evaluacion/acta-001-local.md) |
+| [002 · Despacho con aliado](../specs/002-despacho-local/spec.md) | Desde los dos canales se cotiza por sede, se reserva cupo y se sigue el viaje atendido por el operador ficticio. | Antes del reparto real, acordar cobertura, horario, tarifa y custodia del dinero con el socio. [Tareas de despacho](../specs/002-despacho-local/tasks.md) |
+| [003 · Liquidación y ajustes](../specs/003-liquidacion-local/spec.md) | El dueño rinde por referencia, explica diferencias y descarga la constancia de un corte por sede y día. | La primera liquidación real requiere el turno y el dinero efectivamente rendido por el socio. [Evaluación local](evaluacion/acta-operacion-local.md) |
+| [004 · Compra móvil](../specs/004-compradores-movil/spec.md) | La vitrina web ofrece instalación en navegadores compatibles. El cliente Flutter usa la misma API para recojo y reparto. | Se verificaron en local instalación web y contrato HTTP. Quedan compilaciones y pruebas nativas con Flutter, Android e iOS y validación asistida en teléfono. [Tareas móviles](../specs/004-compradores-movil/tasks.md) |
+| [005 · Caja de la plataforma](../specs/005-caja-plataforma/spec.md) | El fundador registra cobros, costos, retiros y correcciones. El corte distingue efectivo, devengo y dinero del operador. | Los indicadores del corredor señalan qué datos y denominadores se observaron. Decidir expansión requiere evidencia del piloto comercial. [Caja](operacion/caja-de-la-plataforma.md) · [Evaluación por corredor](operacion/evaluar-corredor.md) |
+| [006 · Gestión de la carta](../specs/006-gestion-de-carta/spec.md) | Dueño y encargado crean, editan, archivan y reactivan platos por sede con fotos de su biblioteca. Los pedidos confirmados conservan el nombre y precio pactados. | Revisar el cambio en web propia y vitrina, un carrito abierto durante el retiro, dos editores concurrentes y la visibilidad de una foto antes y después de publicarla. [Casos de aceptación](../specs/006-gestion-de-carta/aceptacion.md) · [Tareas y evidencia](../specs/006-gestion-de-carta/tasks.md) |
 | **Ampliaciones de gestión por demanda** | Multisede avanzada, inventario, mesas, nuevas zonas e integraciones. | Priorizar por observación, renovaciones al precio probado, horas ahorradas o volumen y contribución que justifiquen el costo. [Plan de gestión](../07_Plan_SDD_Comercio_y_Gestion.md) |
 
 ## Usar Spec Kit desde Codex
 
 La configuración del proyecto usa **GitHub Spec Kit 1.4.3** con la extensión **Assess 1.0.2**. Abrir Codex en la raíz del proyecto. Las instrucciones con `$speckit-` se escriben en el chat. Las órdenes de PowerShell se ejecutan en una terminal. GitHub documenta por separado la investigación de una idea y el desarrollo de una función. [Guía de desarrollo](https://github.github.com/spec-kit/quickstart.html) · [Guía de evaluación](https://github.github.com/spec-kit/guides/assessment.html)
 
-**Para empezar con 001**, la función activa ya apunta a su carpeta. El primer mensaje para Codex puede ser el siguiente.
+**Para retomar 006**, el [selector local](../.specify/feature.json) apunta a su carpeta. Leer primero las [tareas de carta](../specs/006-gestion-de-carta/tasks.md) y la última entrada del estado. Se puede revisar la correspondencia entre los requisitos y su evidencia con este mensaje.
 
 ```text
-$speckit-analyze Revisa la entrega 001 contra la constitución, aceptacion.md, plan.md y tasks.md. Comprueba el origen QR → app, la comisión al recojo, el segundo comercio y los reintentos. Indica cualquier contradicción usando sus IDs.
+$speckit-analyze Revisa la entrega 006 contra la constitución, aceptacion.md, plan.md y tasks.md. Comprueba permisos por sede, fotos de la carta, altas repetidas, ediciones concurrentes y continuidad de un pedido al retirar un plato. Indica cualquier contradicción usando sus IDs.
 ```
 
 Con los hallazgos resueltos y el alcance revisado, usar `$speckit-implement` para ejecutar las tareas y `$speckit-converge` para contrastar el resultado con la especificación. La aprobación de publicación depende de las pruebas ejecutadas en la versión que se desea entregar.
@@ -52,10 +54,10 @@ pwsh -NoProfile -File ./sdd/verificar.ps1
 Spec Kit guarda la selección por copia de trabajo. Al abrir una **copia nueva** del repositorio, establecer en esa terminal la función con la que se va a trabajar y guardar el selector local para que lo lea el verificador. Sustituir la ruta por la de la función elegida en los siguientes ciclos.
 
 ```powershell
-Set-Content -Encoding utf8 -Path .specify/feature.json -Value '{"feature_directory":"specs/001-pedido-con-recojo"}'
+Set-Content -Encoding utf8 -Path .specify/feature.json -Value '{"feature_directory":"specs/006-gestion-de-carta"}'
 ```
 
-Para consultar la instalación local del CLI se puede ejecutar `uvx --from specify-cli==1.4.3 specify extension list`. Las habilidades, las plantillas y los scripts de PowerShell del proyecto ya están en el repositorio de trabajo.
+Para consultar la instalación con la caché del equipo, ejecutar `uvx --offline --from specify-cli==1.4.3 specify extension list`. Las habilidades, las plantillas, los scripts de PowerShell y el historial de decisiones se leen desde esta carpeta. Abrir o actualizar los documentos de trabajo solo requiere acceso al disco.
 
 ## Cómo registrar un cambio
 

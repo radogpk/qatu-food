@@ -1,0 +1,30 @@
+# Acta de evaluación local · 013 Libro de Reclamaciones virtual y textos legales
+
+**Corte del 6 de diciembre de 2026, hora de Lima.** Se verificó en PostgreSQL 17.11 y Next.js 16.3.8 (`lgHM4cFTISVka2XI_1xUe`) el Libro de Reclamaciones virtual. Se abre desde el pie de la vitrina y de cada web de comercio. Lleva correlativo por proveedor, plazo de 15 días hábiles con feriados, copia imprimible para el consumidor, bandejas con alertas para el comercio y para AYP, respuesta única y conservación de dos años que la base hace cumplir. Los términos, la privacidad y el tratamiento de datos están publicados en local como borradores pendientes de revisión legal. [Especificación](../../specs/013-libro-de-reclamaciones/spec.md) · [Tareas](../../specs/013-libro-de-reclamaciones/tasks.md) · [Estado del proyecto](../../ESTADO_DEL_PROYECTO.md)
+
+**Cobertura verificada.** `pnpm run typecheck` + `pnpm test` aprobaron **81 de 81 pruebas** (53 de integración con PostgreSQL y 28 de navegador o contrato HTTP), incluidas 5 de integración y 1 de navegador de `013`. La prueba de accesibilidad (axe) sumó el libro, los términos y el tratamiento de datos sin infracciones. Ensayo de carga: 2 aprobados y 8 `SIN_CUPO`, una referencia idempotente, p95 de lectura en caliente 139 ms y en frío 982 ms (arranque recién compilado, ver 012). El respaldo con la migración `017-libro-reclamaciones.sql` se restauró en `1,380 s` (`2026-12-06T19-13-41-078Z-Ohg4Cl`). [Salida completa](../../.ayp-local/evidencia-013/verificacion-completa.txt) · [Respaldo](../../.ayp-local/respaldos-de-ensayo/2026-12-06T19-13-41-078Z-Ohg4Cl/resultado.json)
+
+## Resultados por escenario
+
+| Caso | Resultado | Qué se comprobó y dónde repetirlo |
+| --- | --- | --- |
+| AC-01 · Acceso y datos del proveedor | Pasa en local | El pie de `/tienda/polleria` abrió `/libro-de-reclamaciones?comercio=polleria` con Pollería Prueba elegida, su razón social ficticia y el RUC `20000000001`. La API lista a AYP y a los comercios publicados con sus sedes. [E2E 013](../../tests/e2e/reclamaciones.test.mjs) · [Captura](../../.ayp-local/evidencia-013/013-formulario.png) |
+| AC-02 · Campos y validaciones | Pasa en local | Se respondió `400` sin declaración, con DNI de 7 dígitos, con correo inválido, con un menor sin apoderado, con un tipo inexistente y con un código de pedido sin `AYP-`, y `404` con un comercio inexistente. En el navegador, el formulario no se envió sin la declaración. [Integración 013](../../tests/integration/reclamaciones.test.mjs) |
+| AC-03 · Correlativo y plazo | Pasa en local | Del viernes 4 de diciembre de 2026, con feriados el 8, 9 y 25, la hoja vence el 30 de diciembre. Correlativo `A-000001`, `A-000002` sin huecos pese a 8 intentos rechazados, y `AYP-000001` aparte. [Integración 013](../../tests/integration/reclamaciones.test.mjs) |
+| AC-04 · Copia, enlace e idempotencia | Pasa en local | El reenvío devolvió el mismo número y el mismo enlace, con una sola copia en `correo_simulado` (número, RUC, 15 días hábiles, INDECOPI). Otros datos con el mismo intento: `409 INTENTO_REUTILIZADO`. La hoja privada conserva los datos del proveedor al registrar, y un token inválido da `404`. Al imprimir se ocultan la cabecera, el pie y los botones. [Integración 013](../../tests/integration/reclamaciones.test.mjs) · [Captura de impresión](../../.ayp-local/evidencia-013/013-hoja-impresion.png) |
+| AC-05 · Bandeja del comercio y alertas | Pasa en local | Sin sesión `401`, cocina `403`, y `dueno.b` no ve hojas de la pollería. Con una hoja vencida y otra a 2 días hábiles, el encargado vio `vencida`, `por vencer` y `pendiente`, ordenadas, con `alertas = 2`; la pestaña «Reclamaciones» muestra las urgentes. [Integración 013](../../tests/integration/reclamaciones.test.mjs) |
+| AC-06 · Respuesta única | Pasa en local | Respuesta corta `400`, de otro comercio `404`, de cocina `403`. El encargado respondió una vez (autor `encargado.a`, segunda copia en la bandeja) y el reintento dio `409`. En el navegador respondió desde el panel y el consumidor vio la respuesta en su enlace. [E2E 013](../../tests/e2e/reclamaciones.test.mjs) · [Captura](../../.ayp-local/evidencia-013/013-gestion.png) |
+| AC-07 · Inalterabilidad y conservación | Pasa en local | La base rechazó cambiar una respuesta, modificar el detalle y borrar antes de `conservar_hasta` (≥ 730 días). `depurar` en simulación listó solo la hoja de hace tres años sin borrarla, y la ejecución real eliminó solo esa. [Integración 013](../../tests/integration/reclamaciones.test.mjs) |
+| AC-08 · AYP y textos legales | Pasa en local | La API de `/admin` respondió `401` sin sesión y con la cookie de un dueño. El administrador vio solo `AYP-000001`, no pudo responder una hoja de comercio (`404`), respondió la suya y vio ambas copias en «Correo simulado». Los tres textos se abrieron desde el pie con el aviso de borrador. [Integración 013](../../tests/integration/reclamaciones.test.mjs) · [E2E 013](../../tests/e2e/reclamaciones.test.mjs) |
+
+## Hallazgos durante la verificación
+
+- La validación de RUC de la administración había perdido la barra invertida de `\d` al escribirse, y rechazaba todo RUC. La prueba de 012 lo detectó y se corrigió. Desde esta entrega, publicar un comercio exige razón social y RUC, y los comercios de ensayo los traen como ficticios.
+- El p95 en frío (982 ms) corresponde a las 20 primeras lecturas tras compilar e iniciar el servidor. En caliente fue de 139 ms.
+
+## Límites y decisiones pendientes del fundador
+
+- **Identidad legal de AYP**: razón social, RUC y domicilio (`AYP_RAZON_SOCIAL`, `AYP_RUC`, `AYP_DOMICILIO`). Mientras falten, las hojas dirigidas a AYP los muestran como pendientes.
+- **Correo real**: la copia y la respuesta quedan en una bandeja simulada; no se envía nada. Antes de operar hay que contratar un proveedor de correo.
+- **Revisión legal**: los textos de términos, privacidad y datos personales son borradores. Falta inscribir el banco de datos ante la Autoridad Nacional de Protección de Datos Personales.
+- **Feriados**: la tabla trae 2026 y 2027 y debe revisarse cada año, incluidos los feriados que se declaren durante el año.

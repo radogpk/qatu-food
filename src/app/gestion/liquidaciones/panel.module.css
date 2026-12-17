@@ -1,0 +1,28 @@
+/* Liquidaciones de reparto: mismo sistema que el panel (tokens en src/app/base.css). */
+.pagina { max-width: 54rem; margin: 0 auto; padding: clamp(1rem, 5vw, 3rem); line-height: 1.5; font-family: var(--texto); color: var(--tinta); }
+.pagina h1 { font: 700 clamp(2.4rem, 6vw, 3.6rem)/.95 var(--titular); margin: 1.3rem 0 .6rem; }
+.pagina h2 { font: 700 1.8rem/1.05 var(--titular); margin: 0; }
+.pagina h3 { font-size: 1.1rem; overflow-wrap: anywhere; margin: 0; }
+.pagina a { color: var(--arcilla); font-weight: 700; text-underline-offset: .2em; }
+.pagina label { display: grid; gap: .3rem; font-weight: 700; }
+.pagina input { width: 100%; min-width: 0; min-height: 48px; padding: .55rem .8rem; border: 1.5px solid var(--control); border-radius: var(--radio-s); background: #fff; color: var(--tinta); }
+.pagina input:focus { border-color: var(--arcilla); box-shadow: 0 0 0 4px rgb(214 8 76 / .12); }
+.fecha { max-width: 19rem; }
+.pagina button, .pagina summary { min-height: 48px; }
+.pagina button { border: 1.5px solid var(--arcilla); background: var(--arcilla); color: var(--marfil); padding: .55rem 1.1rem; border-radius: .8rem; font: inherit; font-weight: 700; cursor: pointer; }
+.pagina button:hover:not(:disabled) { background: var(--arcilla-oscura); }
+.pagina button:disabled { background: var(--hundido); border-color: var(--borde); color: var(--pardo); }
+.pagina .secundario { background: var(--papel); border-color: var(--control); color: var(--tinta); }
+.pagina :focus-visible { outline: 3px solid var(--hoja); outline-offset: 3px; }
+.bloque { margin-top: 2.2rem; }
+.fila { margin: .8rem 0; padding: 1.1rem 1.2rem; border-radius: var(--radio-l); background: var(--papel); box-shadow: var(--sombra-1); }
+.datos { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: .25rem .8rem; max-width: 34rem; }
+.datos dt { color: var(--pardo); }
+.datos dd { margin: 0; font-weight: 600; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.pagina form { display: grid; gap: .6rem; align-items: end; max-width: 28rem; }
+.pagina summary { padding: .6rem 0; color: var(--arcilla); font-weight: 700; cursor: pointer; }
+.detalle { border-top: 1px dashed var(--borde); padding: .65rem 0; }
+.cerrar { margin-top: .5rem; }
+.error { padding: .75rem 1rem; border-radius: var(--radio-m); background: var(--arcilla-tenue); color: var(--arcilla-oscura); font-weight: 600; }
+.aviso { color: var(--hoja); font-weight: 600; }
+.aviso:empty { margin: .6rem 0; }

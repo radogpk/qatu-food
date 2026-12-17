@@ -8,6 +8,20 @@ En la **vitrina común**, el cliente reconoce la plataforma por sus colores, sus
 
 Por ejemplo, la pollería puede mostrar una foto de su combo familiar a todo el ancho y la pizzería puede abrir con una lista de pizzas. Al entrar por cualquiera de sus QR, el cliente ve la sede, el total en soles y la acción de confirmar el recojo. En la futura app compartida para Android e iOS, ambas marcas aparecen con su propia carta dentro de la identidad visual de la vitrina. [Arquitectura de la app común](sdd/arquitectura/app-movil.md)
 
+## Conectar un diseño propio a la plataforma local
+
+La instalación de prueba ya ofrece una [web de pollería](http://127.0.0.1:3000/tienda/polleria) y una [web de pizzería](http://127.0.0.1:3000/tienda/pizzeria). Para incorporar otro negocio, usar la [ficha del comercio](plantillas/Ficha_de_alta_de_comercio.md). Para implementar otra presentación, conservar las claves de comercio y sede y probar este recorrido con su carta.
+
+| Paso del comprador | Contrato HTTP de la versión local |
+| --- | --- |
+| Consultar la carta | `GET /api/v1/comercios/{slug}?sede={id}` entrega la carta publicada, sus precios en céntimos y la dirección de la sede. |
+| Entrar y abrir un carrito | Para QR o canal propio, pedir `GET /r/{slug}?sede={id}` con `Accept: application/json`. Para descubrimiento, usar `GET /api/v1/comercios/{slug}/entrada?sede={id}`. Enviar la respuesta con `branchId` y `entryToken` a `POST /api/v1/carritos`. El servidor devuelve `cartToken`, sede y origen. |
+| Revisar o continuar | Enviar `cartToken` e `items` a `POST /api/v1/carritos/revisar`. Cada línea lleva `productId` y `quantity`. Mostrar la dirección y el total devueltos. Conservar la revisión aceptada por el comprador. `GET /api/v1/carritos/{cartToken}` recupera el mismo carrito al continuar. |
+| Confirmar | Enviar `cartToken`, `revision`, una clave única `intento`, `nombre` y `contacto` a `POST /api/v1/pedidos`. Si se pierde la respuesta, reenviar los mismos datos y la misma clave. Ante `PRECIO_CAMBIO`, pedir conformidad con el total actualizado. Ante `AGOTADO`, identificar el artículo y permitir retirarlo. |
+| Mostrar el pedido | Entregar al comprador la referencia y el seguimiento privado. `GET /api/v1/seguimiento/{trackingToken}` devuelve el estado de su compra. Conservar las credenciales del carrito y seguimiento en el contexto privado de ese comprador. |
+
+Cada cambio de diseño se prueba con una compra directa, otra por descubrimiento y un reintento. La prueba de reversión conserva el QR, los pedidos históricos y la web del segundo negocio. [Ejemplo ejecutable del contrato](tests/e2e/contrato-movil.test.mjs) · [Prueba de los diseños](tests/e2e/compra.test.mjs)
+
 ## Las tres decisiones al incorporar un comercio
 
 | Decisión | Qué se entrega | Quién mantiene los cambios |

@@ -8,6 +8,9 @@ Lee feature_directory de .specify/feature.json sin cambiar la selección.
 Devuelve 0 si los documentos se enlazan correctamente y 1 si hay incidencias.
 #>
 
+[CmdletBinding()]
+param([ValidatePattern('^[0-9]{3}-[a-z0-9-]+$')][string]$Entrega)
+
 $ErrorActionPreference = 'Stop'
 $raiz = Split-Path -Parent $PSScriptRoot
 $archivoSeleccion = Join-Path $raiz '.specify/feature.json'
@@ -31,6 +34,7 @@ try {
 
     $seleccion = Get-Content -LiteralPath $archivoSeleccion -Raw -Encoding UTF8 | ConvertFrom-Json
     $rutaSeleccionada = $seleccion.feature_directory
+    if ($Entrega) { $rutaSeleccionada = Join-Path 'specs' $Entrega }
     if ($rutaSeleccionada -isnot [string] -or [string]::IsNullOrWhiteSpace($rutaSeleccionada)) {
         throw 'Define feature_directory en .specify/feature.json.'
     }
@@ -50,7 +54,7 @@ try {
     }
     try {
         $env:SPECIFY_INIT_DIR = $raiz
-        $env:SPECIFY_FEATURE_DIRECTORY = $null
+        $env:SPECIFY_FEATURE_DIRECTORY = if ($Entrega) { $rutaSeleccionada } else { $null }
         $env:SPECIFY_FEATURE_NO_PERSIST = '1'
         $ErrorActionPreference = 'Continue'
         $PSNativeCommandUseErrorActionPreference = $false
@@ -166,7 +170,7 @@ try {
     }
 
     Write-Output "Trazabilidad documental válida para $directorio"
-    Write-Output "$($requisitos.Count) requisitos, $($escenarios.Count) escenarios y $($tareas.Count) tareas. Pruebas de producto sin ejecutar."
+    Write-Output "$($requisitos.Count) requisitos, $($escenarios.Count) escenarios y $($tareas.Count) tareas. Este comando comprueba la documentación. Consultar los resultados del producto en el acta de la entrega."
     exit 0
 } catch {
     [Console]::Error.WriteLine("No se pudo verificar la documentación: $($_.Exception.Message)")

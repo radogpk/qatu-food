@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "bbox": {
+    "sur": -13.2,
+    "oeste": -74.26,
+    "norte": -13.12,
+    "este": -74.17
+  },
+  "zooms": [
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
+  "entrada": {
+    "archivo": "datos/mapa/huamanga-osm.json",
+    "sha256": "e2d15f96738a66c5ea68f7d26608cef58cb2241fce83ebcc4b62ec99e2e4c9d6"
+  },
+  "salidas": {
+    "grafo": {
+      "archivo": "datos/mapa/grafo.json",
+      "nodos": 7991,
+      "aristas": 11732,
+      "sha256": "07f6b151ea4402e829c829d32786f449cfec258ccdc16e9184074250f9904b7f"
+    },
+    "indice": {
+      "archivo": "datos/mapa/indice.json",
+      "lugares": 3702,
+      "sha256": "3eee4841158724a00c5f1eef5c6e61e10d6c89c447aef653f9a788b58768a13f"
+    },
+    "teselas": {
+      "directorio": "datos/mapa/teselas",
+      "cantidad": 1441,
+      "bytes": 10135306,
+      "sha256": "cf495681cba70e4d83d9ad60e3a96b5dbff4678dcdec374d9a2c0cb09c4c3552"
+    }
+  }
+}

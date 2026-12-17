@@ -1,0 +1,17 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <application android:networkSecurityConfig="@xml/ayp_red_local">
+        <meta-data android:name="io.flutter.network-policy" android:resource="@xml/ayp_red_local"/>
+        <activity android:name=".MainActivity">
+            <meta-data android:name="flutter_deeplinking_enabled" android:value="true"/>
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="qatu-local" android:host="app"/>
+                <!-- Alias temporal del nombre anterior (027). -->
+                <data android:scheme="ayp-local" android:host="app"/>
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

@@ -1,0 +1,6 @@
+# Tareas de liquidación diaria
+
+- [x] T001 Implementar registro, distribución en céntimos y selección por fecha de Lima. Se comprobó el límite de medianoche en una base temporal. FR-01, FR-02, AC-01, AC-02. [Implementación](../../src/liquidaciones/periodo.ts)
+- [x] T002 Verificar permisos, cierre persistente y concurrente, reintentos y entregas tardías. Pasaron cuatro pruebas de integración, incluida la descarga por sesión y sede. FR-02, FR-03, FR-04, AC-01, AC-02, AC-03. [Pruebas con PostgreSQL](../../tests/integration/liquidacion.test.mjs)
+- [x] T003 Completar el recorrido del dueño desde gestión hasta la descarga local de su constancia. Una entrega de S/ 49 cerró con S/ 38,40 para el comercio, S/ 8 para el operador y S/ 2,60 para la plataforma, después de una rendición por S/ 48 y un ajuste de +S/ 1. FR-05, AC-04. [Prueba en navegador](../../tests/e2e/liquidacion.test.mjs) · [Constancia descargada](../../.ayp-local/evidencia-003/003-constancia.json) · [Corte en pantalla](../../.ayp-local/evidencia-003/003-corte-cerrado.png)
+- [ ] T004 Contrastar custodia, tarifas, plazos y primera liquidación efectiva con el comercio y el futuro aliado. FR-01, FR-03, AC-04. Depende de un piloto real autorizado.

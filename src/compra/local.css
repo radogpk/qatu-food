@@ -1,0 +1,30 @@
+/* 026 · Ficha del local en la vitrina: datos de servicio, pasillos fijos, buscador interno, destacados y tiendas en cuadrícula. */
+.ayp-tienda-portada > div.ayp-tienda-foto { position: relative; overflow: visible !important; padding: 0; display: block; width: 100%; height: clamp(11rem, 22vw, 15.5rem); max-height: 15.5rem; aspect-ratio: auto; }
+.ayp-tienda-portada > div.ayp-tienda-foto > img:first-child { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: 0; }
+.ayp-tienda-logo { position: absolute; left: clamp(1.3rem, 3.3vw, 3rem); bottom: -2rem; z-index: 2; width: 4.5rem !important; height: 4.5rem !important; border-radius: 50%; border: 4px solid var(--papel); box-shadow: var(--sombra-2); object-fit: cover; background: var(--papel); }
+.ayp-tienda-portada > div.ayp-tienda-foto + div { padding: clamp(1.3rem, 3.3vw, 3rem); display: grid; gap: .55rem; align-content: center; justify-items: start; min-width: 0; }
+.ayp-tienda-portada:has(.ayp-tienda-logo) > .ayp-tienda-foto + div { padding-top: 2.8rem; }
+.ayp-tienda-portada h1 { overflow-wrap: anywhere; }
+.ayp-servicio-local { display: flex; flex-wrap: wrap; gap: .4rem; list-style: none; padding: 0; margin: .2rem 0; }
+.ayp-servicio-local li { display: inline-flex; align-items: center; gap: .3rem; min-height: 2rem; padding: 0 .7rem; border-radius: 999px; background: var(--hundido); font-size: .88rem; font-weight: 600; }
+.ayp-servicio-local li svg { color: var(--arcilla); }
+.ayp-servicio-local li:first-child svg { color: var(--ocre); fill: var(--ocre); }
+.ayp-servicio-local li.promo { background: var(--arcilla-tenue); color: var(--arcilla-oscura); font-weight: 800; }
+.ayp-busca-local { width: 100%; margin: .2rem 0 .8rem; border-color: var(--borde); }
+.ayp-pasillos { position: sticky; top: 0; z-index: 5; display: flex; gap: .45rem; overflow-x: auto; scrollbar-width: none; margin: 0 -.2rem .6rem; padding: .55rem .2rem; background: var(--marfil); }
+.ayp-pasillos a { flex: none; display: inline-flex; align-items: center; min-height: 40px; padding: 0 .9rem; border-radius: 999px; background: var(--papel); border: 1.5px solid var(--borde); font-weight: 700; text-decoration: none; }
+.ayp-pasillos a:hover { border-color: var(--arcilla); color: var(--arcilla-oscura); }
+.ayp-pasillo { scroll-margin-top: 4rem; margin-top: 1rem; }
+.ayp-pasillo > h3, .ayp-destacados > h3 { font-size: 1.05rem; color: var(--tinta); margin-bottom: .5rem; }
+.ayp-riel-productos { display: grid; grid-auto-flow: column; grid-auto-columns: min(70%, 15rem); gap: .7rem; overflow-x: auto; scrollbar-width: none; padding: .1rem .1rem .5rem; }
+.ayp-mini .ayp-producto { height: 100%; grid-template-columns: 1fr; grid-template-areas: "foto" "datos" "accion"; }
+.ayp-mini .ayp-producto img { width: 100%; height: 7rem; }
+.ayp-mini .ayp-descripcion { display: none; }
+.ayp-descripcion { color: var(--pardo); font-size: .9rem; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.ayp-precio small { font-weight: 500; color: var(--pardo); }
+.ayp-marca-plato { width: fit-content; padding: .1rem .55rem; border-radius: 999px; background: var(--ocre-tenue); font-size: .78rem; font-weight: 800; }
+.ayp-productos.tienda { grid-template-columns: repeat(auto-fill, minmax(min(46%, 11rem), 1fr)); }
+.ayp-productos.tienda .ayp-producto { grid-template-columns: 1fr; grid-template-areas: "foto" "datos" "accion"; }
+.ayp-productos.tienda .ayp-producto img { width: 100%; height: auto; aspect-ratio: 5 / 4; }
+.ayp-edad { display: grid; gap: .6rem; padding: 1.4rem; border-radius: var(--radio-l); background: var(--papel); box-shadow: var(--sombra-1); }
+.ayp-edad > div { display: flex; flex-wrap: wrap; gap: .6rem; }

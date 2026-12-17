@@ -1,0 +1,11 @@
+# 033 · Correcciones de la 032, tiempos de preparación, pedidos programados y saturación
+
+Corrige los 4 hallazgos de revisión de la fase 032 (Parte A: A1–A4) e implementa tiempos de preparación dinámicos, rango de ETA, modo ocupado, saturación automática de cocina, pausa con duración y por pedidos vencidos, pedidos programados por franjas de 15 minutos, fechas especiales, alertas de retraso y métricas de 7 días (Parte B).
+
+## Requisitos
+
+- FR-01 — Correcciones A1–A4 de la fase 032. A1: el saldo Qatu solo se consulta y gasta con sesión de comprador verificada por código (`403 SALDO_REQUIERE_SESION` si falta sesión o el contacto difiere); A2: `excedeLimite` en `/api/v1/seguimiento/[token]/{cancelar,soporte,chat}` y `/api/v1/envios/seguimiento/[token]/{soporte,chat}`; A3: `comprobar-publicacion.mjs` y `lista-de-publicacion.md` bloquean `QATU_PRUEBAS_URL`; A4: normalización del filtro de teléfonos en el chat manteniendo montos `S/` y horas `HH:MM`.
+- FR-02 — Preparación, rango ETA y modo ocupado. Tiempo base por sede, opcional por plato (`products.prep_minutes`), ajuste `+5/+10/+15` al aceptar (tope 90 min), rango de 10 min redondeado a 5 en vitrina, carrito y seguimiento, y botón «Estoy ocupado» (`+10/+20/+30` min por `30/60/90` min o hasta apagarlo) con etiqueta «Alta demanda».
+- FR-03 — Saturación, pausas y retrasos. Capacidad activa por sede (`100% => +10 min`, `150% => pausa 15 min` con levantamiento automático), 2 pedidos seguidos vencidos (`5 min`) ⇒ pausa automática de `30 min` y alerta en Admin, pausa manual con duración (`15/30/60 min` o resto del día) y etiqueta «Cerrado por ahora · abre a las HH:MM», alerta por retraso `+15 min` y compensación de la 032 habilitada a los `+20 min`.
+- FR-04 — Pedidos programados y fechas especiales. Franjas de 15 min para hoy y los 2 días siguientes con capacidad por franja (4 por defecto, bloqueo asesor sin sobreventa), liberación atómica única a cocina en `franja − prep − ruta − 10 min`, validación de efectivo nocturno con la hora de la franja, cancelación gratuita antes de liberar y fechas especiales por sede (feriados).
+- FR-05 — Paneles, métricas, `/demo` y Flutter. Métricas de 7 días en `/gestion` y `/admin`, monitoreo remoto en `/admin` Tiempos, recorridos guiados en `/demo` y selector de programado + modo restaurante en `movil/`.

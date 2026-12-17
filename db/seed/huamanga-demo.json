@@ -1,0 +1,4140 @@
+[
+ {
+  "id": "D01",
+  "name": "Brasa Retablo",
+  "slug": "brasa-retablo",
+  "domain": "brasa-retablo.demo.test",
+  "design": "general-v1",
+  "category": "Restaurante",
+  "coverImage": "/imagenes/demo/fotos/portadas/brasa-retablo.webp",
+  "logo": "/imagenes/demo/logos/brasa-retablo.jpg",
+  "plan": "Negocio",
+  "rateBps": 400,
+  "demo": true,
+  "vertical": "restaurantes",
+  "cuisines": [
+   "pollo-a-la-brasa"
+  ],
+  "tagline": "Pollo a la leña de chaqchi",
+  "minOrderCents": 1500,
+  "prepMinutes": 30,
+  "rating": 4.7,
+  "reviews": 1280,
+  "orders": 940,
+  "coupons": [
+   {
+    "code": "BRASA15",
+    "kind": "porcentaje",
+    "value": 15,
+    "minCents": 4000
+   }
+  ],
+  "arte": {
+   "ilustraciones": [
+    "pollo",
+    "papas",
+    "gaseosa"
+   ],
+   "fondo": "#fdeee3",
+   "colorLogo": "#a8063c"
+  },
+  "branch": {
+   "id": "D01-1",
+   "name": "Centro",
+   "address": "Centro, Huamanga (dirección de demostración)",
+   "lat": -13.1601,
+   "lng": -74.2251,
+   "paymentMethods": [
+    "efectivo",
+    "yape",
+    "plin"
+   ],
+   "schedule": [
+    {
+     "dia": 0,
+     "abierta": true,
+     "apertura": "11:00",
+     "cierre": "23:00"
+    },
+    {
+     "dia": 1,
+     "abierta": true,
+     "apertura": "11:00",
+     "cierre": "23:00"
+    },
+    {
+     "dia": 2,
+     "abierta": true,
+     "apertura": "11:00",
+     "cierre": "23:00"
+    },
+    {
+     "dia": 3,
+     "abierta": true,
+     "apertura": "11:00",
+     "cierre": "23:00"
+    },
+    {
+     "dia": 4,
+     "abierta": true,
+     "apertura": "11:00",
+     "cierre": "23:00"
+    },
+    {
+     "dia": 5,
+     "abierta": true,
+     "apertura": "11:00",
+     "cierre": "23:00"
+    },
+    {
+     "dia": 6,
+     "abierta": true,
+     "apertura": "11:00",
+     "cierre": "23:00"
+    }
+   ],
+   "delivery": true
+  },
+  "products": [
+   {
+    "id": "D01-P01",
+    "name": "1/4 de pollo a la brasa",
+    "priceCents": 1800,
+    "available": true,
+    "image": "/imagenes/demo/fotos/pollo.webp",
+    "aisle": "Pollos",
+    "featured": true,
+    "description": "Con papas fritas, ensalada y cremas de la casa."
+   },
+   {
+    "id": "D01-P02",
+    "name": "1/2 pollo a la brasa",
+    "priceCents": 3400,
+    "available": true,
+    "image": "/imagenes/demo/fotos/pollo.webp",
+    "aisle": "Pollos",
+    "featured": true,
+    "description": "Para dos, con papas y ensalada fresca."
+   },
+   {
+    "id": "D01-P03",
+    "name": "Pollo entero",
+    "priceCents": 6200,
+    "available": true,
+    "image": "/imagenes/demo/fotos/pollo-entero.webp",
+    "aisle": "Pollos",
+    "description": "Con papas familiares, ensalada y cremas."
+   },
+   {
+    "id": "D01-P04",
+    "name": "Combo familiar + gaseosa 1.5 L",
+    "priceCents": 7400,
+    "available": true,
+    "image": "/imagenes/demo/fotos/combo.webp",
+    "aisle": "Combos",
+    "featured": true
+   },
+   {
+    "id": "D01-P05",
+    "name": "Mostrito",
+    "priceCents": 1600,
+    "available": true,
+    "image": "/imagenes/demo/fotos/chaufa.webp",
+    "aisle": "Combos",
+    "description": "Arroz chaufa y 1/8 de pollo."
+   },
+   {
+    "id": "D01-P06",
+    "name": "Salchipapa clásica",
+    "priceCents": 1200,
+    "available": true,
+    "image": "/imagenes/demo/fotos/salchipapa.webp",
+    "aisle": "Piqueos"
+   },
+   {
+    "id": "D01-P07",
+    "name": "Porción de papas",
+    "priceCents": 800,
+    "available": true,
+    "image": "/imagenes/demo/fotos/papas.webp",
+    "aisle": "Piqueos"
+   },
+   {
+    "id": "D01-P08",
+    "name": "Ensalada fresca",
+    "priceCents": 700,
+    "available": true,
+    "image": "/imagenes/demo/fotos/ensalada.webp",
+    "aisle": "Piqueos"
+   },
+   {
+    "id": "D01-P09",
+    "name": "Gaseosa 1.5 L",
+    "priceCents": 900,
+    "available": true,
+    "image": "/imagenes/demo/fotos/gaseosa.webp",
+    "aisle": "Bebidas"
+   },
+   {
+    "id": "D01-P10",
+    "name": "Chicha morada 1 L",
+    "priceCents": 800,
+    "available": true,
+    "image": "/imagenes/demo/fotos/jugo.webp",
+    "aisle": "Bebidas"
+   }
+  ],
+  "staff": []
+ },
+ {
+  "id": "D02",
+  "name": "Pollos Pukllay",
+  "slug": "pollos-pukllay",
+  "domain": "pollos-pukllay.demo.test",
+  "design": "general-v1",
+  "category": "Restaurante",
+  "coverImage": "/imagenes/demo/fotos/portadas/pollos-pukllay.webp",
+  "logo": "/imagenes/demo/logos/pollos-pukllay.jpg",
+  "plan": "Negocio",
+  "rateBps": 400,
+  "demo": true,
+  "vertical": "restaurantes",
+  "cuisines": [
+   "pollo-a-la-brasa",
+   "parrillas"
+  ],
+  "tagline": "Brasa y parrilla del barrio",
+  "minOrderCents": 2000,
+  "prepMinutes": 35,
+  "rating": 4.4,
+  "reviews": 512,
+  "orders": 410,
+  "coupons": [],
+  "arte": {
+   "ilustraciones": [
+    "pollo-entero",
+    "anticucho",
+    "papas"
+   ],
+   "fondo": "#feebd3",
+   "colorLogo": "#c2502d"
+  },
+  "branch": {
+   "id": "D02-1",
+   "name": "Carmen Alto",
+   "address": "Carmen Alto, Huamanga (dirección de demostración)",
+   "lat": -13.1745,
+   "lng": -74.2268,
+   "paymentMethods": [
+    "efectivo",
+    "yape",
+    "plin"
+   ],
+   "schedule": [
+    {
+     "dia": 0,
+     "abierta": true,
+     "apertura": "11:00",
+     "cierre": "23:00"
+    },
+    {
+     "dia": 1,
+     "abierta": true,
+     "apertura": "11:00",
+     "cierre": "23:00"
+    },
+    {
+     "dia": 2,
+     "abierta": true,
+     "apertura": "11:00",
+     "cierre": "23:00"
+    },
+    {
+     "dia": 3,
+     "abierta": true,
+     "apertura": "11:00",
+     "cierre": "23:00"
+    },
+    {
+     "dia": 4,
+     "abierta": true,
+     "apertura": "11:00",
+     "cierre": "23:00"
+    },
+    {
+     "dia": 5,
+     "abierta": true,
+     "apertura": "11:00",
+     "cierre": "23:00"
+    },
+    {
+     "dia": 6,
+     "abierta": true,
+     "apertura": "11:00",
+     "cierre": "23:00"
+    }
+   ],
+   "delivery": true
+  },
+  "products": [
+   {
+    "id": "D02-P01",
+    "name": "1/4 de pollo",
+    "priceCents": 1700,
+    "available": true,
+    "image": "/imagenes/demo/fotos/pollo.webp",
+    "aisle": "Pollos",
+    "featured": true
+   },
+   {
+    "id": "D02-P02",
+    "name": "1/2 pollo",
+    "priceCents": 3200,
+    "available": true,
+    "image": "/imagenes/demo/fotos/pollo.webp",
+    "aisle": "Pollos"
+   },
+   {
+    "id": "D02-P03",
+    "name": "Pollo entero",
+    "priceCents": 5900,
+    "available": true,
+    "image": "/imagenes/demo/fotos/pollo-entero.webp",
+    "aisle": "Pollos",
+    "featured": true
+   },
+   {
+    "id": "D02-P04",
+    "name": "Anticuchos (2 palitos)",
+    "priceCents": 1500,
+    "available": true,
+    "image": "/imagenes/demo/fotos/anticucho.webp",
+    "aisle": "Parrillas",
+    "description": "Corazón de res marinado en ají panca."
+   },
+   {
+    "id": "D02-P05",
+    "name": "Parrilla personal",
+    "priceCents": 3500,
+    "available": true,
+    "image": "/imagenes/demo/fotos/parrilla.webp",
+    "aisle": "Parrillas"
+   },
+   {
+    "id": "D02-P06",
+    "name": "Papas fritas",
+    "priceCents": 800,
+    "available": true,
+    "image": "/imagenes/demo/fotos/papas.webp",
+    "aisle": "Acompañamientos"
+   },
+   {
+    "id": "D02-P07",
+    "name": "Gaseosa 500 ml",
+    "priceCents": 400,
+    "available": true,
+    "image": "/imagenes/demo/fotos/gaseosa.webp",
+    "aisle": "Bebidas"
+   }
+  ],
+  "staff": []
+ },
+ {
+  "id": "D03",
+  "name": "Horno de Santa Ana",
+  "slug": "horno-de-santa-ana",
+  "domain": "horno-de-santa-ana.demo.test",
+  "design": "general-v1",
+  "category": "Restaurante",
+  "coverImage": "/imagenes/demo/fotos/portadas/horno-de-santa-ana.webp",
+  "logo": "/imagenes/demo/logos/horno-de-santa-ana.jpg",
+  "plan": "Negocio",
+  "rateBps": 400,
+  "demo": true,
+  "vertical": "restaurantes",
+  "cuisines": [
+   "pizza"
+  ],
+  "tagline": "Pizzas al horno de barro",
+  "minOrderCents": 2500,
+  "prepMinutes": 40,
+  "rating": 4.8,
+  "reviews": 860,
+  "orders": 620,
+  "coupons": [
+   {
+    "code": "HORNO10",
+    "kind": "monto",
+    "value": 1000,
+    "minCents": 5000
+   }
+  ],
+  "arte": {
+   "ilustraciones": [
+    "pizza",
+    "empanada",
+    "vino"
+   ],
+   "fondo": "#fce4ec",
+   "colorLogo": "#8a3a1c"
+  },
+  "branch": {
+   "id": "D03-1",
+   "name": "Santa Ana",
+   "address": "Santa Ana, Huamanga (dirección de demostración)",
+   "lat": -13.1668,
+   "lng": -74.2272,
+   "paymentMethods": [
+    "efectivo",
+    "yape",
+    "plin"
+   ],
+   "schedule": [
+    {
+     "dia": 0,
+     "abierta": true,
+     "apertura": "18:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 1,
+     "abierta": true,
+     "apertura": "18:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 2,
+     "abierta": true,
+     "apertura": "18:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 3,
+     "abierta": true,
+     "apertura": "18:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 4,
+     "abierta": true,
+     "apertura": "18:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 5,
+     "abierta": true,
+     "apertura": "18:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 6,
+     "abierta": true,
+     "apertura": "18:00",
+     "cierre": "23:59"
+    }
+   ],
+   "delivery": true
+  },
+  "products": [
+   {
+    "id": "D03-P01",
+    "name": "Pizza americana familiar",
+    "priceCents": 4200,
+    "available": true,
+    "image": "/imagenes/demo/fotos/pizza.webp",
+    "aisle": "Pizzas",
+    "featured": true,
+    "description": "Jamón, queso mozzarella y orégano."
+   },
+   {
+    "id": "D03-P02",
+    "name": "Pizza andina familiar",
+    "priceCents": 4800,
+    "available": true,
+    "image": "/imagenes/demo/fotos/pizza.webp",
+    "aisle": "Pizzas",
+    "featured": true,
+    "description": "Chorizo, queso de la zona y rocoto."
+   },
+   {
+    "id": "D03-P03",
+    "name": "Pizza hawaiana mediana",
+    "priceCents": 3200,
+    "available": true,
+    "image": "/imagenes/demo/fotos/pizza.webp",
+    "aisle": "Pizzas"
+   },
+   {
+    "id": "D03-P04",
+    "name": "Pizza vegetariana mediana",
+    "priceCents": 3000,
+    "available": true,
+    "image": "/imagenes/demo/fotos/pizza.webp",
+    "aisle": "Pizzas"
+   },
+   {
+    "id": "D03-P05",
+    "name": "Lasaña de carne",
+    "priceCents": 2800,
+    "available": true,
+    "image": "/imagenes/demo/fotos/tallarin.webp",
+    "aisle": "Pastas"
+   },
+   {
+    "id": "D03-P06",
+    "name": "Pan al ajo",
+    "priceCents": 900,
+    "available": true,
+    "image": "/imagenes/demo/fotos/pan.webp",
+    "aisle": "Entradas"
+   },
+   {
+    "id": "D03-P07",
+    "name": "Empanada de carne",
+    "priceCents": 600,
+    "available": true,
+    "image": "/imagenes/demo/fotos/empanada.webp",
+    "aisle": "Entradas"
+   },
+   {
+    "id": "D03-P08",
+    "name": "Jarra de limonada",
+    "priceCents": 1200,
+    "available": true,
+    "image": "/imagenes/demo/fotos/jugo.webp",
+    "aisle": "Bebidas"
+   }
+  ],
+  "staff": []
+ },
+ {
+  "id": "D04",
+  "name": "Pizza Kuntur",
+  "slug": "pizza-kuntur",
+  "domain": "pizza-kuntur.demo.test",
+  "design": "general-v1",
+  "category": "Restaurante",
+  "coverImage": "/imagenes/demo/fotos/portadas/pizza-kuntur.webp",
+  "logo": "/imagenes/demo/logos/pizza-kuntur.jpg",
+  "plan": "Negocio",
+  "rateBps": 400,
+  "demo": true,
+  "vertical": "restaurantes",
+  "cuisines": [
+   "pizza",
+   "hamburguesas"
+  ],
+  "tagline": "Pizza por tajada y para llevar",
+  "minOrderCents": 1500,
+  "prepMinutes": 30,
+  "rating": 4.3,
+  "reviews": 240,
+  "orders": 300,
+  "coupons": [],
+  "arte": {
+   "ilustraciones": [
+    "pizza",
+    "hamburguesa",
+    "gaseosa"
+   ],
+   "fondo": "#fff6d6",
+   "colorLogo": "#d6084c"
+  },
+  "branch": {
+   "id": "D04-1",
+   "name": "Jesús Nazareno",
+   "address": "Jesús Nazareno, Huamanga (dirección de demostración)",
+   "lat": -13.1489,
+   "lng": -74.2195,
+   "paymentMethods": [
+    "efectivo",
+    "yape",
+    "plin"
+   ],
+   "schedule": [
+    {
+     "dia": 0,
+     "abierta": true,
+     "apertura": "11:00",
+     "cierre": "23:00"
+    },
+    {
+     "dia": 1,
+     "abierta": true,
+     "apertura": "11:00",
+     "cierre": "23:00"
+    },
+    {
+     "dia": 2,
+     "abierta": true,
+     "apertura": "11:00",
+     "cierre": "23:00"
+    },
+    {
+     "dia": 3,
+     "abierta": true,
+     "apertura": "11:00",
+     "cierre": "23:00"
+    },
+    {
+     "dia": 4,
+     "abierta": true,
+     "apertura": "11:00",
+     "cierre": "23:00"
+    },
+    {
+     "dia": 5,
+     "abierta": true,
+     "apertura": "11:00",
+     "cierre": "23:00"
+    },
+    {
+     "dia": 6,
+     "abierta": true,
+     "apertura": "11:00",
+     "cierre": "23:00"
+    }
+   ],
+   "delivery": true
+  },
+  "products": [
+   {
+    "id": "D04-P01",
+    "name": "Pizza pepperoni mediana",
+    "priceCents": 2900,
+    "available": true,
+    "image": "/imagenes/demo/fotos/pizza.webp",
+    "aisle": "Pizzas",
+    "featured": true
+   },
+   {
+    "id": "D04-P02",
+    "name": "Pizza de la casa familiar",
+    "priceCents": 3900,
+    "available": true,
+    "image": "/imagenes/demo/fotos/pizza.webp",
+    "aisle": "Pizzas"
+   },
+   {
+    "id": "D04-P03",
+    "name": "Hamburguesa clásica",
+    "priceCents": 1400,
+    "available": true,
+    "image": "/imagenes/demo/fotos/hamburguesa.webp",
+    "aisle": "Hamburguesas"
+   },
+   {
+    "id": "D04-P04",
+    "name": "Alitas BBQ (6)",
+    "priceCents": 1800,
+    "available": true,
+    "image": "/imagenes/demo/fotos/pollo.webp",
+    "aisle": "Piqueos"
+   },
+   {
+    "id": "D04-P05",
+    "name": "Gaseosa 1 L",
+    "priceCents": 700,
+    "available": true,
+    "image": "/imagenes/demo/fotos/gaseosa.webp",
+    "aisle": "Bebidas"
+   }
+  ],
+  "staff": []
+ },
+ {
+  "id": "D05",
+  "name": "Mesa Huamanguina",
+  "slug": "mesa-huamanguina",
+  "domain": "mesa-huamanguina.demo.test",
+  "design": "general-v1",
+  "category": "Restaurante",
+  "coverImage": "/imagenes/demo/fotos/portadas/mesa-huamanguina.webp",
+  "logo": "/imagenes/demo/logos/mesa-huamanguina.jpg",
+  "plan": "Negocio",
+  "rateBps": 400,
+  "demo": true,
+  "vertical": "restaurantes",
+  "cuisines": [
+   "ayacuchana"
+  ],
+  "tagline": "Puca picante, qapchi y chicharrón",
+  "minOrderCents": 1500,
+  "prepMinutes": 25,
+  "rating": 4.9,
+  "reviews": 1430,
+  "orders": 1100,
+  "coupons": [
+   {
+    "code": "HUAMANGA20",
+    "kind": "porcentaje",
+    "value": 20,
+    "minCents": 3000
+   }
+  ],
+  "arte": {
+   "ilustraciones": [
+    "puca-picante",
+    "qapchi",
+    "chicharron"
+   ],
+   "fondo": "#e3f2ea",
+   "colorLogo": "#26704f"
+  },
+  "branch": {
+   "id": "D05-1",
+   "name": "Centro",
+   "address": "Centro, Huamanga (dirección de demostración)",
+   "lat": -13.1579,
+   "lng": -74.2228,
+   "paymentMethods": [
+    "efectivo",
+    "yape",
+    "plin"
+   ],
+   "schedule": [
+    {
+     "dia": 0,
+     "abierta": true,
+     "apertura": "08:00",
+     "cierre": "22:00"
+    },
+    {
+     "dia": 1,
+     "abierta": true,
+     "apertura": "08:00",
+     "cierre": "22:00"
+    },
+    {
+     "dia": 2,
+     "abierta": true,
+     "apertura": "08:00",
+     "cierre": "22:00"
+    },
+    {
+     "dia": 3,
+     "abierta": true,
+     "apertura": "08:00",
+     "cierre": "22:00"
+    },
+    {
+     "dia": 4,
+     "abierta": true,
+     "apertura": "08:00",
+     "cierre": "22:00"
+    },
+    {
+     "dia": 5,
+     "abierta": true,
+     "apertura": "08:00",
+     "cierre": "22:00"
+    },
+    {
+     "dia": 6,
+     "abierta": true,
+     "apertura": "08:00",
+     "cierre": "22:00"
+    }
+   ],
+   "delivery": true
+  },
+  "products": [
+   {
+    "id": "D05-P01",
+    "name": "Puca picante con chicharrón",
+    "priceCents": 2200,
+    "available": true,
+    "image": "/imagenes/demo/fotos/puca-picante.webp",
+    "aisle": "Platos ayacuchanos",
+    "featured": true,
+    "description": "Guiso de papa y maní con ají panca, arroz y huevo."
+   },
+   {
+    "id": "D05-P02",
+    "name": "Chicharrón ayacuchano",
+    "priceCents": 2800,
+    "available": true,
+    "image": "/imagenes/demo/fotos/chicharron.webp",
+    "aisle": "Platos ayacuchanos",
+    "featured": true,
+    "description": "Con mote, papa dorada y sarsa de cebolla."
+   },
+   {
+    "id": "D05-P03",
+    "name": "Qapchi con papa nativa",
+    "priceCents": 1200,
+    "available": true,
+    "image": "/imagenes/demo/fotos/qapchi.webp",
+    "aisle": "Entradas",
+    "description": "Queso fresco batido con huacatay y ají."
+   },
+   {
+    "id": "D05-P04",
+    "name": "Patachi",
+    "priceCents": 1400,
+    "available": true,
+    "image": "/imagenes/demo/fotos/caldo.webp",
+    "aisle": "Sopas",
+    "description": "Sopa de trigo con habas y carne."
+   },
+   {
+    "id": "D05-P05",
+    "name": "Mondongo ayacuchano",
+    "priceCents": 1600,
+    "available": true,
+    "image": "/imagenes/demo/fotos/caldo.webp",
+    "aisle": "Sopas"
+   },
+   {
+    "id": "D05-P06",
+    "name": "Tamal ayacuchano",
+    "priceCents": 500,
+    "available": true,
+    "image": "/imagenes/demo/productos/tamal.jpg",
+    "aisle": "Entradas"
+   },
+   {
+    "id": "D05-P07",
+    "name": "Mazamorra morada",
+    "priceCents": 500,
+    "available": true,
+    "image": "/imagenes/demo/fotos/mazamorra.webp",
+    "aisle": "Postres"
+   },
+   {
+    "id": "D05-P08",
+    "name": "Chicha de jora 1 L",
+    "priceCents": 800,
+    "available": true,
+    "image": "/imagenes/demo/fotos/jugo.webp",
+    "aisle": "Bebidas"
+   }
+  ],
+  "staff": []
+ },
+ {
+  "id": "D06",
+  "name": "Picantería Las Tres Ollas",
+  "slug": "las-tres-ollas",
+  "domain": "las-tres-ollas.demo.test",
+  "design": "general-v1",
+  "category": "Restaurante",
+  "coverImage": "/imagenes/demo/fotos/portadas/las-tres-ollas.webp",
+  "logo": "/imagenes/demo/logos/las-tres-ollas.jpg",
+  "plan": "Negocio",
+  "rateBps": 400,
+  "demo": true,
+  "vertical": "restaurantes",
+  "cuisines": [
+   "ayacuchana",
+   "parrillas"
+  ],
+  "tagline": "Sazón de olla de barro",
+  "minOrderCents": 1200,
+  "prepMinutes": 30,
+  "rating": 4.6,
+  "reviews": 390,
+  "orders": 360,
+  "coupons": [],
+  "arte": {
+   "ilustraciones": [
+    "chicharron",
+    "puca-picante",
+    "caldo"
+   ],
+   "fondo": "#feebd3",
+   "colorLogo": "#f28c1b"
+  },
+  "branch": {
+   "id": "D06-1",
+   "name": "Magdalena",
+   "address": "Magdalena, Huamanga (dirección de demostración)",
+   "lat": -13.1526,
+   "lng": -74.2262,
+   "paymentMethods": [
+    "efectivo",
+    "yape",
+    "plin"
+   ],
+   "schedule": [
+    {
+     "dia": 0,
+     "abierta": true,
+     "apertura": "08:00",
+     "cierre": "17:00"
+    },
+    {
+     "dia": 1,
+     "abierta": true,
+     "apertura": "08:00",
+     "cierre": "17:00"
+    },
+    {
+     "dia": 2,
+     "abierta": true,
+     "apertura": "08:00",
+     "cierre": "17:00"
+    },
+    {
+     "dia": 3,
+     "abierta": true,
+     "apertura": "08:00",
+     "cierre": "17:00"
+    },
+    {
+     "dia": 4,
+     "abierta": true,
+     "apertura": "08:00",
+     "cierre": "17:00"
+    },
+    {
+     "dia": 5,
+     "abierta": true,
+     "apertura": "08:00",
+     "cierre": "17:00"
+    },
+    {
+     "dia": 6,
+     "abierta": true,
+     "apertura": "08:00",
+     "cierre": "17:00"
+    }
+   ],
+   "delivery": true
+  },
+  "products": [
+   {
+    "id": "D06-P01",
+    "name": "Menú del día",
+    "priceCents": 1000,
+    "available": true,
+    "image": "/imagenes/demo/fotos/puca-picante.webp",
+    "aisle": "Menú",
+    "featured": true,
+    "description": "Entrada, segundo y refresco."
+   },
+   {
+    "id": "D06-P02",
+    "name": "Chicharrón con mote",
+    "priceCents": 2500,
+    "available": true,
+    "image": "/imagenes/demo/fotos/chicharron.webp",
+    "aisle": "Segundos"
+   },
+   {
+    "id": "D06-P03",
+    "name": "Cuy chactado",
+    "priceCents": 4500,
+    "available": true,
+    "image": "/imagenes/demo/fotos/parrilla.webp",
+    "aisle": "Segundos",
+    "description": "Con papa sancochada y ensalada."
+   },
+   {
+    "id": "D06-P04",
+    "name": "Caldo de cabeza",
+    "priceCents": 1500,
+    "available": true,
+    "image": "/imagenes/demo/fotos/caldo.webp",
+    "aisle": "Sopas"
+   },
+   {
+    "id": "D06-P05",
+    "name": "Puca picante",
+    "priceCents": 1800,
+    "available": true,
+    "image": "/imagenes/demo/fotos/puca-picante.webp",
+    "aisle": "Segundos"
+   },
+   {
+    "id": "D06-P06",
+    "name": "Refresco de cebada 1 L",
+    "priceCents": 600,
+    "available": true,
+    "image": "/imagenes/demo/fotos/jugo.webp",
+    "aisle": "Bebidas"
+   }
+  ],
+  "staff": []
+ },
+ {
+  "id": "D07",
+  "name": "Chifa Linterna Roja",
+  "slug": "chifa-linterna-roja",
+  "domain": "chifa-linterna-roja.demo.test",
+  "design": "general-v1",
+  "category": "Restaurante",
+  "coverImage": "/imagenes/demo/fotos/portadas/chifa-linterna-roja.webp",
+  "logo": "/imagenes/demo/logos/chifa-linterna-roja.jpg",
+  "plan": "Negocio",
+  "rateBps": 400,
+  "demo": true,
+  "vertical": "restaurantes",
+  "cuisines": [
+   "chifa"
+  ],
+  "tagline": "Chaufa al wok y wantán frito",
+  "minOrderCents": 1500,
+  "prepMinutes": 30,
+  "rating": 4.5,
+  "reviews": 720,
+  "orders": 580,
+  "coupons": [],
+  "arte": {
+   "ilustraciones": [
+    "chaufa",
+    "tallarin",
+    "wantan"
+   ],
+   "fondo": "#fce4ec",
+   "colorLogo": "#c0392b"
+  },
+  "branch": {
+   "id": "D07-1",
+   "name": "San Juan Bautista",
+   "address": "San Juan Bautista, Huamanga (dirección de demostración)",
+   "lat": -13.1712,
+   "lng": -74.2143,
+   "paymentMethods": [
+    "efectivo",
+    "yape",
+    "plin"
+   ],
+   "schedule": [
+    {
+     "dia": 0,
+     "abierta": true,
+     "apertura": "11:00",
+     "cierre": "23:00"
+    },
+    {
+     "dia": 1,
+     "abierta": true,
+     "apertura": "11:00",
+     "cierre": "23:00"
+    },
+    {
+     "dia": 2,
+     "abierta": true,
+     "apertura": "11:00",
+     "cierre": "23:00"
+    },
+    {
+     "dia": 3,
+     "abierta": true,
+     "apertura": "11:00",
+     "cierre": "23:00"
+    },
+    {
+     "dia": 4,
+     "abierta": true,
+     "apertura": "11:00",
+     "cierre": "23:00"
+    },
+    {
+     "dia": 5,
+     "abierta": true,
+     "apertura": "11:00",
+     "cierre": "23:00"
+    },
+    {
+     "dia": 6,
+     "abierta": true,
+     "apertura": "11:00",
+     "cierre": "23:00"
+    }
+   ],
+   "delivery": true
+  },
+  "products": [
+   {
+    "id": "D07-P01",
+    "name": "Arroz chaufa especial",
+    "priceCents": 2200,
+    "available": true,
+    "image": "/imagenes/demo/fotos/chaufa.webp",
+    "aisle": "Arroces",
+    "featured": true
+   },
+   {
+    "id": "D07-P02",
+    "name": "Tallarín saltado",
+    "priceCents": 2200,
+    "available": true,
+    "image": "/imagenes/demo/fotos/tallarin.webp",
+    "aisle": "Tallarines",
+    "featured": true
+   },
+   {
+    "id": "D07-P03",
+    "name": "Aeropuerto",
+    "priceCents": 2400,
+    "available": true,
+    "image": "/imagenes/demo/fotos/chaufa.webp",
+    "aisle": "Arroces"
+   },
+   {
+    "id": "D07-P04",
+    "name": "Pollo chi jau kay",
+    "priceCents": 2600,
+    "available": true,
+    "image": "/imagenes/demo/fotos/pollo.webp",
+    "aisle": "Especialidades"
+   },
+   {
+    "id": "D07-P05",
+    "name": "Wantán frito (12)",
+    "priceCents": 1200,
+    "available": true,
+    "image": "/imagenes/demo/fotos/wantan.webp",
+    "aisle": "Entradas"
+   },
+   {
+    "id": "D07-P06",
+    "name": "Sopa wantán",
+    "priceCents": 1400,
+    "available": true,
+    "image": "/imagenes/demo/fotos/wantan.webp",
+    "aisle": "Sopas"
+   },
+   {
+    "id": "D07-P07",
+    "name": "Gaseosa 1 L",
+    "priceCents": 700,
+    "available": true,
+    "image": "/imagenes/demo/fotos/gaseosa.webp",
+    "aisle": "Bebidas"
+   }
+  ],
+  "staff": []
+ },
+ {
+  "id": "D08",
+  "name": "Chifa Jardín de Jade",
+  "slug": "chifa-jardin-de-jade",
+  "domain": "chifa-jardin-de-jade.demo.test",
+  "design": "general-v1",
+  "category": "Restaurante",
+  "coverImage": "/imagenes/demo/fotos/portadas/chifa-jardin-de-jade.webp",
+  "logo": "/imagenes/demo/logos/chifa-jardin-de-jade.jpg",
+  "plan": "Negocio",
+  "rateBps": 400,
+  "demo": true,
+  "vertical": "restaurantes",
+  "cuisines": [
+   "chifa"
+  ],
+  "tagline": "Cocina cantonesa en el centro",
+  "minOrderCents": 2000,
+  "prepMinutes": 35,
+  "rating": 4.1,
+  "reviews": 180,
+  "orders": 150,
+  "coupons": [],
+  "arte": {
+   "ilustraciones": [
+    "tallarin",
+    "chaufa",
+    "wantan"
+   ],
+   "fondo": "#e3f2ea",
+   "colorLogo": "#26704f"
+  },
+  "branch": {
+   "id": "D08-1",
+   "name": "Centro",
+   "address": "Centro, Huamanga (dirección de demostración)",
+   "lat": -13.1607,
+   "lng": -74.2218,
+   "paymentMethods": [
+    "efectivo",
+    "yape",
+    "plin"
+   ],
+   "schedule": [
+    {
+     "dia": 0,
+     "abierta": true,
+     "apertura": "11:00",
+     "cierre": "23:00"
+    },
+    {
+     "dia": 1,
+     "abierta": true,
+     "apertura": "11:00",
+     "cierre": "23:00"
+    },
+    {
+     "dia": 2,
+     "abierta": true,
+     "apertura": "11:00",
+     "cierre": "23:00"
+    },
+    {
+     "dia": 3,
+     "abierta": true,
+     "apertura": "11:00",
+     "cierre": "23:00"
+    },
+    {
+     "dia": 4,
+     "abierta": true,
+     "apertura": "11:00",
+     "cierre": "23:00"
+    },
+    {
+     "dia": 5,
+     "abierta": true,
+     "apertura": "11:00",
+     "cierre": "23:00"
+    },
+    {
+     "dia": 6,
+     "abierta": true,
+     "apertura": "11:00",
+     "cierre": "23:00"
+    }
+   ],
+   "delivery": true
+  },
+  "products": [
+   {
+    "id": "D08-P01",
+    "name": "Chaufa de pollo",
+    "priceCents": 1800,
+    "available": true,
+    "image": "/imagenes/demo/fotos/chaufa.webp",
+    "aisle": "Arroces",
+    "featured": true
+   },
+   {
+    "id": "D08-P02",
+    "name": "Tallarín con pollo y verduras",
+    "priceCents": 2000,
+    "available": true,
+    "image": "/imagenes/demo/fotos/tallarin.webp",
+    "aisle": "Tallarines"
+   },
+   {
+    "id": "D08-P03",
+    "name": "Kam lu wantán",
+    "priceCents": 2600,
+    "available": true,
+    "image": "/imagenes/demo/fotos/wantan.webp",
+    "aisle": "Especialidades"
+   },
+   {
+    "id": "D08-P04",
+    "name": "Sopa fuchifú",
+    "priceCents": 1200,
+    "available": true,
+    "image": "/imagenes/demo/fotos/caldo.webp",
+    "aisle": "Sopas"
+   }
+  ],
+  "staff": []
+ },
+ {
+  "id": "D09",
+  "name": "Burger del Arco",
+  "slug": "burger-del-arco",
+  "domain": "burger-del-arco.demo.test",
+  "design": "general-v1",
+  "category": "Restaurante",
+  "coverImage": "/imagenes/demo/fotos/portadas/burger-del-arco.webp",
+  "logo": "/imagenes/demo/logos/burger-del-arco.jpg",
+  "plan": "Negocio",
+  "rateBps": 400,
+  "demo": true,
+  "vertical": "restaurantes",
+  "cuisines": [
+   "hamburguesas"
+  ],
+  "tagline": "Hamburguesas a la parrilla",
+  "minOrderCents": 1500,
+  "prepMinutes": 25,
+  "rating": 4.6,
+  "reviews": 650,
+  "orders": 700,
+  "coupons": [
+   {
+    "code": "ARCO5",
+    "kind": "monto",
+    "value": 500,
+    "minCents": 2500
+   }
+  ],
+  "arte": {
+   "ilustraciones": [
+    "hamburguesa",
+    "papas",
+    "gaseosa"
+   ],
+   "fondo": "#fff6d6",
+   "colorLogo": "#1d1b2f"
+  },
+  "branch": {
+   "id": "D09-1",
+   "name": "Centro",
+   "address": "Centro, Huamanga (dirección de demostración)",
+   "lat": -13.1563,
+   "lng": -74.2242,
+   "paymentMethods": [
+    "efectivo",
+    "yape",
+    "plin"
+   ],
+   "schedule": [
+    {
+     "dia": 0,
+     "abierta": true,
+     "apertura": "18:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 1,
+     "abierta": true,
+     "apertura": "18:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 2,
+     "abierta": true,
+     "apertura": "18:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 3,
+     "abierta": true,
+     "apertura": "18:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 4,
+     "abierta": true,
+     "apertura": "18:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 5,
+     "abierta": true,
+     "apertura": "18:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 6,
+     "abierta": true,
+     "apertura": "18:00",
+     "cierre": "23:59"
+    }
+   ],
+   "delivery": true
+  },
+  "products": [
+   {
+    "id": "D09-P01",
+    "name": "Hamburguesa del Arco",
+    "priceCents": 1900,
+    "available": true,
+    "image": "/imagenes/demo/fotos/hamburguesa.webp",
+    "aisle": "Hamburguesas",
+    "featured": true,
+    "description": "Carne de res, queso andino, tocino y huevo."
+   },
+   {
+    "id": "D09-P02",
+    "name": "Hamburguesa royal",
+    "priceCents": 1600,
+    "available": true,
+    "image": "/imagenes/demo/fotos/hamburguesa.webp",
+    "aisle": "Hamburguesas"
+   },
+   {
+    "id": "D09-P03",
+    "name": "Hamburguesa de pollo",
+    "priceCents": 1400,
+    "available": true,
+    "image": "/imagenes/demo/fotos/hamburguesa.webp",
+    "aisle": "Hamburguesas"
+   },
+   {
+    "id": "D09-P04",
+    "name": "Sánguche de chicharrón",
+    "priceCents": 1500,
+    "available": true,
+    "image": "/imagenes/demo/fotos/sandwich.webp",
+    "aisle": "Sánguches",
+    "featured": true
+   },
+   {
+    "id": "D09-P05",
+    "name": "Salchipapa especial",
+    "priceCents": 1400,
+    "available": true,
+    "image": "/imagenes/demo/fotos/salchipapa.webp",
+    "aisle": "Piqueos"
+   },
+   {
+    "id": "D09-P06",
+    "name": "Papas nativas fritas",
+    "priceCents": 900,
+    "available": true,
+    "image": "/imagenes/demo/fotos/papas.webp",
+    "aisle": "Piqueos"
+   },
+   {
+    "id": "D09-P07",
+    "name": "Milkshake de lúcuma",
+    "priceCents": 1200,
+    "available": true,
+    "image": "/imagenes/demo/fotos/helado.webp",
+    "aisle": "Bebidas"
+   }
+  ],
+  "staff": []
+ },
+ {
+  "id": "D10",
+  "name": "Cevichería Mar de Altura",
+  "slug": "mar-de-altura",
+  "domain": "mar-de-altura.demo.test",
+  "design": "general-v1",
+  "category": "Restaurante",
+  "coverImage": "/imagenes/demo/fotos/portadas/mar-de-altura.webp",
+  "logo": "/imagenes/demo/logos/mar-de-altura.jpg",
+  "plan": "Negocio",
+  "rateBps": 400,
+  "demo": true,
+  "vertical": "restaurantes",
+  "cuisines": [
+   "ceviches"
+  ],
+  "tagline": "Ceviche fresco todos los días",
+  "minOrderCents": 2500,
+  "prepMinutes": 25,
+  "rating": 4.4,
+  "reviews": 300,
+  "orders": 260,
+  "coupons": [],
+  "arte": {
+   "ilustraciones": [
+    "ceviche",
+    "chicharron",
+    "jugo"
+   ],
+   "fondo": "#e8eef8",
+   "colorLogo": "#2e86c1"
+  },
+  "branch": {
+   "id": "D10-1",
+   "name": "Belén",
+   "address": "Belén, Huamanga (dirección de demostración)",
+   "lat": -13.1631,
+   "lng": -74.2312,
+   "paymentMethods": [
+    "efectivo",
+    "yape",
+    "plin"
+   ],
+   "schedule": [
+    {
+     "dia": 0,
+     "abierta": true,
+     "apertura": "10:00",
+     "cierre": "17:00"
+    },
+    {
+     "dia": 1,
+     "abierta": true,
+     "apertura": "10:00",
+     "cierre": "17:00"
+    },
+    {
+     "dia": 2,
+     "abierta": true,
+     "apertura": "10:00",
+     "cierre": "17:00"
+    },
+    {
+     "dia": 3,
+     "abierta": true,
+     "apertura": "10:00",
+     "cierre": "17:00"
+    },
+    {
+     "dia": 4,
+     "abierta": true,
+     "apertura": "10:00",
+     "cierre": "17:00"
+    },
+    {
+     "dia": 5,
+     "abierta": true,
+     "apertura": "10:00",
+     "cierre": "17:00"
+    },
+    {
+     "dia": 6,
+     "abierta": true,
+     "apertura": "10:00",
+     "cierre": "17:00"
+    }
+   ],
+   "delivery": true
+  },
+  "products": [
+   {
+    "id": "D10-P01",
+    "name": "Ceviche de trucha",
+    "priceCents": 2500,
+    "available": true,
+    "image": "/imagenes/demo/fotos/ceviche.webp",
+    "aisle": "Ceviches",
+    "featured": true,
+    "description": "Trucha andina, limón, cebolla, camote y choclo."
+   },
+   {
+    "id": "D10-P02",
+    "name": "Ceviche mixto",
+    "priceCents": 3200,
+    "available": true,
+    "image": "/imagenes/demo/fotos/ceviche.webp",
+    "aisle": "Ceviches"
+   },
+   {
+    "id": "D10-P03",
+    "name": "Leche de tigre",
+    "priceCents": 1500,
+    "available": true,
+    "image": "/imagenes/demo/fotos/ceviche.webp",
+    "aisle": "Entradas"
+   },
+   {
+    "id": "D10-P04",
+    "name": "Chicharrón de trucha",
+    "priceCents": 2800,
+    "available": true,
+    "image": "/imagenes/demo/fotos/chicharron.webp",
+    "aisle": "Fritos"
+   },
+   {
+    "id": "D10-P05",
+    "name": "Arroz con mariscos",
+    "priceCents": 3000,
+    "available": true,
+    "image": "/imagenes/demo/fotos/chaufa.webp",
+    "aisle": "Arroces"
+   },
+   {
+    "id": "D10-P06",
+    "name": "Limonada frozen",
+    "priceCents": 900,
+    "available": true,
+    "image": "/imagenes/demo/fotos/jugo.webp",
+    "aisle": "Bebidas"
+   }
+  ],
+  "staff": []
+ },
+ {
+  "id": "D11",
+  "name": "El Fogón Andino",
+  "slug": "fogon-andino",
+  "domain": "fogon-andino.demo.test",
+  "design": "general-v1",
+  "category": "Restaurante",
+  "coverImage": "/imagenes/demo/fotos/portadas/fogon-andino.webp",
+  "logo": "/imagenes/demo/logos/fogon-andino.jpg",
+  "plan": "Negocio",
+  "rateBps": 400,
+  "demo": true,
+  "vertical": "restaurantes",
+  "cuisines": [
+   "parrillas"
+  ],
+  "tagline": "Parrillas y anticuchos",
+  "minOrderCents": 3000,
+  "prepMinutes": 40,
+  "rating": 4.5,
+  "reviews": 410,
+  "orders": 330,
+  "coupons": [],
+  "arte": {
+   "ilustraciones": [
+    "parrilla",
+    "anticucho",
+    "cerveza"
+   ],
+   "fondo": "#fdeee3",
+   "colorLogo": "#7a2e14"
+  },
+  "branch": {
+   "id": "D11-1",
+   "name": "Andrés A. Cáceres",
+   "address": "Andrés A. Cáceres, Huamanga (dirección de demostración)",
+   "lat": -13.1552,
+   "lng": -74.2071,
+   "paymentMethods": [
+    "efectivo",
+    "yape",
+    "plin"
+   ],
+   "schedule": [
+    {
+     "dia": 0,
+     "abierta": true,
+     "apertura": "18:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 1,
+     "abierta": true,
+     "apertura": "18:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 2,
+     "abierta": true,
+     "apertura": "18:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 3,
+     "abierta": true,
+     "apertura": "18:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 4,
+     "abierta": true,
+     "apertura": "18:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 5,
+     "abierta": true,
+     "apertura": "18:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 6,
+     "abierta": true,
+     "apertura": "18:00",
+     "cierre": "23:59"
+    }
+   ],
+   "delivery": true
+  },
+  "products": [
+   {
+    "id": "D11-P01",
+    "name": "Parrilla para dos",
+    "priceCents": 7900,
+    "available": true,
+    "image": "/imagenes/demo/fotos/parrilla.webp",
+    "aisle": "Parrillas",
+    "featured": true
+   },
+   {
+    "id": "D11-P02",
+    "name": "Bife a la parrilla",
+    "priceCents": 4200,
+    "available": true,
+    "image": "/imagenes/demo/fotos/parrilla.webp",
+    "aisle": "Parrillas"
+   },
+   {
+    "id": "D11-P03",
+    "name": "Anticuchos de corazón",
+    "priceCents": 1800,
+    "available": true,
+    "image": "/imagenes/demo/fotos/anticucho.webp",
+    "aisle": "Anticuchos",
+    "featured": true
+   },
+   {
+    "id": "D11-P04",
+    "name": "Choripán",
+    "priceCents": 1200,
+    "available": true,
+    "image": "/imagenes/demo/fotos/sandwich.webp",
+    "aisle": "Entradas"
+   },
+   {
+    "id": "D11-P05",
+    "name": "Papas doradas",
+    "priceCents": 900,
+    "available": true,
+    "image": "/imagenes/demo/fotos/papa.webp",
+    "aisle": "Acompañamientos"
+   }
+  ],
+  "staff": []
+ },
+ {
+  "id": "D12",
+  "name": "Verde Quinua",
+  "slug": "verde-quinua",
+  "domain": "verde-quinua.demo.test",
+  "design": "general-v1",
+  "category": "Restaurante",
+  "coverImage": "/imagenes/demo/fotos/portadas/verde-quinua.webp",
+  "logo": "/imagenes/demo/logos/verde-quinua.jpg",
+  "plan": "Negocio",
+  "rateBps": 400,
+  "demo": true,
+  "vertical": "restaurantes",
+  "cuisines": [
+   "saludable"
+  ],
+  "tagline": "Bowls y ensaladas con granos andinos",
+  "minOrderCents": 1500,
+  "prepMinutes": 20,
+  "rating": 4.7,
+  "reviews": 220,
+  "orders": 190,
+  "coupons": [],
+  "arte": {
+   "ilustraciones": [
+    "bowl",
+    "ensalada",
+    "jugo"
+   ],
+   "fondo": "#e3f2ea",
+   "colorLogo": "#4c9a3f"
+  },
+  "branch": {
+   "id": "D12-1",
+   "name": "Centro",
+   "address": "Centro, Huamanga (dirección de demostración)",
+   "lat": -13.1595,
+   "lng": -74.2208,
+   "paymentMethods": [
+    "efectivo",
+    "yape",
+    "plin"
+   ],
+   "schedule": [
+    {
+     "dia": 0,
+     "abierta": true,
+     "apertura": "08:00",
+     "cierre": "20:00"
+    },
+    {
+     "dia": 1,
+     "abierta": true,
+     "apertura": "08:00",
+     "cierre": "20:00"
+    },
+    {
+     "dia": 2,
+     "abierta": true,
+     "apertura": "08:00",
+     "cierre": "20:00"
+    },
+    {
+     "dia": 3,
+     "abierta": true,
+     "apertura": "08:00",
+     "cierre": "20:00"
+    },
+    {
+     "dia": 4,
+     "abierta": true,
+     "apertura": "08:00",
+     "cierre": "20:00"
+    },
+    {
+     "dia": 5,
+     "abierta": true,
+     "apertura": "08:00",
+     "cierre": "20:00"
+    },
+    {
+     "dia": 6,
+     "abierta": true,
+     "apertura": "08:00",
+     "cierre": "20:00"
+    }
+   ],
+   "delivery": true
+  },
+  "products": [
+   {
+    "id": "D12-P01",
+    "name": "Bowl de quinua y pollo",
+    "priceCents": 2200,
+    "available": true,
+    "image": "/imagenes/demo/fotos/bowl.webp",
+    "aisle": "Bowls",
+    "featured": true
+   },
+   {
+    "id": "D12-P02",
+    "name": "Bowl vegano de tarwi",
+    "priceCents": 2000,
+    "available": true,
+    "image": "/imagenes/demo/fotos/bowl.webp",
+    "aisle": "Bowls"
+   },
+   {
+    "id": "D12-P03",
+    "name": "Ensalada andina",
+    "priceCents": 1800,
+    "available": true,
+    "image": "/imagenes/demo/fotos/ensalada.webp",
+    "aisle": "Ensaladas"
+   },
+   {
+    "id": "D12-P04",
+    "name": "Jugo verde",
+    "priceCents": 900,
+    "available": true,
+    "image": "/imagenes/demo/fotos/jugo.webp",
+    "aisle": "Jugos"
+   },
+   {
+    "id": "D12-P05",
+    "name": "Jugo de papaya",
+    "priceCents": 800,
+    "available": true,
+    "image": "/imagenes/demo/fotos/jugo.webp",
+    "aisle": "Jugos"
+   }
+  ],
+  "staff": []
+ },
+ {
+  "id": "D13",
+  "name": "Sanguchería La Esquina",
+  "slug": "sangucheria-la-esquina",
+  "domain": "sangucheria-la-esquina.demo.test",
+  "design": "general-v1",
+  "category": "Restaurante",
+  "coverImage": "/imagenes/demo/fotos/portadas/sangucheria-la-esquina.webp",
+  "logo": "/imagenes/demo/logos/sangucheria-la-esquina.jpg",
+  "plan": "Negocio",
+  "rateBps": 400,
+  "demo": true,
+  "vertical": "restaurantes",
+  "cuisines": [
+   "hamburguesas"
+  ],
+  "tagline": "Sánguches desde temprano",
+  "minOrderCents": 1000,
+  "prepMinutes": 15,
+  "rating": 4.2,
+  "reviews": 150,
+  "orders": 210,
+  "coupons": [],
+  "arte": {
+   "ilustraciones": [
+    "sandwich",
+    "jugo",
+    "cafe"
+   ],
+   "fondo": "#feebd3",
+   "colorLogo": "#f28c1b"
+  },
+  "branch": {
+   "id": "D13-1",
+   "name": "Belén",
+   "address": "Belén, Huamanga (dirección de demostración)",
+   "lat": -13.164,
+   "lng": -74.229,
+   "paymentMethods": [
+    "efectivo",
+    "yape",
+    "plin"
+   ],
+   "schedule": [
+    {
+     "dia": 0,
+     "abierta": true,
+     "apertura": "06:00",
+     "cierre": "13:00"
+    },
+    {
+     "dia": 1,
+     "abierta": true,
+     "apertura": "06:00",
+     "cierre": "13:00"
+    },
+    {
+     "dia": 2,
+     "abierta": true,
+     "apertura": "06:00",
+     "cierre": "13:00"
+    },
+    {
+     "dia": 3,
+     "abierta": true,
+     "apertura": "06:00",
+     "cierre": "13:00"
+    },
+    {
+     "dia": 4,
+     "abierta": true,
+     "apertura": "06:00",
+     "cierre": "13:00"
+    },
+    {
+     "dia": 5,
+     "abierta": true,
+     "apertura": "06:00",
+     "cierre": "13:00"
+    },
+    {
+     "dia": 6,
+     "abierta": true,
+     "apertura": "06:00",
+     "cierre": "13:00"
+    }
+   ],
+   "delivery": true
+  },
+  "products": [
+   {
+    "id": "D13-P01",
+    "name": "Sánguche de chicharrón",
+    "priceCents": 1000,
+    "available": true,
+    "image": "/imagenes/demo/fotos/sandwich.webp",
+    "aisle": "Sánguches",
+    "featured": true
+   },
+   {
+    "id": "D13-P02",
+    "name": "Sánguche de pollo",
+    "priceCents": 900,
+    "available": true,
+    "image": "/imagenes/demo/fotos/sandwich.webp",
+    "aisle": "Sánguches"
+   },
+   {
+    "id": "D13-P03",
+    "name": "Sánguche de queso andino",
+    "priceCents": 700,
+    "available": true,
+    "image": "/imagenes/demo/fotos/sandwich.webp",
+    "aisle": "Sánguches"
+   },
+   {
+    "id": "D13-P04",
+    "name": "Jugo surtido",
+    "priceCents": 700,
+    "available": true,
+    "image": "/imagenes/demo/fotos/jugo.webp",
+    "aisle": "Bebidas"
+   },
+   {
+    "id": "D13-P05",
+    "name": "Café pasado",
+    "priceCents": 500,
+    "available": true,
+    "image": "/imagenes/demo/fotos/cafe.webp",
+    "aisle": "Bebidas"
+   }
+  ],
+  "staff": []
+ },
+ {
+  "id": "D14",
+  "name": "Pastelería Dulce Retablo",
+  "slug": "dulce-retablo",
+  "domain": "dulce-retablo.demo.test",
+  "design": "general-v1",
+  "category": "Pastelería y café",
+  "coverImage": "/imagenes/demo/fotos/portadas/dulce-retablo.webp",
+  "logo": "/imagenes/demo/logos/dulce-retablo.jpg",
+  "plan": "Negocio",
+  "rateBps": 400,
+  "demo": true,
+  "vertical": "pasteleria",
+  "cuisines": [
+   "postres",
+   "cafe"
+  ],
+  "tagline": "Tortas, alfajores y café",
+  "minOrderCents": 1000,
+  "prepMinutes": 20,
+  "rating": 4.8,
+  "reviews": 540,
+  "orders": 480,
+  "coupons": [
+   {
+    "code": "DULCE10",
+    "kind": "porcentaje",
+    "value": 10,
+    "minCents": 2000
+   }
+  ],
+  "arte": {
+   "ilustraciones": [
+    "torta",
+    "cafe",
+    "galletas"
+   ],
+   "fondo": "#fce4ec",
+   "colorLogo": "#d6084c"
+  },
+  "branch": {
+   "id": "D14-1",
+   "name": "Centro",
+   "address": "Centro, Huamanga (dirección de demostración)",
+   "lat": -13.1585,
+   "lng": -74.2236,
+   "paymentMethods": [
+    "efectivo",
+    "yape",
+    "plin"
+   ],
+   "schedule": [
+    {
+     "dia": 0,
+     "abierta": true,
+     "apertura": "08:00",
+     "cierre": "22:00"
+    },
+    {
+     "dia": 1,
+     "abierta": true,
+     "apertura": "08:00",
+     "cierre": "22:00"
+    },
+    {
+     "dia": 2,
+     "abierta": true,
+     "apertura": "08:00",
+     "cierre": "22:00"
+    },
+    {
+     "dia": 3,
+     "abierta": true,
+     "apertura": "08:00",
+     "cierre": "22:00"
+    },
+    {
+     "dia": 4,
+     "abierta": true,
+     "apertura": "08:00",
+     "cierre": "22:00"
+    },
+    {
+     "dia": 5,
+     "abierta": true,
+     "apertura": "08:00",
+     "cierre": "22:00"
+    },
+    {
+     "dia": 6,
+     "abierta": true,
+     "apertura": "08:00",
+     "cierre": "22:00"
+    }
+   ],
+   "delivery": true
+  },
+  "products": [
+   {
+    "id": "D14-P01",
+    "name": "Torta de chocolate (tajada)",
+    "priceCents": 900,
+    "available": true,
+    "image": "/imagenes/demo/fotos/torta.webp",
+    "aisle": "Tortas",
+    "featured": true
+   },
+   {
+    "id": "D14-P02",
+    "name": "Torta tres leches entera",
+    "priceCents": 6500,
+    "available": true,
+    "image": "/imagenes/demo/fotos/torta-entera.webp",
+    "aisle": "Tortas",
+    "description": "Para 12 porciones. Pedido con 2 horas."
+   },
+   {
+    "id": "D14-P03",
+    "name": "Alfajores de maicena (6)",
+    "priceCents": 1200,
+    "available": true,
+    "image": "/imagenes/demo/fotos/galletas.webp",
+    "aisle": "Dulces",
+    "featured": true
+   },
+   {
+    "id": "D14-P04",
+    "name": "Helado artesanal",
+    "priceCents": 800,
+    "available": true,
+    "image": "/imagenes/demo/fotos/helado.webp",
+    "aisle": "Helados"
+   },
+   {
+    "id": "D14-P05",
+    "name": "Café americano",
+    "priceCents": 600,
+    "available": true,
+    "image": "/imagenes/demo/fotos/cafe.webp",
+    "aisle": "Café"
+   },
+   {
+    "id": "D14-P06",
+    "name": "Capuchino",
+    "priceCents": 900,
+    "available": true,
+    "image": "/imagenes/demo/fotos/cafe.webp",
+    "aisle": "Café"
+   }
+  ],
+  "staff": []
+ },
+ {
+  "id": "D15",
+  "name": "Panadería El Horno Viejo",
+  "slug": "panaderia-santa-ana",
+  "domain": "panaderia-santa-ana.demo.test",
+  "design": "general-v1",
+  "category": "Pastelería y café",
+  "coverImage": "/imagenes/demo/fotos/portadas/panaderia-santa-ana.webp",
+  "logo": "/imagenes/demo/logos/panaderia-santa-ana.jpg",
+  "plan": "Negocio",
+  "rateBps": 400,
+  "demo": true,
+  "vertical": "pasteleria",
+  "cuisines": [
+   "postres"
+  ],
+  "tagline": "Chapla y wawas recién horneadas",
+  "minOrderCents": 500,
+  "prepMinutes": 15,
+  "rating": 4.9,
+  "reviews": 860,
+  "orders": 900,
+  "coupons": [],
+  "arte": {
+   "ilustraciones": [
+    "pan",
+    "wawa",
+    "cafe"
+   ],
+   "fondo": "#fff6d6",
+   "colorLogo": "#c98235"
+  },
+  "branch": {
+   "id": "D15-1",
+   "name": "Santa Ana",
+   "address": "Santa Ana, Huamanga (dirección de demostración)",
+   "lat": -13.1679,
+   "lng": -74.2251,
+   "paymentMethods": [
+    "efectivo",
+    "yape",
+    "plin"
+   ],
+   "schedule": [
+    {
+     "dia": 0,
+     "abierta": true,
+     "apertura": "06:00",
+     "cierre": "13:00"
+    },
+    {
+     "dia": 1,
+     "abierta": true,
+     "apertura": "06:00",
+     "cierre": "13:00"
+    },
+    {
+     "dia": 2,
+     "abierta": true,
+     "apertura": "06:00",
+     "cierre": "13:00"
+    },
+    {
+     "dia": 3,
+     "abierta": true,
+     "apertura": "06:00",
+     "cierre": "13:00"
+    },
+    {
+     "dia": 4,
+     "abierta": true,
+     "apertura": "06:00",
+     "cierre": "13:00"
+    },
+    {
+     "dia": 5,
+     "abierta": true,
+     "apertura": "06:00",
+     "cierre": "13:00"
+    },
+    {
+     "dia": 6,
+     "abierta": true,
+     "apertura": "06:00",
+     "cierre": "13:00"
+    }
+   ],
+   "delivery": true
+  },
+  "products": [
+   {
+    "id": "D15-P01",
+    "name": "Chapla ayacuchana (5)",
+    "priceCents": 300,
+    "available": true,
+    "image": "/imagenes/demo/fotos/pan.webp",
+    "aisle": "Panes",
+    "featured": true,
+    "unit": "5 unidades"
+   },
+   {
+    "id": "D15-P02",
+    "name": "Pan de yema (5)",
+    "priceCents": 300,
+    "available": true,
+    "image": "/imagenes/demo/fotos/pan.webp",
+    "aisle": "Panes",
+    "unit": "5 unidades"
+   },
+   {
+    "id": "D15-P03",
+    "name": "Wawa de pan",
+    "priceCents": 500,
+    "available": true,
+    "image": "/imagenes/demo/fotos/wawa.webp",
+    "aisle": "Panes",
+    "featured": true
+   },
+   {
+    "id": "D15-P04",
+    "name": "Empanada dulce",
+    "priceCents": 250,
+    "available": true,
+    "image": "/imagenes/demo/fotos/empanada.webp",
+    "aisle": "Dulces"
+   },
+   {
+    "id": "D15-P05",
+    "name": "Bizcocho",
+    "priceCents": 300,
+    "available": true,
+    "image": "/imagenes/demo/fotos/torta.webp",
+    "aisle": "Dulces"
+   },
+   {
+    "id": "D15-P06",
+    "name": "Café con leche",
+    "priceCents": 400,
+    "available": true,
+    "image": "/imagenes/demo/fotos/cafe.webp",
+    "aisle": "Bebidas"
+   }
+  ],
+  "staff": []
+ },
+ {
+  "id": "D16",
+  "name": "Café Alto Retablo",
+  "slug": "cafe-alto-retablo",
+  "domain": "cafe-alto-retablo.demo.test",
+  "design": "general-v1",
+  "category": "Pastelería y café",
+  "coverImage": "/imagenes/demo/fotos/portadas/cafe-alto-retablo.webp",
+  "logo": "/imagenes/demo/logos/cafe-alto-retablo.jpg",
+  "plan": "Negocio",
+  "rateBps": 400,
+  "demo": true,
+  "vertical": "pasteleria",
+  "cuisines": [
+   "cafe",
+   "postres"
+  ],
+  "tagline": "Café de los valles de Ayacucho",
+  "minOrderCents": 800,
+  "prepMinutes": 15,
+  "rating": 4.6,
+  "reviews": 330,
+  "orders": 280,
+  "coupons": [],
+  "arte": {
+   "ilustraciones": [
+    "cafe",
+    "torta",
+    "galletas"
+   ],
+   "fondo": "#feebd3",
+   "colorLogo": "#6b3a1f"
+  },
+  "branch": {
+   "id": "D16-1",
+   "name": "Centro",
+   "address": "Centro, Huamanga (dirección de demostración)",
+   "lat": -13.1592,
+   "lng": -74.2245,
+   "paymentMethods": [
+    "efectivo",
+    "yape",
+    "plin"
+   ],
+   "schedule": [
+    {
+     "dia": 0,
+     "abierta": true,
+     "apertura": "08:00",
+     "cierre": "21:00"
+    },
+    {
+     "dia": 1,
+     "abierta": true,
+     "apertura": "08:00",
+     "cierre": "21:00"
+    },
+    {
+     "dia": 2,
+     "abierta": true,
+     "apertura": "08:00",
+     "cierre": "21:00"
+    },
+    {
+     "dia": 3,
+     "abierta": true,
+     "apertura": "08:00",
+     "cierre": "21:00"
+    },
+    {
+     "dia": 4,
+     "abierta": true,
+     "apertura": "08:00",
+     "cierre": "21:00"
+    },
+    {
+     "dia": 5,
+     "abierta": true,
+     "apertura": "08:00",
+     "cierre": "21:00"
+    },
+    {
+     "dia": 6,
+     "abierta": true,
+     "apertura": "08:00",
+     "cierre": "21:00"
+    }
+   ],
+   "delivery": true
+  },
+  "products": [
+   {
+    "id": "D16-P01",
+    "name": "Espresso",
+    "priceCents": 500,
+    "available": true,
+    "image": "/imagenes/demo/fotos/cafe.webp",
+    "aisle": "Café",
+    "featured": true
+   },
+   {
+    "id": "D16-P02",
+    "name": "Latte",
+    "priceCents": 900,
+    "available": true,
+    "image": "/imagenes/demo/fotos/cafe.webp",
+    "aisle": "Café"
+   },
+   {
+    "id": "D16-P03",
+    "name": "Cheesecake de aguaymanto",
+    "priceCents": 1200,
+    "available": true,
+    "image": "/imagenes/demo/fotos/torta.webp",
+    "aisle": "Postres",
+    "featured": true
+   },
+   {
+    "id": "D16-P04",
+    "name": "Galletas de quinua",
+    "priceCents": 600,
+    "available": true,
+    "image": "/imagenes/demo/fotos/galletas.webp",
+    "aisle": "Postres"
+   },
+   {
+    "id": "D16-P05",
+    "name": "Café en grano 250 g",
+    "priceCents": 2800,
+    "available": true,
+    "image": "/imagenes/demo/fotos/cafe.webp",
+    "aisle": "Para llevar",
+    "unit": "250 g"
+   }
+  ],
+  "staff": []
+ },
+ {
+  "id": "D17",
+  "name": "Mercado Fresco Huamanga",
+  "slug": "mercado-fresco",
+  "domain": "mercado-fresco.demo.test",
+  "design": "general-v1",
+  "category": "Mercado",
+  "coverImage": "/imagenes/demo/fotos/portadas/mercado-fresco.webp",
+  "logo": "/imagenes/demo/logos/mercado-fresco.jpg",
+  "plan": "Negocio",
+  "rateBps": 400,
+  "demo": true,
+  "vertical": "mercado",
+  "cuisines": [],
+  "tagline": "Frutas, verduras y abarrotes a tu puerta",
+  "minOrderCents": 2000,
+  "prepMinutes": 45,
+  "rating": 4.5,
+  "reviews": 410,
+  "orders": 520,
+  "coupons": [
+   {
+    "code": "FRESCO8",
+    "kind": "monto",
+    "value": 800,
+    "minCents": 6000
+   }
+  ],
+  "arte": {
+   "ilustraciones": [
+    "frutas",
+    "verduras",
+    "arroz"
+   ],
+   "fondo": "#e3f2ea",
+   "colorLogo": "#26704f"
+  },
+  "branch": {
+   "id": "D17-1",
+   "name": "Centro",
+   "address": "Centro, Huamanga (dirección de demostración)",
+   "lat": -13.1617,
+   "lng": -74.2203,
+   "paymentMethods": [
+    "efectivo",
+    "yape",
+    "plin"
+   ],
+   "schedule": [
+    {
+     "dia": 0,
+     "abierta": true,
+     "apertura": "07:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 1,
+     "abierta": true,
+     "apertura": "07:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 2,
+     "abierta": true,
+     "apertura": "07:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 3,
+     "abierta": true,
+     "apertura": "07:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 4,
+     "abierta": true,
+     "apertura": "07:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 5,
+     "abierta": true,
+     "apertura": "07:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 6,
+     "abierta": true,
+     "apertura": "07:00",
+     "cierre": "23:59"
+    }
+   ],
+   "delivery": true
+  },
+  "products": [
+   {
+    "id": "D17-P01",
+    "name": "Palta fuerte",
+    "priceCents": 900,
+    "available": true,
+    "image": "/imagenes/demo/fotos/verduras.webp",
+    "aisle": "Frutas y verduras",
+    "unit": "kg",
+    "stock": 40,
+    "featured": true
+   },
+   {
+    "id": "D17-P02",
+    "name": "Plátano de seda",
+    "priceCents": 450,
+    "available": true,
+    "image": "/imagenes/demo/fotos/frutas.webp",
+    "aisle": "Frutas y verduras",
+    "unit": "kg",
+    "stock": 60
+   },
+   {
+    "id": "D17-P03",
+    "name": "Manzana delicia",
+    "priceCents": 650,
+    "available": true,
+    "image": "/imagenes/demo/fotos/frutas.webp",
+    "aisle": "Frutas y verduras",
+    "unit": "kg",
+    "stock": 35
+   },
+   {
+    "id": "D17-P04",
+    "name": "Tomate",
+    "priceCents": 380,
+    "available": true,
+    "image": "/imagenes/demo/fotos/verduras.webp",
+    "aisle": "Frutas y verduras",
+    "unit": "kg",
+    "stock": 50
+   },
+   {
+    "id": "D17-P05",
+    "name": "Zanahoria",
+    "priceCents": 250,
+    "available": true,
+    "image": "/imagenes/demo/fotos/verduras.webp",
+    "aisle": "Frutas y verduras",
+    "unit": "kg",
+    "stock": 45
+   },
+   {
+    "id": "D17-P06",
+    "name": "Papa nativa",
+    "priceCents": 400,
+    "available": true,
+    "image": "/imagenes/demo/fotos/papa.webp",
+    "aisle": "Frutas y verduras",
+    "unit": "kg",
+    "stock": 80,
+    "featured": true
+   },
+   {
+    "id": "D17-P07",
+    "name": "Arroz extra 5 kg",
+    "priceCents": 2290,
+    "available": true,
+    "image": "/imagenes/demo/fotos/arroz.webp",
+    "aisle": "Abarrotes",
+    "unit": "5 kg",
+    "stock": 25,
+    "featured": true
+   },
+   {
+    "id": "D17-P08",
+    "name": "Azúcar rubia 1 kg",
+    "priceCents": 420,
+    "available": true,
+    "image": "/imagenes/demo/fotos/azucar.webp",
+    "aisle": "Abarrotes",
+    "unit": "1 kg",
+    "stock": 40
+   },
+   {
+    "id": "D17-P09",
+    "name": "Fideos tallarín 500 g",
+    "priceCents": 380,
+    "available": true,
+    "image": "/imagenes/demo/fotos/fideos.webp",
+    "aisle": "Abarrotes",
+    "unit": "500 g",
+    "stock": 50
+   },
+   {
+    "id": "D17-P10",
+    "name": "Aceite vegetal 1 L",
+    "priceCents": 1090,
+    "available": true,
+    "image": "/imagenes/demo/fotos/aceite.webp",
+    "aisle": "Abarrotes",
+    "unit": "1 L",
+    "stock": 30
+   },
+   {
+    "id": "D17-P11",
+    "name": "Huevos (15)",
+    "priceCents": 1350,
+    "available": true,
+    "image": "/imagenes/demo/fotos/huevos.webp",
+    "aisle": "Lácteos y huevos",
+    "unit": "15 unidades",
+    "stock": 20,
+    "featured": true
+   },
+   {
+    "id": "D17-P12",
+    "name": "Leche fresca 1 L",
+    "priceCents": 520,
+    "available": true,
+    "image": "/imagenes/demo/fotos/leche.webp",
+    "aisle": "Lácteos y huevos",
+    "unit": "1 L",
+    "stock": 30
+   },
+   {
+    "id": "D17-P13",
+    "name": "Queso fresco andino",
+    "priceCents": 1800,
+    "available": true,
+    "image": "/imagenes/demo/fotos/queso.webp",
+    "aisle": "Lácteos y huevos",
+    "unit": "kg",
+    "stock": 12
+   },
+   {
+    "id": "D17-P14",
+    "name": "Yogur de fresa 1 L",
+    "priceCents": 790,
+    "available": true,
+    "image": "/imagenes/demo/fotos/yogur.webp",
+    "aisle": "Lácteos y huevos",
+    "unit": "1 L",
+    "stock": 18
+   },
+   {
+    "id": "D17-P15",
+    "name": "Detergente 1 kg",
+    "priceCents": 1290,
+    "available": true,
+    "image": "/imagenes/demo/fotos/detergente.webp",
+    "aisle": "Limpieza",
+    "unit": "1 kg",
+    "stock": 15
+   },
+   {
+    "id": "D17-P16",
+    "name": "Papel higiénico (4)",
+    "priceCents": 690,
+    "available": true,
+    "image": "/imagenes/demo/fotos/papel.webp",
+    "aisle": "Limpieza",
+    "unit": "4 rollos",
+    "stock": 22
+   }
+  ],
+  "staff": []
+ },
+ {
+  "id": "D18",
+  "name": "Súper Ahorro del Barrio",
+  "slug": "super-ahorro",
+  "domain": "super-ahorro.demo.test",
+  "design": "general-v1",
+  "category": "Mercado",
+  "coverImage": "/imagenes/demo/fotos/portadas/super-ahorro.webp",
+  "logo": "/imagenes/demo/logos/super-ahorro.jpg",
+  "plan": "Negocio",
+  "rateBps": 400,
+  "demo": true,
+  "vertical": "mercado",
+  "cuisines": [],
+  "tagline": "Todo para la semana",
+  "minOrderCents": 3000,
+  "prepMinutes": 50,
+  "rating": 4.2,
+  "reviews": 190,
+  "orders": 230,
+  "coupons": [],
+  "arte": {
+   "ilustraciones": [
+    "arroz",
+    "aceite",
+    "huevos"
+   ],
+   "fondo": "#e8eef8",
+   "colorLogo": "#2e86c1"
+  },
+  "branch": {
+   "id": "D18-1",
+   "name": "Jesús Nazareno",
+   "address": "Jesús Nazareno, Huamanga (dirección de demostración)",
+   "lat": -13.1475,
+   "lng": -74.2214,
+   "paymentMethods": [
+    "efectivo",
+    "yape",
+    "plin"
+   ],
+   "schedule": [
+    {
+     "dia": 0,
+     "abierta": true,
+     "apertura": "07:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 1,
+     "abierta": true,
+     "apertura": "07:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 2,
+     "abierta": true,
+     "apertura": "07:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 3,
+     "abierta": true,
+     "apertura": "07:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 4,
+     "abierta": true,
+     "apertura": "07:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 5,
+     "abierta": true,
+     "apertura": "07:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 6,
+     "abierta": true,
+     "apertura": "07:00",
+     "cierre": "23:59"
+    }
+   ],
+   "delivery": true
+  },
+  "products": [
+   {
+    "id": "D18-P01",
+    "name": "Arroz superior 1 kg",
+    "priceCents": 480,
+    "available": true,
+    "image": "/imagenes/demo/fotos/arroz.webp",
+    "aisle": "Abarrotes",
+    "unit": "1 kg",
+    "stock": 60,
+    "featured": true
+   },
+   {
+    "id": "D18-P02",
+    "name": "Aceite 900 ml",
+    "priceCents": 990,
+    "available": true,
+    "image": "/imagenes/demo/fotos/aceite.webp",
+    "aisle": "Abarrotes",
+    "unit": "900 ml",
+    "stock": 30
+   },
+   {
+    "id": "D18-P03",
+    "name": "Fideos spaghetti 1 kg",
+    "priceCents": 650,
+    "available": true,
+    "image": "/imagenes/demo/fotos/fideos.webp",
+    "aisle": "Abarrotes",
+    "unit": "1 kg",
+    "stock": 40
+   },
+   {
+    "id": "D18-P04",
+    "name": "Leche evaporada (6)",
+    "priceCents": 2190,
+    "available": true,
+    "image": "/imagenes/demo/fotos/leche.webp",
+    "aisle": "Lácteos",
+    "unit": "6 latas",
+    "stock": 25,
+    "featured": true
+   },
+   {
+    "id": "D18-P05",
+    "name": "Galletas surtidas",
+    "priceCents": 450,
+    "available": true,
+    "image": "/imagenes/demo/fotos/galletas.webp",
+    "aisle": "Snacks",
+    "stock": 50
+   },
+   {
+    "id": "D18-P06",
+    "name": "Chocolate de taza",
+    "priceCents": 590,
+    "available": true,
+    "image": "/imagenes/demo/fotos/chocolate.webp",
+    "aisle": "Snacks",
+    "stock": 30
+   },
+   {
+    "id": "D18-P07",
+    "name": "Papas fritas en bolsa",
+    "priceCents": 350,
+    "available": true,
+    "image": "/imagenes/demo/fotos/snack.webp",
+    "aisle": "Snacks",
+    "stock": 40
+   },
+   {
+    "id": "D18-P08",
+    "name": "Agua mineral 2.5 L",
+    "priceCents": 380,
+    "available": true,
+    "image": "/imagenes/demo/fotos/agua.webp",
+    "aisle": "Bebidas",
+    "unit": "2.5 L",
+    "stock": 50
+   },
+   {
+    "id": "D18-P09",
+    "name": "Gaseosa 3 L",
+    "priceCents": 1150,
+    "available": false,
+    "image": "/imagenes/demo/fotos/gaseosa.webp",
+    "aisle": "Bebidas",
+    "unit": "3 L",
+    "stock": 0
+   }
+  ],
+  "staff": []
+ },
+ {
+  "id": "D19",
+  "name": "Bodega La Esquinita",
+  "slug": "bodega-esquinita-belen",
+  "domain": "bodega-esquinita-belen.demo.test",
+  "design": "general-v1",
+  "category": "Bodega",
+  "coverImage": "/imagenes/demo/fotos/portadas/bodega-esquinita-belen.webp",
+  "logo": "/imagenes/demo/logos/bodega-esquinita-belen.jpg",
+  "plan": "Negocio",
+  "rateBps": 400,
+  "demo": true,
+  "vertical": "bodegas",
+  "cuisines": [],
+  "tagline": "Lo que te falta, en minutos",
+  "minOrderCents": 500,
+  "prepMinutes": 15,
+  "rating": 4.6,
+  "reviews": 120,
+  "orders": 300,
+  "coupons": [],
+  "arte": {
+   "ilustraciones": [
+    "snack",
+    "gaseosa",
+    "pan"
+   ],
+   "fondo": "#feebd3",
+   "colorLogo": "#f28c1b"
+  },
+  "branch": {
+   "id": "D19-1",
+   "name": "Belén",
+   "address": "Belén, Huamanga (dirección de demostración)",
+   "lat": -13.1648,
+   "lng": -74.2305,
+   "paymentMethods": [
+    "efectivo",
+    "yape",
+    "plin"
+   ],
+   "schedule": [
+    {
+     "dia": 0,
+     "abierta": true,
+     "apertura": "07:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 1,
+     "abierta": true,
+     "apertura": "07:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 2,
+     "abierta": true,
+     "apertura": "07:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 3,
+     "abierta": true,
+     "apertura": "07:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 4,
+     "abierta": true,
+     "apertura": "07:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 5,
+     "abierta": true,
+     "apertura": "07:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 6,
+     "abierta": true,
+     "apertura": "07:00",
+     "cierre": "23:59"
+    }
+   ],
+   "delivery": true
+  },
+  "products": [
+   {
+    "id": "D19-P01",
+    "name": "Pan francés (5)",
+    "priceCents": 300,
+    "available": true,
+    "image": "/imagenes/demo/fotos/pan.webp",
+    "aisle": "Panadería",
+    "unit": "5 unidades",
+    "stock": 30,
+    "featured": true
+   },
+   {
+    "id": "D19-P02",
+    "name": "Huevos (6)",
+    "priceCents": 560,
+    "available": true,
+    "image": "/imagenes/demo/fotos/huevos.webp",
+    "aisle": "Básicos",
+    "unit": "6 unidades",
+    "stock": 20
+   },
+   {
+    "id": "D19-P03",
+    "name": "Leche evaporada",
+    "priceCents": 380,
+    "available": true,
+    "image": "/imagenes/demo/fotos/leche.webp",
+    "aisle": "Básicos",
+    "stock": 24
+   },
+   {
+    "id": "D19-P04",
+    "name": "Gaseosa 500 ml",
+    "priceCents": 300,
+    "available": true,
+    "image": "/imagenes/demo/fotos/gaseosa.webp",
+    "aisle": "Bebidas",
+    "stock": 40,
+    "featured": true
+   },
+   {
+    "id": "D19-P05",
+    "name": "Agua sin gas 625 ml",
+    "priceCents": 150,
+    "available": true,
+    "image": "/imagenes/demo/fotos/agua.webp",
+    "aisle": "Bebidas",
+    "stock": 50
+   },
+   {
+    "id": "D19-P06",
+    "name": "Galletas de soda",
+    "priceCents": 100,
+    "available": true,
+    "image": "/imagenes/demo/fotos/galletas.webp",
+    "aisle": "Snacks",
+    "stock": 60
+   },
+   {
+    "id": "D19-P07",
+    "name": "Chifles",
+    "priceCents": 250,
+    "available": true,
+    "image": "/imagenes/demo/fotos/snack.webp",
+    "aisle": "Snacks",
+    "stock": 25
+   }
+  ],
+  "staff": []
+ },
+ {
+  "id": "D20",
+  "name": "Minimarket Sol de Carmen Alto",
+  "slug": "minimarket-sol",
+  "domain": "minimarket-sol.demo.test",
+  "design": "general-v1",
+  "category": "Bodega",
+  "coverImage": "/imagenes/demo/fotos/portadas/minimarket-sol.webp",
+  "logo": "/imagenes/demo/logos/minimarket-sol.jpg",
+  "plan": "Negocio",
+  "rateBps": 400,
+  "demo": true,
+  "vertical": "bodegas",
+  "cuisines": [],
+  "tagline": "Abierto hasta medianoche",
+  "minOrderCents": 800,
+  "prepMinutes": 20,
+  "rating": 4.3,
+  "reviews": 95,
+  "orders": 160,
+  "coupons": [],
+  "arte": {
+   "ilustraciones": [
+    "chocolate",
+    "helado",
+    "agua"
+   ],
+   "fondo": "#fff6d6",
+   "colorLogo": "#f5a623"
+  },
+  "branch": {
+   "id": "D20-1",
+   "name": "Carmen Alto",
+   "address": "Carmen Alto, Huamanga (dirección de demostración)",
+   "lat": -13.1768,
+   "lng": -74.2255,
+   "paymentMethods": [
+    "efectivo",
+    "yape",
+    "plin"
+   ],
+   "schedule": [
+    {
+     "dia": 0,
+     "abierta": true,
+     "apertura": "07:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 1,
+     "abierta": true,
+     "apertura": "07:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 2,
+     "abierta": true,
+     "apertura": "07:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 3,
+     "abierta": true,
+     "apertura": "07:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 4,
+     "abierta": true,
+     "apertura": "07:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 5,
+     "abierta": true,
+     "apertura": "07:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 6,
+     "abierta": true,
+     "apertura": "07:00",
+     "cierre": "23:59"
+    }
+   ],
+   "delivery": true
+  },
+  "products": [
+   {
+    "id": "D20-P01",
+    "name": "Helado de paleta",
+    "priceCents": 250,
+    "available": true,
+    "image": "/imagenes/demo/fotos/helado.webp",
+    "aisle": "Helados",
+    "stock": 30,
+    "featured": true
+   },
+   {
+    "id": "D20-P02",
+    "name": "Chocolate en barra",
+    "priceCents": 350,
+    "available": true,
+    "image": "/imagenes/demo/fotos/chocolate.webp",
+    "aisle": "Snacks",
+    "stock": 40
+   },
+   {
+    "id": "D20-P03",
+    "name": "Papitas en bolsa",
+    "priceCents": 200,
+    "available": true,
+    "image": "/imagenes/demo/fotos/snack.webp",
+    "aisle": "Snacks",
+    "stock": 50
+   },
+   {
+    "id": "D20-P04",
+    "name": "Agua mineral 1 L",
+    "priceCents": 250,
+    "available": true,
+    "image": "/imagenes/demo/fotos/agua.webp",
+    "aisle": "Bebidas",
+    "stock": 40
+   },
+   {
+    "id": "D20-P05",
+    "name": "Yogur bebible",
+    "priceCents": 350,
+    "available": true,
+    "image": "/imagenes/demo/fotos/yogur.webp",
+    "aisle": "Lácteos",
+    "stock": 20
+   },
+   {
+    "id": "D20-P06",
+    "name": "Papel higiénico (2)",
+    "priceCents": 380,
+    "available": true,
+    "image": "/imagenes/demo/fotos/papel.webp",
+    "aisle": "Hogar",
+    "unit": "2 rollos",
+    "stock": 15
+   }
+  ],
+  "staff": []
+ },
+ {
+  "id": "D21",
+  "name": "Bodega El Paso",
+  "slug": "bodega-el-paso",
+  "domain": "bodega-el-paso.demo.test",
+  "design": "general-v1",
+  "category": "Bodega",
+  "coverImage": "/imagenes/demo/fotos/portadas/bodega-el-paso.webp",
+  "logo": "/imagenes/demo/logos/bodega-el-paso.jpg",
+  "plan": "Negocio",
+  "rateBps": 400,
+  "demo": true,
+  "vertical": "bodegas",
+  "cuisines": [],
+  "tagline": "Bodega de toda la vida",
+  "minOrderCents": 500,
+  "prepMinutes": 20,
+  "rating": 4.4,
+  "reviews": 80,
+  "orders": 110,
+  "coupons": [],
+  "arte": {
+   "ilustraciones": [
+    "arroz",
+    "huevos",
+    "pan"
+   ],
+   "fondo": "#e3f2ea",
+   "colorLogo": "#26704f"
+  },
+  "branch": {
+   "id": "D21-1",
+   "name": "San Juan Bautista",
+   "address": "San Juan Bautista, Huamanga (dirección de demostración)",
+   "lat": -13.1725,
+   "lng": -74.212,
+   "paymentMethods": [
+    "efectivo",
+    "yape",
+    "plin"
+   ],
+   "schedule": [
+    {
+     "dia": 0,
+     "abierta": false,
+     "apertura": "07:00",
+     "cierre": "22:00"
+    },
+    {
+     "dia": 1,
+     "abierta": true,
+     "apertura": "07:00",
+     "cierre": "22:00"
+    },
+    {
+     "dia": 2,
+     "abierta": true,
+     "apertura": "07:00",
+     "cierre": "22:00"
+    },
+    {
+     "dia": 3,
+     "abierta": true,
+     "apertura": "07:00",
+     "cierre": "22:00"
+    },
+    {
+     "dia": 4,
+     "abierta": true,
+     "apertura": "07:00",
+     "cierre": "22:00"
+    },
+    {
+     "dia": 5,
+     "abierta": true,
+     "apertura": "07:00",
+     "cierre": "22:00"
+    },
+    {
+     "dia": 6,
+     "abierta": true,
+     "apertura": "07:00",
+     "cierre": "22:00"
+    }
+   ],
+   "delivery": true
+  },
+  "products": [
+   {
+    "id": "D21-P01",
+    "name": "Arroz a granel",
+    "priceCents": 420,
+    "available": true,
+    "image": "/imagenes/demo/fotos/arroz.webp",
+    "aisle": "Abarrotes",
+    "unit": "kg",
+    "stock": 50,
+    "featured": true
+   },
+   {
+    "id": "D21-P02",
+    "name": "Azúcar a granel",
+    "priceCents": 400,
+    "available": true,
+    "image": "/imagenes/demo/fotos/azucar.webp",
+    "aisle": "Abarrotes",
+    "unit": "kg",
+    "stock": 40
+   },
+   {
+    "id": "D21-P03",
+    "name": "Aceite 1 L",
+    "priceCents": 980,
+    "available": true,
+    "image": "/imagenes/demo/fotos/aceite.webp",
+    "aisle": "Abarrotes",
+    "unit": "1 L",
+    "stock": 12
+   },
+   {
+    "id": "D21-P04",
+    "name": "Huevos (por unidad)",
+    "priceCents": 60,
+    "available": true,
+    "image": "/imagenes/demo/fotos/huevos.webp",
+    "aisle": "Básicos",
+    "stock": 90
+   },
+   {
+    "id": "D21-P05",
+    "name": "Pan de yema (5)",
+    "priceCents": 300,
+    "available": true,
+    "image": "/imagenes/demo/fotos/pan.webp",
+    "aisle": "Panadería",
+    "unit": "5 unidades",
+    "stock": 20
+   }
+  ],
+  "staff": []
+ },
+ {
+  "id": "D22",
+  "name": "Cava Huamanga",
+  "slug": "cava-huamanga",
+  "domain": "cava-huamanga.demo.test",
+  "design": "general-v1",
+  "category": "Licorería",
+  "coverImage": "/imagenes/demo/fotos/portadas/cava-huamanga.webp",
+  "logo": "/imagenes/demo/logos/cava-huamanga.jpg",
+  "plan": "Negocio",
+  "rateBps": 400,
+  "demo": true,
+  "vertical": "licoreria",
+  "cuisines": [],
+  "tagline": "Vinos, piscos y cervezas frías",
+  "minOrderCents": 2000,
+  "prepMinutes": 25,
+  "rating": 4.5,
+  "reviews": 210,
+  "orders": 260,
+  "coupons": [
+   {
+    "code": "CAVA10",
+    "kind": "porcentaje",
+    "value": 10,
+    "minCents": 5000
+   }
+  ],
+  "arte": {
+   "ilustraciones": [
+    "vino",
+    "pisco",
+    "cerveza"
+   ],
+   "fondo": "#f3e8f8",
+   "colorLogo": "#4a1028"
+  },
+  "branch": {
+   "id": "D22-1",
+   "name": "Centro",
+   "address": "Centro, Huamanga (dirección de demostración)",
+   "lat": -13.161,
+   "lng": -74.223,
+   "paymentMethods": [
+    "efectivo",
+    "yape",
+    "plin"
+   ],
+   "schedule": [
+    {
+     "dia": 0,
+     "abierta": true,
+     "apertura": "10:00",
+     "cierre": "23:00"
+    },
+    {
+     "dia": 1,
+     "abierta": true,
+     "apertura": "10:00",
+     "cierre": "23:00"
+    },
+    {
+     "dia": 2,
+     "abierta": true,
+     "apertura": "10:00",
+     "cierre": "23:00"
+    },
+    {
+     "dia": 3,
+     "abierta": true,
+     "apertura": "10:00",
+     "cierre": "23:00"
+    },
+    {
+     "dia": 4,
+     "abierta": true,
+     "apertura": "10:00",
+     "cierre": "23:00"
+    },
+    {
+     "dia": 5,
+     "abierta": true,
+     "apertura": "10:00",
+     "cierre": "23:00"
+    },
+    {
+     "dia": 6,
+     "abierta": true,
+     "apertura": "10:00",
+     "cierre": "23:00"
+    }
+   ],
+   "delivery": true
+  },
+  "products": [
+   {
+    "id": "D22-P01",
+    "name": "Cerveza rubia 620 ml (6)",
+    "priceCents": 3300,
+    "available": true,
+    "image": "/imagenes/demo/fotos/cerveza.webp",
+    "aisle": "Cervezas",
+    "unit": "6 botellas",
+    "stock": 20,
+    "featured": true
+   },
+   {
+    "id": "D22-P02",
+    "name": "Cerveza negra 620 ml",
+    "priceCents": 650,
+    "available": true,
+    "image": "/imagenes/demo/fotos/cerveza.webp",
+    "aisle": "Cervezas",
+    "unit": "620 ml",
+    "stock": 30
+   },
+   {
+    "id": "D22-P03",
+    "name": "Vino tinto seco 750 ml",
+    "priceCents": 3900,
+    "available": true,
+    "image": "/imagenes/demo/fotos/vino.webp",
+    "aisle": "Vinos",
+    "unit": "750 ml",
+    "stock": 15,
+    "featured": true
+   },
+   {
+    "id": "D22-P04",
+    "name": "Vino borgoña 750 ml",
+    "priceCents": 2200,
+    "available": true,
+    "image": "/imagenes/demo/fotos/vino.webp",
+    "aisle": "Vinos",
+    "unit": "750 ml",
+    "stock": 18
+   },
+   {
+    "id": "D22-P05",
+    "name": "Pisco quebranta 700 ml",
+    "priceCents": 4500,
+    "available": true,
+    "image": "/imagenes/demo/fotos/pisco.webp",
+    "aisle": "Destilados",
+    "unit": "700 ml",
+    "stock": 10
+   },
+   {
+    "id": "D22-P06",
+    "name": "Ron añejo 750 ml",
+    "priceCents": 4200,
+    "available": true,
+    "image": "/imagenes/demo/fotos/ron.webp",
+    "aisle": "Destilados",
+    "unit": "750 ml",
+    "stock": 8
+   },
+   {
+    "id": "D22-P07",
+    "name": "Hielo en bolsa 3 kg",
+    "priceCents": 500,
+    "available": true,
+    "image": "/imagenes/demo/fotos/agua.webp",
+    "aisle": "Complementos",
+    "unit": "3 kg",
+    "stock": 25
+   },
+   {
+    "id": "D22-P08",
+    "name": "Gaseosa 1.5 L",
+    "priceCents": 800,
+    "available": true,
+    "image": "/imagenes/demo/fotos/gaseosa.webp",
+    "aisle": "Complementos",
+    "unit": "1.5 L",
+    "stock": 30
+   }
+  ],
+  "staff": []
+ },
+ {
+  "id": "D23",
+  "name": "Licorería Los Andes",
+  "slug": "licores-andes",
+  "domain": "licores-andes.demo.test",
+  "design": "general-v1",
+  "category": "Licorería",
+  "coverImage": "/imagenes/demo/fotos/portadas/licores-andes.webp",
+  "logo": "/imagenes/demo/logos/licores-andes.jpg",
+  "plan": "Negocio",
+  "rateBps": 400,
+  "demo": true,
+  "vertical": "licoreria",
+  "cuisines": [],
+  "tagline": "Para la reunión del fin de semana",
+  "minOrderCents": 2500,
+  "prepMinutes": 30,
+  "rating": 4.1,
+  "reviews": 85,
+  "orders": 120,
+  "coupons": [],
+  "arte": {
+   "ilustraciones": [
+    "cerveza",
+    "ron",
+    "snack"
+   ],
+   "fondo": "#fdeee3",
+   "colorLogo": "#8a4b12"
+  },
+  "branch": {
+   "id": "D23-1",
+   "name": "Magdalena",
+   "address": "Magdalena, Huamanga (dirección de demostración)",
+   "lat": -13.1532,
+   "lng": -74.228,
+   "paymentMethods": [
+    "efectivo",
+    "yape",
+    "plin"
+   ],
+   "schedule": [
+    {
+     "dia": 0,
+     "abierta": true,
+     "apertura": "12:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 1,
+     "abierta": true,
+     "apertura": "12:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 2,
+     "abierta": true,
+     "apertura": "12:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 3,
+     "abierta": true,
+     "apertura": "12:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 4,
+     "abierta": true,
+     "apertura": "12:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 5,
+     "abierta": true,
+     "apertura": "12:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 6,
+     "abierta": true,
+     "apertura": "12:00",
+     "cierre": "23:59"
+    }
+   ],
+   "delivery": true
+  },
+  "products": [
+   {
+    "id": "D23-P01",
+    "name": "Cerveza 355 ml lata (12)",
+    "priceCents": 4200,
+    "available": true,
+    "image": "/imagenes/demo/fotos/cerveza.webp",
+    "aisle": "Cervezas",
+    "unit": "12 latas",
+    "stock": 12,
+    "featured": true
+   },
+   {
+    "id": "D23-P02",
+    "name": "Ron blanco 1 L",
+    "priceCents": 3600,
+    "available": true,
+    "image": "/imagenes/demo/fotos/ron.webp",
+    "aisle": "Destilados",
+    "unit": "1 L",
+    "stock": 9
+   },
+   {
+    "id": "D23-P03",
+    "name": "Vino semiseco 750 ml",
+    "priceCents": 2500,
+    "available": true,
+    "image": "/imagenes/demo/fotos/vino.webp",
+    "aisle": "Vinos",
+    "unit": "750 ml",
+    "stock": 12
+   },
+   {
+    "id": "D23-P04",
+    "name": "Piqueo de papitas",
+    "priceCents": 600,
+    "available": true,
+    "image": "/imagenes/demo/fotos/snack.webp",
+    "aisle": "Piqueos",
+    "stock": 30
+   }
+  ],
+  "staff": []
+ },
+ {
+  "id": "D24",
+  "name": "Botica Kallpa",
+  "slug": "botica-kallpa",
+  "domain": "botica-kallpa.demo.test",
+  "design": "general-v1",
+  "category": "Farmacia",
+  "coverImage": "/imagenes/demo/fotos/portadas/botica-kallpa.webp",
+  "logo": "/imagenes/demo/logos/botica-kallpa.jpg",
+  "plan": "Negocio",
+  "rateBps": 400,
+  "demo": true,
+  "vertical": "farmacia",
+  "cuisines": [],
+  "tagline": "Venta libre y cuidado personal",
+  "minOrderCents": 1000,
+  "prepMinutes": 20,
+  "rating": 4.6,
+  "reviews": 160,
+  "orders": 210,
+  "coupons": [],
+  "arte": {
+   "ilustraciones": [
+    "pastilla",
+    "vitamina",
+    "alcohol-gel"
+   ],
+   "fondo": "#e8eef8",
+   "colorLogo": "#2e86c1"
+  },
+  "branch": {
+   "id": "D24-1",
+   "name": "Centro",
+   "address": "Centro, Huamanga (dirección de demostración)",
+   "lat": -13.1599,
+   "lng": -74.2262,
+   "paymentMethods": [
+    "efectivo",
+    "yape",
+    "plin"
+   ],
+   "schedule": [
+    {
+     "dia": 0,
+     "abierta": true,
+     "apertura": "07:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 1,
+     "abierta": true,
+     "apertura": "07:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 2,
+     "abierta": true,
+     "apertura": "07:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 3,
+     "abierta": true,
+     "apertura": "07:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 4,
+     "abierta": true,
+     "apertura": "07:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 5,
+     "abierta": true,
+     "apertura": "07:00",
+     "cierre": "23:59"
+    },
+    {
+     "dia": 6,
+     "abierta": true,
+     "apertura": "07:00",
+     "cierre": "23:59"
+    }
+   ],
+   "delivery": true
+  },
+  "products": [
+   {
+    "id": "D24-P01",
+    "name": "Paracetamol 500 mg (blíster de 10)",
+    "priceCents": 250,
+    "available": true,
+    "image": "/imagenes/demo/fotos/pastilla.webp",
+    "aisle": "Dolor y fiebre",
+    "unit": "10 tabletas",
+    "stock": 40,
+    "featured": true
+   },
+   {
+    "id": "D24-P02",
+    "name": "Ibuprofeno 400 mg (blíster de 10)",
+    "priceCents": 350,
+    "available": true,
+    "image": "/imagenes/demo/fotos/pastilla.webp",
+    "aisle": "Dolor y fiebre",
+    "unit": "10 tabletas",
+    "stock": 30
+   },
+   {
+    "id": "D24-P03",
+    "name": "Jarabe para la tos (venta libre)",
+    "priceCents": 1890,
+    "available": true,
+    "image": "/imagenes/demo/fotos/jarabe.webp",
+    "aisle": "Resfrío",
+    "unit": "120 ml",
+    "stock": 12
+   },
+   {
+    "id": "D24-P04",
+    "name": "Vitamina C 1 g (10)",
+    "priceCents": 1490,
+    "available": true,
+    "image": "/imagenes/demo/fotos/vitamina.webp",
+    "aisle": "Vitaminas",
+    "unit": "10 tabletas",
+    "stock": 20,
+    "featured": true
+   },
+   {
+    "id": "D24-P05",
+    "name": "Alcohol en gel 250 ml",
+    "priceCents": 890,
+    "available": true,
+    "image": "/imagenes/demo/fotos/alcohol-gel.webp",
+    "aisle": "Cuidado personal",
+    "unit": "250 ml",
+    "stock": 25
+   },
+   {
+    "id": "D24-P06",
+    "name": "Curitas (20)",
+    "priceCents": 450,
+    "available": true,
+    "image": "/imagenes/demo/productos/curitas.jpg",
+    "aisle": "Primeros auxilios",
+    "unit": "20 unidades",
+    "stock": 30
+   }
+  ],
+  "staff": []
+ },
+ {
+  "id": "D25",
+  "name": "Farmacia Bienestar",
+  "slug": "farmacia-bienestar",
+  "domain": "farmacia-bienestar.demo.test",
+  "design": "general-v1",
+  "category": "Farmacia",
+  "coverImage": "/imagenes/demo/fotos/portadas/farmacia-bienestar.webp",
+  "logo": "/imagenes/demo/logos/farmacia-bienestar.jpg",
+  "plan": "Negocio",
+  "rateBps": 400,
+  "demo": true,
+  "vertical": "farmacia",
+  "cuisines": [],
+  "tagline": "Tu botica de barrio",
+  "minOrderCents": 1000,
+  "prepMinutes": 25,
+  "rating": 4.3,
+  "reviews": 70,
+  "orders": 90,
+  "coupons": [],
+  "arte": {
+   "ilustraciones": [
+    "vitamina",
+    "pastilla",
+    "curitas"
+   ],
+   "fondo": "#e3f2ea",
+   "colorLogo": "#26704f"
+  },
+  "branch": {
+   "id": "D25-1",
+   "name": "San Juan Bautista",
+   "address": "San Juan Bautista, Huamanga (dirección de demostración)",
+   "lat": -13.1702,
+   "lng": -74.2165,
+   "paymentMethods": [
+    "efectivo",
+    "yape",
+    "plin"
+   ],
+   "schedule": [
+    {
+     "dia": 0,
+     "abierta": true,
+     "apertura": "08:00",
+     "cierre": "22:00"
+    },
+    {
+     "dia": 1,
+     "abierta": true,
+     "apertura": "08:00",
+     "cierre": "22:00"
+    },
+    {
+     "dia": 2,
+     "abierta": true,
+     "apertura": "08:00",
+     "cierre": "22:00"
+    },
+    {
+     "dia": 3,
+     "abierta": true,
+     "apertura": "08:00",
+     "cierre": "22:00"
+    },
+    {
+     "dia": 4,
+     "abierta": true,
+     "apertura": "08:00",
+     "cierre": "22:00"
+    },
+    {
+     "dia": 5,
+     "abierta": true,
+     "apertura": "08:00",
+     "cierre": "22:00"
+    },
+    {
+     "dia": 6,
+     "abierta": true,
+     "apertura": "08:00",
+     "cierre": "22:00"
+    }
+   ],
+   "delivery": true
+  },
+  "products": [
+   {
+    "id": "D25-P01",
+    "name": "Sales de rehidratación (sobre)",
+    "priceCents": 180,
+    "available": true,
+    "image": "/imagenes/demo/fotos/pastilla.webp",
+    "aisle": "Malestar estomacal",
+    "stock": 40,
+    "featured": true
+   },
+   {
+    "id": "D25-P02",
+    "name": "Multivitamínico (30)",
+    "priceCents": 2990,
+    "available": true,
+    "image": "/imagenes/demo/fotos/vitamina.webp",
+    "aisle": "Vitaminas",
+    "unit": "30 tabletas",
+    "stock": 10
+   },
+   {
+    "id": "D25-P03",
+    "name": "Alcohol 70° 500 ml",
+    "priceCents": 790,
+    "available": true,
+    "image": "/imagenes/demo/fotos/alcohol-gel.webp",
+    "aisle": "Primeros auxilios",
+    "unit": "500 ml",
+    "stock": 18
+   },
+   {
+    "id": "D25-P04",
+    "name": "Venda elástica",
+    "priceCents": 650,
+    "available": true,
+    "image": "/imagenes/demo/productos/curitas.jpg",
+    "aisle": "Primeros auxilios",
+    "stock": 12
+   }
+  ],
+  "staff": []
+ },
+ {
+  "id": "D26",
+  "name": "Huellitas Pet Shop",
+  "slug": "huellitas",
+  "domain": "huellitas.demo.test",
+  "design": "general-v1",
+  "category": "Mascotas",
+  "coverImage": "/imagenes/demo/fotos/portadas/huellitas.webp",
+  "logo": "/imagenes/demo/logos/huellitas.jpg",
+  "plan": "Negocio",
+  "rateBps": 400,
+  "demo": true,
+  "vertical": "mascotas",
+  "cuisines": [],
+  "tagline": "Alimento y accesorios para tu mascota",
+  "minOrderCents": 2000,
+  "prepMinutes": 40,
+  "rating": 4.7,
+  "reviews": 140,
+  "orders": 150,
+  "coupons": [],
+  "arte": {
+   "ilustraciones": [
+    "croquetas",
+    "hueso",
+    "comida-gato"
+   ],
+   "fondo": "#f3e8f8",
+   "colorLogo": "#8a3a8c"
+  },
+  "branch": {
+   "id": "D26-1",
+   "name": "Andrés A. Cáceres",
+   "address": "Andrés A. Cáceres, Huamanga (dirección de demostración)",
+   "lat": -13.156,
+   "lng": -74.2095,
+   "paymentMethods": [
+    "efectivo",
+    "yape",
+    "plin"
+   ],
+   "schedule": [
+    {
+     "dia": 0,
+     "abierta": false,
+     "apertura": "09:00",
+     "cierre": "20:00"
+    },
+    {
+     "dia": 1,
+     "abierta": true,
+     "apertura": "09:00",
+     "cierre": "20:00"
+    },
+    {
+     "dia": 2,
+     "abierta": true,
+     "apertura": "09:00",
+     "cierre": "20:00"
+    },
+    {
+     "dia": 3,
+     "abierta": true,
+     "apertura": "09:00",
+     "cierre": "20:00"
+    },
+    {
+     "dia": 4,
+     "abierta": true,
+     "apertura": "09:00",
+     "cierre": "20:00"
+    },
+    {
+     "dia": 5,
+     "abierta": true,
+     "apertura": "09:00",
+     "cierre": "20:00"
+    },
+    {
+     "dia": 6,
+     "abierta": true,
+     "apertura": "09:00",
+     "cierre": "20:00"
+    }
+   ],
+   "delivery": true
+  },
+  "products": [
+   {
+    "id": "D26-P01",
+    "name": "Croquetas para perro adulto 4 kg",
+    "priceCents": 5990,
+    "available": true,
+    "image": "/imagenes/demo/fotos/croquetas.webp",
+    "aisle": "Perros",
+    "unit": "4 kg",
+    "stock": 10,
+    "featured": true
+   },
+   {
+    "id": "D26-P02",
+    "name": "Croquetas para cachorro 1 kg",
+    "priceCents": 1890,
+    "available": true,
+    "image": "/imagenes/demo/fotos/croquetas.webp",
+    "aisle": "Perros",
+    "unit": "1 kg",
+    "stock": 14
+   },
+   {
+    "id": "D26-P03",
+    "name": "Hueso de carnaza",
+    "priceCents": 790,
+    "available": true,
+    "image": "/imagenes/demo/fotos/hueso.webp",
+    "aisle": "Perros",
+    "stock": 25
+   },
+   {
+    "id": "D26-P04",
+    "name": "Alimento para gato 1.5 kg",
+    "priceCents": 3290,
+    "available": true,
+    "image": "/imagenes/demo/fotos/comida-gato.webp",
+    "aisle": "Gatos",
+    "unit": "1.5 kg",
+    "stock": 8,
+    "featured": true
+   },
+   {
+    "id": "D26-P05",
+    "name": "Arena sanitaria 5 kg",
+    "priceCents": 2490,
+    "available": true,
+    "image": "/imagenes/demo/productos/arena.jpg",
+    "aisle": "Gatos",
+    "unit": "5 kg",
+    "stock": 6
+   },
+   {
+    "id": "D26-P06",
+    "name": "Correa con collar",
+    "priceCents": 2500,
+    "available": true,
+    "image": "/imagenes/demo/fotos/correa.webp",
+    "aisle": "Accesorios",
+    "stock": 9
+   }
+  ],
+  "staff": []
+ },
+ {
+  "id": "D27",
+  "name": "Mundo Mascota",
+  "slug": "mundo-mascota",
+  "domain": "mundo-mascota.demo.test",
+  "design": "general-v1",
+  "category": "Mascotas",
+  "coverImage": "/imagenes/demo/fotos/portadas/mundo-mascota.webp",
+  "logo": "/imagenes/demo/logos/mundo-mascota.jpg",
+  "plan": "Negocio",
+  "rateBps": 400,
+  "demo": true,
+  "vertical": "mascotas",
+  "cuisines": [],
+  "tagline": "Todo para perros y gatos",
+  "minOrderCents": 2500,
+  "prepMinutes": 45,
+  "rating": 4.4,
+  "reviews": 60,
+  "orders": 70,
+  "coupons": [],
+  "arte": {
+   "ilustraciones": [
+    "comida-gato",
+    "croquetas",
+    "correa"
+   ],
+   "fondo": "#feebd3",
+   "colorLogo": "#f28c1b"
+  },
+  "branch": {
+   "id": "D27-1",
+   "name": "Jesús Nazareno",
+   "address": "Jesús Nazareno, Huamanga (dirección de demostración)",
+   "lat": -13.1462,
+   "lng": -74.218,
+   "paymentMethods": [
+    "efectivo",
+    "yape",
+    "plin"
+   ],
+   "schedule": [
+    {
+     "dia": 0,
+     "abierta": true,
+     "apertura": "09:00",
+     "cierre": "19:00"
+    },
+    {
+     "dia": 1,
+     "abierta": true,
+     "apertura": "09:00",
+     "cierre": "19:00"
+    },
+    {
+     "dia": 2,
+     "abierta": true,
+     "apertura": "09:00",
+     "cierre": "19:00"
+    },
+    {
+     "dia": 3,
+     "abierta": true,
+     "apertura": "09:00",
+     "cierre": "19:00"
+    },
+    {
+     "dia": 4,
+     "abierta": true,
+     "apertura": "09:00",
+     "cierre": "19:00"
+    },
+    {
+     "dia": 5,
+     "abierta": true,
+     "apertura": "09:00",
+     "cierre": "19:00"
+    },
+    {
+     "dia": 6,
+     "abierta": true,
+     "apertura": "09:00",
+     "cierre": "19:00"
+    }
+   ],
+   "delivery": true
+  },
+  "products": [
+   {
+    "id": "D27-P01",
+    "name": "Croquetas premium 7.5 kg",
+    "priceCents": 11900,
+    "available": true,
+    "image": "/imagenes/demo/fotos/croquetas.webp",
+    "aisle": "Perros",
+    "unit": "7.5 kg",
+    "stock": 5,
+    "featured": true
+   },
+   {
+    "id": "D27-P02",
+    "name": "Lata para gato 85 g",
+    "priceCents": 450,
+    "available": true,
+    "image": "/imagenes/demo/fotos/comida-gato.webp",
+    "aisle": "Gatos",
+    "unit": "85 g",
+    "stock": 40
+   },
+   {
+    "id": "D27-P03",
+    "name": "Juguete hueso",
+    "priceCents": 1200,
+    "available": true,
+    "image": "/imagenes/demo/fotos/hueso.webp",
+    "aisle": "Juguetes",
+    "stock": 15
+   },
+   {
+    "id": "D27-P04",
+    "name": "Arena aglomerante 10 kg",
+    "priceCents": 4290,
+    "available": true,
+    "image": "/imagenes/demo/productos/arena.jpg",
+    "aisle": "Gatos",
+    "unit": "10 kg",
+    "stock": 4
+   }
+  ],
+  "staff": []
+ }
+]

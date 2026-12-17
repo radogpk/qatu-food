@@ -1,0 +1,126 @@
+/* 026 · Portada de app de reparto (web). Tokens en src/app/base.css. Móvil primero; en escritorio, más columnas. */
+.ayp-oculto { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.ayp-app { padding-bottom: 3rem; }
+.ayp-app .ayp-enlace { display: inline-flex; align-items: center; gap: .3rem; text-decoration: none; padding: 0; }
+
+/* Entregar en · modalidad · buscador */
+.ayp-entrega { display: grid; grid-template-columns: 1fr auto; gap: .75rem 1rem; align-items: center; padding: 1rem 0 .5rem; }
+.ayp-donde { display: flex; align-items: center; gap: .5rem; min-width: 0; color: var(--arcilla); }
+.ayp-donde > span { display: grid; min-width: 0; color: var(--tinta); }
+.ayp-donde small { font-size: .8rem; font-weight: 600; color: var(--pardo); }
+.ayp-donde select { border: 0; background: transparent; width: fit-content;
+  padding: 0 .35rem 0 0; font-weight: 800; font-size: 1.1rem; color: var(--tinta); min-height: 32px; max-width: 100%; cursor: pointer; }
+.ayp-ciudad-texto { font-size: .8rem; color: var(--pardo); }
+.ayp-entrega-acciones { display: flex; align-items: center; gap: .5rem; flex-wrap: wrap; justify-content: flex-end; }
+.ayp-beneficios-btn { display: inline-flex; align-items: center; gap: .35rem; min-height: 44px; padding: 0 .85rem; border: 1.5px solid var(--borde); border-radius: 999px; background: var(--papel); color: var(--tinta); font-weight: 700; font-size: .9rem; box-shadow: var(--sombra-1); transition: border-color .2s, transform .2s var(--curva); }
+.ayp-beneficios-btn svg { color: var(--arcilla); }
+.ayp-beneficios-btn:hover { border-color: var(--arcilla); transform: translateY(-1px); }
+.ayp-beneficios-btn em { display: inline-grid; place-items: center; min-width: 1.35rem; height: 1.35rem; padding: 0 .3rem; border-radius: 999px; background: var(--arcilla); color: var(--papel); font-style: normal; font-size: .75rem; }
+.ayp-modo { display: inline-flex; padding: 4px; border-radius: 999px; background: var(--hundido); }
+.ayp-modo button { display: inline-flex; align-items: center; gap: .35rem; min-height: 40px; padding: 0 .9rem; border: 0; border-radius: 999px; background: transparent; font-weight: 700; color: var(--tinta); transition: background .2s, color .2s; }
+.ayp-modo button[aria-pressed="true"] { background: var(--arcilla); color: var(--papel); box-shadow: 0 4px 10px -6px rgb(214 8 76 / .8); }
+.ayp-entrega .ayp-ciudad, .ayp-buscador { grid-column: 1 / -1; }
+.ayp-buscador { width: 100%; border-color: transparent; background: var(--papel); box-shadow: var(--sombra-1); }
+.ayp-limpiar { display: grid; place-items: center; width: 40px; height: 40px; border: 0; border-radius: 50%; background: var(--hundido); color: var(--tinta); }
+
+.ayp-sugerencias, .ayp-pildoras { display: flex; gap: .5rem; overflow-x: auto; scrollbar-width: none; padding: .35rem .1rem; }
+.ayp-sugerencias button, .ayp-pildoras button { flex: none; display: inline-flex; align-items: center; gap: .35rem; min-height: 40px; padding: 0 .9rem; border-radius: 999px; border: 1.5px solid var(--borde); background: var(--papel); font-weight: 700; color: var(--tinta); font-size: .92rem; }
+.ayp-pildoras button[aria-pressed="true"] { background: var(--tinta); border-color: var(--tinta); color: var(--papel); }
+.ayp-pildoras .ayp-comparar-btn { margin-left: auto; border-color: var(--arcilla); color: var(--arcilla-oscura); background: var(--papel); }
+.ayp-pildoras .ayp-comparar-btn[aria-pressed="true"] { background: var(--arcilla); border-color: var(--arcilla); color: var(--papel); }
+
+/* Verticales en círculos blancos con sombra suave (inspiración rediseño UX/UI) */
+.ayp-verticales { display: grid; grid-template-columns: repeat(4, 1fr); gap: .9rem .5rem; margin: 1.1rem 0 .6rem; }
+.ayp-verticales button, .ayp-verticales a { display: grid; justify-items: center; gap: .45rem; border: 0; background: transparent; padding: 0; font-size: .85rem; font-weight: 700; line-height: 1.15; color: var(--tinta); text-align: center; text-decoration: none; }
+.ayp-v-icono { position: relative; display: grid; place-items: center; width: 4.15rem; height: 4.15rem; border-radius: 50%; background: var(--papel); color: var(--arcilla); box-shadow: var(--sombra-1); transition: transform .25s var(--curva), box-shadow .25s, background .2s, color .2s; }
+.ayp-verticales button:hover .ayp-v-icono, .ayp-verticales a:hover .ayp-v-icono { transform: translateY(-2px); box-shadow: var(--sombra-2); color: var(--arcilla-oscura); }
+.ayp-verticales button[aria-pressed="true"] .ayp-v-icono { background: var(--arcilla); color: var(--papel); box-shadow: 0 8px 18px -8px rgb(214 8 76 / .7); }
+.ayp-verticales button:active .ayp-v-icono, .ayp-verticales a:active .ayp-v-icono { transform: scale(.95); }
+.ayp-v-icono em { position: absolute; top: -.2rem; right: -.45rem; padding: .1rem .45rem; border-radius: 999px; background: var(--tinta); color: var(--papel); font-style: normal; font-size: .68rem; }
+.v-envios .ayp-v-icono { color: var(--tinta); }
+@media (min-width: 900px) { .ayp-verticales { grid-template-columns: repeat(8, 1fr); } }
+
+/* Promociones */
+.ayp-promos { display: grid; grid-auto-flow: column; grid-auto-columns: min(88%, 26rem); gap: .8rem; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; margin: 1rem 0; padding-bottom: .25rem; }
+.ayp-banner { scroll-snap-align: start; display: flex; align-items: center; justify-content: space-between; gap: .5rem; min-height: 9rem; padding: 1rem 1rem 1rem 1.2rem; border-radius: var(--radio-l); text-decoration: none; overflow: hidden; }
+.ayp-banner.t0 { background: var(--arcilla); color: var(--papel); }
+.ayp-banner.t1 { background: var(--hoja); color: var(--papel); }
+.ayp-banner.t2 { background: var(--ocre); color: var(--tinta); }
+.ayp-banner.t3 { background: var(--tinta); color: var(--papel); }
+.ayp-banner-envio { background: var(--hoja); color: var(--papel); }
+.ayp-banner-envio > svg { flex: none; opacity: .9; }
+.ayp-banner-texto { display: grid; gap: .3rem; }
+.ayp-banner small { font-weight: 700; font-size: .85rem; }
+.ayp-banner strong { font-family: var(--titular); font-size: 1.9rem; line-height: 1; }
+.ayp-banner-texto > span { width: fit-content; padding: .2rem .7rem; border-radius: 999px; background: rgb(255 255 255 / .2); font-size: .85rem; }
+.ayp-banner img { width: 6.5rem; height: 6.5rem; border-radius: 50%; object-fit: cover; flex: none; box-shadow: 0 0 0 4px rgb(255 255 255 / .25); }
+
+.ayp-h2, .ayp-carrusel h2, .ayp-listado h2, .ayp-resultados h2 { font-size: 1.35rem; margin: 1.2rem 0 .6rem; }
+.ayp-app .ayp-filtros { margin: .4rem 0 .6rem; }
+
+/* Carruseles */
+.ayp-riel { display: grid; grid-auto-flow: column; grid-auto-columns: min(78%, 18rem); gap: .9rem; overflow-x: auto; scroll-snap-type: x proximity; scrollbar-width: none; padding: .2rem .1rem .6rem; }
+.ayp-riel > * { scroll-snap-align: start; }
+
+/* Tarjeta de local */
+.ayp-locales { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 1.2rem 1rem; }
+.ayp-local { display: flex; flex-direction: column; text-decoration: none; color: inherit; border-radius: var(--radio-m); background: var(--papel); box-shadow: var(--sombra-1); overflow: hidden; transition: transform .3s var(--curva), box-shadow .3s var(--curva); }
+.ayp-local:hover { transform: translateY(-3px); box-shadow: var(--sombra-2); }
+.ayp-local-foto { position: relative; aspect-ratio: 16 / 9; background: var(--hundido); }
+.ayp-local-foto > img:first-child { width: 100%; height: 100%; object-fit: cover; display: block; }
+.ayp-local-foto .ayp-sin-foto { position: absolute; inset: 0; display: grid; place-items: center; color: var(--arcilla); background: var(--ocre-tenue); }
+.ayp-logo { position: absolute; left: .8rem; bottom: -1.4rem; width: 3.2rem; height: 3.2rem; border-radius: 50%; border: 3px solid var(--papel); box-shadow: var(--sombra-1); object-fit: cover; background: var(--papel); }
+.ayp-promo { position: absolute; left: .6rem; top: .6rem; display: inline-flex; align-items: center; gap: .3rem; padding: .25rem .6rem; border-radius: 999px; background: var(--arcilla); color: var(--papel); font-weight: 800; font-size: .82rem; }
+.ayp-cerrado { position: absolute; inset: 0; display: grid; place-items: center; padding: 1rem; text-align: center; background: rgb(29 27 47 / .62); color: var(--papel); font-weight: 800; }
+.ayp-local-datos { display: grid; gap: .25rem; padding: 1.7rem 1rem 1rem; }
+.ayp-local:not(:has(.ayp-logo)) .ayp-local-datos { padding-top: .9rem; }
+.ayp-local h3 { font-size: 1.12rem; line-height: 1.2; }
+.ayp-servicio { display: flex; flex-wrap: wrap; gap: .35rem; align-items: center; font-size: .88rem; color: var(--pardo); }
+.ayp-local .ayp-estrellas { display: inline-flex; align-items: center; gap: .2rem; font-weight: 800; color: #7a4200; background: var(--ocre-tenue); padding: .1rem .5rem; border-radius: 999px; }
+.ayp-local .ayp-estrellas svg { color: var(--ocre); fill: var(--ocre); }
+.ayp-local .ayp-estrellas span { font-weight: 600; color: #7a4200; }
+.ayp-nuevo { font-weight: 800; color: var(--hoja); background: var(--hoja-tenue); padding: .1rem .5rem; border-radius: 999px; }
+.ayp-servicio .gratis { color: var(--hoja); font-weight: 800; background: var(--hoja-tenue); padding: .1rem .5rem; border-radius: 999px; }
+.ayp-detalle { font-size: .88rem; color: var(--pardo); }
+.ayp-local.compacta .ayp-local-datos { padding: 1.6rem .85rem .85rem; }
+.ayp-local.compacta h3 { font-size: 1rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ayp-local.compacta .ayp-servicio { flex-wrap: nowrap; white-space: nowrap; overflow: hidden; font-size: .84rem; }
+
+/* Orden y filtros */
+.ayp-orden { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin: .2rem 0 1rem; }
+.ayp-orden label { display: inline-flex; align-items: center; gap: .3rem; min-height: 40px; padding: 0 .8rem; border-radius: 999px; background: var(--tinta); color: var(--papel); }
+.ayp-orden select { border: 0; background: transparent; color: var(--papel); font-weight: 700; min-height: 40px; }
+.ayp-orden select option { color: var(--tinta); }
+.ayp-orden .ayp-pildoras { flex: 1 1 18rem; }
+.ayp-aviso.legal { margin-top: 0; }
+
+/* Resultados de búsqueda y comparación de precios */
+.ayp-grupo { font-size: 1.05rem; margin: 1.1rem 0 .5rem; color: var(--pardo); text-transform: uppercase; letter-spacing: .04em; }
+.ayp-filas { list-style: none; padding: 0; display: grid; gap: .5rem; }
+.ayp-filas a { display: grid; grid-template-columns: 3.5rem 1fr auto; align-items: center; gap: .8rem; padding: .55rem .8rem .55rem .55rem; border-radius: var(--radio-m); background: var(--papel); box-shadow: var(--sombra-1); text-decoration: none; transition: transform .2s var(--curva), box-shadow .2s; }
+.ayp-filas a:hover { transform: translateY(-1px); box-shadow: var(--sombra-2); }
+.ayp-filas img, .ayp-filas .ayp-sin-foto { width: 3.5rem; height: 3.5rem; border-radius: .8rem; object-fit: cover; display: grid; place-items: center; background: var(--ocre-tenue); color: var(--arcilla); }
+.ayp-filas a > span { display: grid; min-width: 0; }
+.ayp-filas a > span span { color: var(--pardo); font-size: .88rem; }
+.ayp-filas b { font-size: 1.05rem; font-variant-numeric: tabular-nums; color: var(--tinta); }
+.ayp-filas.comparar li:first-child a { box-shadow: inset 0 0 0 2px var(--hoja), var(--sombra-1); }
+.ayp-filas.comparar li:first-child b { color: var(--hoja); }
+.ayp-esqueletos { display: grid; gap: .6rem; }
+.ayp-esqueleto { border-radius: var(--radio-m); background: var(--hundido); animation: ayp-latido 1s ease-in-out infinite alternate; }
+.ayp-esqueleto.fila { height: 4.5rem; }
+@keyframes ayp-latido { from { opacity: .5; } to { opacity: 1; } }
+
+/* Diálogo unificado de Beneficios */
+.ayp-beneficios { width: min(32rem, calc(100% - 2rem)); }
+.ayp-beneficios-cab { display: flex; align-items: center; justify-content: space-between; gap: .5rem; margin-bottom: .9rem; }
+.ayp-beneficios-cab h2 { font-size: 1.5rem; margin: 0; }
+.ayp-beneficios-tabs { display: flex; gap: .5rem; border-bottom: 1.5px solid var(--borde); margin-bottom: 1rem; }
+.ayp-beneficios-tabs button { flex: 1; min-height: 44px; border: 0; background: transparent; font-weight: 700; color: var(--pardo); border-bottom: 3px solid transparent; margin-bottom: -1.5px; }
+.ayp-beneficios-tabs button[aria-selected="true"] { color: var(--arcilla-oscura); border-bottom-color: var(--arcilla); }
+.ayp-beneficios-lista { list-style: none; padding: 0; margin: 0; display: grid; gap: .75rem; max-height: 55vh; overflow-y: auto; }
+.ayp-cupon-card { display: grid; gap: .45rem; padding: .95rem 1rem; border-radius: var(--radio-m); background: var(--marfil); border: 1.5px dashed var(--arcilla); }
+.ayp-cupon-card.envio { border-style: solid; border-color: var(--hoja); background: var(--hoja-tenue); }
+.ayp-cupon-card strong { font-size: 1.15rem; color: var(--tinta); }
+.ayp-cupon-card small { color: var(--pardo); font-weight: 600; }
+.ayp-cupon-pie { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5rem; margin-top: .2rem; }
+.ayp-codigo-chip { display: inline-flex; align-items: center; gap: .35rem; padding: .25rem .7rem; border-radius: 999px; background: var(--papel); border: 1px solid var(--borde); font-weight: 800; letter-spacing: .04em; color: var(--arcilla-oscura); }

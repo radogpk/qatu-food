@@ -1,0 +1,7 @@
+{
+  "operador": { "id": "aliado-sur", "login": "reparto.sur", "passwordEnv": "AYP_CLAVE_ALIADO_SUR" },
+  "sedes": [{ "comercio": "C", "sede": "C1" }],
+  "franjas": [
+    { "zona": "Corredor sur", "franja": "Tarde", "inicio": "14:00", "corte": "18:00", "cupo": 3, "envioCentimos": 750, "operadorCentimos": 650 }
+  ]
+}

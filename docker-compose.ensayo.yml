@@ -1,0 +1,107 @@
+services:
+  postgres:
+    image: postgres:17
+    mem_limit: 3072m
+    entrypoint: ["/bin/sh", "/usr/local/bin/pg-tls-entrypoint.sh"]
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-qatu}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-qatu_local}
+      POSTGRES_DB: ${POSTGRES_DB:-qatu_food}
+    volumes:
+      - pgdata_ensayo:/var/lib/postgresql/data
+      - pgtls_ensayo:/var/lib/postgresql/tls
+      - ./scripts/docker/pg-tls-entrypoint.sh:/usr/local/bin/pg-tls-entrypoint.sh:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-qatu}"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  app1:
+    build: .
+    mem_limit: 1536m
+    env_file:
+      - path: .env.ensayo-produccion
+        required: false
+    environment:
+      HOSTNAME: "0.0.0.0"
+      NEXT_MANUAL_SIG_HANDLE: "1"
+      QATU_DRENAJE_MS: ${QATU_DRENAJE_MS:-5000}
+      QATU_DB_POOL_MAX: ${QATU_DB_POOL_MAX:-20}
+      DATABASE_URL: postgres://${POSTGRES_USER:-qatu}:${POSTGRES_PASSWORD:-qatu_local}@postgres:5432/${POSTGRES_DB:-qatu_food}?uselibpqcompat=true&sslmode=require
+      NODE_ENV: production
+      QATU_PROXIES_CONFIABLES: ${QATU_PROXIES_CONFIABLES:-1}
+      QATU_METRICAS_TOKEN: ${QATU_METRICAS_TOKEN:-token-metricas-ensayo}
+      QATU_PASARELA_SECRETO: ${QATU_PASARELA_SECRETO:-secreto-ensayo-local-32-chars-minimo}
+      QATU_CLAVE_DOCUMENTOS: ${QATU_CLAVE_DOCUMENTOS:-clave-documentos-ensayo-local-32-chars}
+    stop_grace_period: 30s
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/api/v1/salud').then(r => process.exit(r.ok ? 0 : 1)).catch(() => process.exit(1))"]
+      interval: 10s
+      timeout: 3s
+      retries: 6
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  app2:
+    build: .
+    mem_limit: 1536m
+    env_file:
+      - path: .env.ensayo-produccion
+        required: false
+    environment:
+      HOSTNAME: "0.0.0.0"
+      NEXT_MANUAL_SIG_HANDLE: "1"
+      QATU_DRENAJE_MS: ${QATU_DRENAJE_MS:-5000}
+      QATU_DB_POOL_MAX: ${QATU_DB_POOL_MAX:-20}
+      DATABASE_URL: postgres://${POSTGRES_USER:-qatu}:${POSTGRES_PASSWORD:-qatu_local}@postgres:5432/${POSTGRES_DB:-qatu_food}?uselibpqcompat=true&sslmode=require
+      NODE_ENV: production
+      QATU_PROXIES_CONFIABLES: ${QATU_PROXIES_CONFIABLES:-1}
+      QATU_METRICAS_TOKEN: ${QATU_METRICAS_TOKEN:-token-metricas-ensayo}
+      QATU_PASARELA_SECRETO: ${QATU_PASARELA_SECRETO:-secreto-ensayo-local-32-chars-minimo}
+      QATU_CLAVE_DOCUMENTOS: ${QATU_CLAVE_DOCUMENTOS:-clave-documentos-ensayo-local-32-chars}
+    stop_grace_period: 30s
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/api/v1/salud').then(r => process.exit(r.ok ? 0 : 1)).catch(() => process.exit(1))"]
+      interval: 10s
+      timeout: 3s
+      retries: 6
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  caddy:
+    image: caddy:2-alpine
+    mem_limit: 256m
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ${CADDYFILE_ENSAYO:-./Caddyfile.ensayo-https}:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+    depends_on:
+      - app1
+      - app2
+
+  respaldo:
+    image: postgres:17
+    mem_limit: 256m
+    volumes:
+      - respaldos_ensayo:/respaldos
+    entrypoint: ["/bin/sh", "-c", "while true; do pg_dump $$DATABASE_URL -Fc -f /respaldos/diario-$$(date +%F).dump && sleep 86400; done"]
+    environment:
+      HOSTNAME: "0.0.0.0"
+      NEXT_MANUAL_SIG_HANDLE: "1"
+      QATU_DRENAJE_MS: ${QATU_DRENAJE_MS:-5000}
+      QATU_DB_POOL_MAX: ${QATU_DB_POOL_MAX:-20}
+      DATABASE_URL: postgres://${POSTGRES_USER:-qatu}:${POSTGRES_PASSWORD:-qatu_local}@postgres:5432/${POSTGRES_DB:-qatu_food}?uselibpqcompat=true&sslmode=require
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+volumes:
+  pgdata_ensayo:
+  pgtls_ensayo:
+  respaldos_ensayo:
+  caddy_data:

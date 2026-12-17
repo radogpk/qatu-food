@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Arranque de AYP Huamanga: fondo arcilla con la flor del retablo. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item><color android:color="#D6084C" /></item>
+    <item><bitmap android:gravity="center" android:src="@mipmap/ic_launcher" /></item>
+</layer-list>

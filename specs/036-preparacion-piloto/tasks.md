@@ -1,0 +1,6 @@
+# Tareas de 036
+
+- [x] T001 Parte A (A1–A3): límites con `qf_dev`/balde global y objetivos (`limite.ts`, `comprobar-publicacion.mjs`, rutas sensibles), actualización de `next` a `16.5.1` (`pnpm audit --prod` sin críticos/altos) y ruta controlada para `035-error.png`. FR-01. AC-01, AC-02, AC-03. [Integración A1](../../tests/integration/piloto-a1.test.mjs)
+- [x] T002 Migración `039-piloto.sql`, zona de piloto por polígono, lista de espera fuera de zona, metas de comercios/repartidores en `/admin` y alta guiada de comercios en 5 pasos con importador CSV/Excel. FR-02, FR-03. AC-04, AC-05. [Integración piloto](../../tests/integration/piloto.test.mjs)
+- [x] T003 Alta de repartidores con documentos WebP sin EXIF cifrados (AES-256-GCM), acceso 403 sin Admin, revisión/rechazo con retención 30 d y capacitación obligatoria para recibir ofertas. FR-04. AC-06, AC-07. [Integración piloto](../../tests/integration/piloto.test.mjs)
+- [x] T004 Páginas legales versionadas con marcadores bloqueados por `comprobar-publicacion.mjs`, `preparar-produccion.mjs`, `crear-admin.mjs` + TOTP 2FA, adaptadores reales apagados con simuladores locales, Caddy en compose, guías en `sdd/operacion/`, APK debug y verificación completa §5. FR-05. AC-08, AC-09, AC-10, AC-11, AC-12. [E2E piloto](../../tests/e2e/piloto.test.mjs)

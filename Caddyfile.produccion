@@ -1,0 +1,16 @@
+{$QATU_DOMINIO:localhost} {
+	encode zstd gzip
+	header {
+		Strict-Transport-Security "max-age=31536000; includeSubDomains"
+		Referrer-Policy "strict-origin-when-cross-origin"
+	}
+	reverse_proxy app1:3000 app2:3000 {
+		lb_policy round_robin
+		lb_retries 2
+		lb_try_duration 3s
+		fail_duration 10s
+		health_uri /api/v1/salud
+		health_interval 2s
+		health_timeout 3s
+	}
+}

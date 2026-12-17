@@ -1,0 +1,14 @@
+# 014 · Confirmación de pagos con Yape y Plin
+
+Los compradores de Huamanga pagan con Yape o Plin directamente al celular del comercio. Hasta ahora el pedido solo registraba el medio elegido y el cobro se verificaba de palabra. Con esta entrega, el comprador deja una constancia (código de operación o captura), el comercio la confirma o la rechaza con motivo, y el resultado se refleja en el cierre, en el portal del aliado y en la liquidación de reparto. AYP no recibe, retiene ni mueve dinero. [Plan](plan.md) · [Aceptación](aceptacion.md) · [Tareas](tasks.md)
+
+- FR-01 — El dueño registra por sede el **celular** (9 dígitos, empieza con 9) y el **titular** de la billetera Yape o Plin en «Configuración». El encargado no puede cambiarlos. Dejarlos vacíos los retira.
+- FR-02 — Todo pedido con Yape o Plin nace con el pago **por enviar** (`por_pagar`), fijado por la base. La página de seguimiento muestra el monto, el celular y el titular (o indica que el comercio dará su número) y un formulario para enviar el **código de operación** (4 a 20 dígitos), una **captura** (JPEG, PNG o WebP de hasta 5 MiB, que se vuelve a codificar en WebP sin metadatos) o ambos. Con eso el pago queda **por confirmar**.
+- FR-03 — El envío es idempotente por intento. Mientras hay una constancia en revisión no se admite otra (`409 COMPROBANTE_PENDIENTE`). Un código ya usado en otro pedido de la sede se rechaza (`409 CODIGO_REPETIDO`). No se admiten constancias en pedidos en efectivo (`SIN_PAGO_DIGITAL`), cancelados o rechazados (`PEDIDO_CERRADO`) ni ya confirmados (`YA_CONFIRMADO`).
+- FR-04 — El dueño o el encargado ven en la tarjeta del pedido el estado del pago, el código y un enlace privado a la captura. Pueden **confirmar** el pago (también sin constancia, si lo vieron en su aplicación) o **rechazar** la constancia con un motivo de 3 a 300 caracteres. El comprador ve el motivo y puede reenviar. Cocina no ve datos de pago ni puede decidir (`403`). Queda registrado quién decidió y cuándo.
+- FR-05 — Registrar el recojo («Recibí el pago») o la entrega del aliado confirma el pago digital que seguía pendiente, a nombre de quien cobró.
+- FR-06 — «Cierre» muestra, para Yape y Plin, los importes y pedidos confirmados, por confirmar, sin constancia y con constancia rechazada (sin contar los pedidos cancelados ni rechazados).
+- FR-07 — Si el pago se confirmó **antes de la entrega**, el aliado ve «Pagado por Yape · no cobres» y la liquidación lo marca como prepagado: el efectivo esperado es `0` y no se rinde. El reparto entre comercio, operador y plataforma no cambia. Si el aliado cobra el Yape en la puerta, sigue la contraentrega normal.
+- FR-08 — La base impide incoherencias: efectivo sin estado de pago, Yape o Plin sin estado, y pago confirmado sin fecha de confirmación.
+
+Fuera de alcance: verificación automática contra Yape o Plin (no hay API pública para comercios pequeños), QR de cobro y devoluciones. Pasarela de pago: ver `023`.

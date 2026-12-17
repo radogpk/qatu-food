@@ -1,0 +1,27 @@
+.metodo { border: 0; padding: .8rem 0; margin: 0; min-width: 0; font-size: .94rem; }
+.metodo legend { font-weight: 800; padding: 0; }
+.alternativas { display: grid; gap: .3rem; }
+.alternativas label { display: flex; align-items: center; gap: .6rem; min-height: 3rem; padding: 0 .8rem; border-radius: var(--radio-m); background: var(--marfil); font-weight: 600; cursor: pointer; transition: box-shadow .2s; }
+.alternativas label:has(input:checked) { background: var(--arcilla-tenue); box-shadow: inset 0 0 0 2px var(--arcilla); }
+.alternativas input { width: 1.1rem; height: 1.1rem; margin: 0; flex: none; accent-color: var(--arcilla); }
+.campos { display: grid; gap: .6rem; margin-top: .5rem; }
+.campos label { display: grid; gap: .25rem; font-weight: 650; }
+.campos :is(select,input) { max-width: 100%; min-width: 0; width: 100%; min-height: 3rem; color: var(--tinta); background: #fff; border: 1.5px solid var(--control); border-radius: var(--radio-s); padding: .55rem .75rem; }
+.metodo p { margin: .5rem 0; }
+/* 015 · Direcciones guardadas del comprador. */
+.guardadas { display: flex; flex-wrap: wrap; gap: .2rem 1rem; }
+.guardadas button { min-height: 44px; }
+/* 016 · Ubicación de entrega en un croquis propio, sin teselas externas. */
+.ubicacion { border: 0; background: var(--marfil); border-radius: var(--radio-m); padding: .6rem .7rem .7rem; margin: .2rem 0 0; min-width: 0; display: grid; gap: .55rem; }
+.ubicacion legend { font-weight: 650; padding: 0 .3rem; }
+.croquis { width: 100%; height: auto; aspect-ratio: 320 / 220; background: #f3f1ee; border-radius: .4rem; cursor: crosshair; touch-action: manipulation; }
+.zona { fill: rgba(150, 59, 46, .12); stroke: #c8104b; stroke-width: 1.5; stroke-dasharray: 5 3; }
+.zonaNombre { font-size: 11px; fill: #5e5a66; font-weight: 650; }
+.sede { fill: #1d1b2f; }
+.punto { fill: #c8104b; stroke: #ffffff; stroke-width: 2.5; }
+.coordenadas { display: flex; flex-wrap: wrap; gap: .5rem; align-items: end; }
+.coordenadas label { flex: 1 1 7.5rem; }
+.coordenadas button { flex: 1 1 100%; }
+.estimado { font-size: .88rem; color: #5e5a66; margin: 0; }
+/* 017 · Repartidor en vivo. */
+.repartidor { fill: #26704f; stroke: #ffffff; stroke-width: 3; }

@@ -1,0 +1,499 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-06T23:47:40.175Z",
+  "title": "Design System: AYP Huamanga",
+  "extensions": {
+    "colorMeta": {
+      "arcilla": {
+        "role": "primary",
+        "displayName": "Arcilla de Quinua",
+        "canonical": "oklch(47.9% 0.138 30)",
+        "tonalRamp": [
+          "#230000",
+          "#520000",
+          "#7f1a0e",
+          "#a64032",
+          "#cf6554",
+          "#ed9282",
+          "#fdc0b4",
+          "#ffe8e3"
+        ]
+      },
+      "arcilla-oscura": {
+        "role": "primary",
+        "displayName": "Arcilla Quemada",
+        "canonical": "oklch(40.7% 0.118 30)",
+        "tonalRamp": [
+          "#230000",
+          "#520000",
+          "#7f1a0e",
+          "#a64032",
+          "#cf6554",
+          "#ed9282",
+          "#fdc0b4",
+          "#ffe8e3"
+        ]
+      },
+      "arcilla-tenue": {
+        "role": "primary",
+        "displayName": "Arcilla Lavada",
+        "canonical": "oklch(92.5% 0.026 42)",
+        "tonalRamp": [
+          "#230000",
+          "#520000",
+          "#7f1a0e",
+          "#a64032",
+          "#cf6554",
+          "#ed9282",
+          "#fdc0b4",
+          "#ffe8e3"
+        ]
+      },
+      "ocre": {
+        "role": "secondary",
+        "displayName": "Ocre de Flor",
+        "canonical": "oklch(79.7% 0.133 79)",
+        "tonalRamp": [
+          "#1b0400",
+          "#421a00",
+          "#693800",
+          "#8e5a00",
+          "#b37e00",
+          "#d3a658",
+          "#eacc9d",
+          "#f9edda"
+        ]
+      },
+      "ocre-tenue": {
+        "role": "secondary",
+        "displayName": "Ocre Lavado",
+        "canonical": "oklch(94.6% 0.048 87)",
+        "tonalRamp": [
+          "#1b0400",
+          "#421a00",
+          "#693800",
+          "#8e5a00",
+          "#b37e00",
+          "#d3a658",
+          "#eacc9d",
+          "#f9edda"
+        ]
+      },
+      "hoja": {
+        "role": "tertiary",
+        "displayName": "Hoja de Retama",
+        "canonical": "oklch(46.5% 0.077 165)",
+        "tonalRamp": [
+          "#001007",
+          "#00301e",
+          "#0b523b",
+          "#35745b",
+          "#59987e",
+          "#88bba4",
+          "#b9dacb",
+          "#e5f2ec"
+        ]
+      },
+      "hoja-oscura": {
+        "role": "tertiary",
+        "displayName": "Hoja Honda",
+        "canonical": "oklch(38.8% 0.063 165)",
+        "tonalRamp": [
+          "#001007",
+          "#00301e",
+          "#0b523b",
+          "#35745b",
+          "#59987e",
+          "#88bba4",
+          "#b9dacb",
+          "#e5f2ec"
+        ]
+      },
+      "hoja-tenue": {
+        "role": "tertiary",
+        "displayName": "Hoja Lavada",
+        "canonical": "oklch(93.5% 0.020 159)",
+        "tonalRamp": [
+          "#001007",
+          "#00301e",
+          "#0b523b",
+          "#35745b",
+          "#59987e",
+          "#88bba4",
+          "#b9dacb",
+          "#e5f2ec"
+        ]
+      },
+      "marfil": {
+        "role": "neutral",
+        "displayName": "Marfil",
+        "canonical": "oklch(97.2% 0.013 82)",
+        "tonalRamp": [
+          "#0f0a08",
+          "#2e2420",
+          "#4f423d",
+          "#71625e",
+          "#948580",
+          "#b8aba6",
+          "#d7cfcc",
+          "#f1edec"
+        ]
+      },
+      "papel": {
+        "role": "neutral",
+        "displayName": "Papel Cálido",
+        "canonical": "oklch(99.2% 0.009 84)",
+        "tonalRamp": [
+          "#0f0a08",
+          "#2e2420",
+          "#4f423d",
+          "#71625e",
+          "#948580",
+          "#b8aba6",
+          "#d7cfcc",
+          "#f1edec"
+        ]
+      },
+      "hundido": {
+        "role": "neutral",
+        "displayName": "Barro Hundido",
+        "canonical": "oklch(93.5% 0.024 79)",
+        "tonalRamp": [
+          "#0f0a08",
+          "#2e2420",
+          "#4f423d",
+          "#71625e",
+          "#948580",
+          "#b8aba6",
+          "#d7cfcc",
+          "#f1edec"
+        ]
+      },
+      "borde": {
+        "role": "neutral",
+        "displayName": "Borde de Engobe",
+        "canonical": "oklch(88.5% 0.029 77)",
+        "tonalRamp": [
+          "#0f0a08",
+          "#2e2420",
+          "#4f423d",
+          "#71625e",
+          "#948580",
+          "#b8aba6",
+          "#d7cfcc",
+          "#f1edec"
+        ]
+      },
+      "control": {
+        "role": "neutral",
+        "displayName": "Contorno de Control",
+        "canonical": "oklch(58.1% 0.031 52)",
+        "tonalRamp": [
+          "#100906",
+          "#2f231d",
+          "#50413a",
+          "#72625a",
+          "#96857d",
+          "#b9aaa3",
+          "#d9cfca",
+          "#f1edeb"
+        ]
+      },
+      "pardo": {
+        "role": "neutral",
+        "displayName": "Pardo",
+        "canonical": "oklch(47.7% 0.025 48)",
+        "tonalRamp": [
+          "#100906",
+          "#2f231d",
+          "#50413a",
+          "#72625a",
+          "#96857d",
+          "#b9aaa3",
+          "#d9cfca",
+          "#f1edeb"
+        ]
+      },
+      "tinta": {
+        "role": "neutral",
+        "displayName": "Tinta",
+        "canonical": "oklch(27.3% 0.020 39)",
+        "tonalRamp": [
+          "#0f0a08",
+          "#2e2420",
+          "#4f423d",
+          "#71625e",
+          "#948580",
+          "#b8aba6",
+          "#d7cfcc",
+          "#f1edec"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Solo el titular de la portada de la vitrina."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Nombre del comercio, «Tu pedido» y h1 de los paneles."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Títulos de sección: Restaurantes, carrito, referencia del pedido."
+      },
+      "card-title": {
+        "displayName": "Card title",
+        "purpose": "Nombre del restaurante en su tarjeta; cifras de reportes."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Texto corrido y descripciones."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Categoría, chips de dato, sellos y nombres de pasos."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Botones, chips de filtro y navegación."
+      }
+    },
+    "shadows": [
+      {
+        "name": "sombra-1",
+        "value": "0 1px 2px rgb(48 36 32 / .07), 0 2px 6px -2px rgb(48 36 32 / .08)",
+        "purpose": "Reposo: tarjetas, chips, búsqueda, sellos sobre foto."
+      },
+      {
+        "name": "sombra-2",
+        "value": "0 2px 4px rgb(48 36 32 / .06), 0 12px 28px -14px rgb(48 36 32 / .32)",
+        "purpose": "Alzada: portada, carrito, banda del panel, hover de tarjetas."
+      },
+      {
+        "name": "halo-accion",
+        "value": "0 6px 16px -8px rgb(156 55 41 / .7)",
+        "purpose": "Botón principal arcilla; desaparece al pulsar."
+      },
+      {
+        "name": "flotante",
+        "value": "0 14px 30px -12px rgb(48 36 32 / .7)",
+        "purpose": "Barra fija del carrito y alerta fija del panel."
+      },
+      {
+        "name": "foco-campo",
+        "value": "0 0 0 4px rgb(156 55 41 / .12)",
+        "purpose": "Halo arcilla de un campo enfocado."
+      },
+      {
+        "name": "anillo-foco",
+        "value": "outline: 3px solid var(--hoja); outline-offset: 3px",
+        "purpose": "Foco de teclado en toda la plataforma (ocre sobre bandas tinta)."
+      }
+    ],
+    "motion": [
+      {
+        "name": "curva",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "Curva única de la plataforma: salidas suaves y largas."
+      },
+      {
+        "name": "ayp-abrir",
+        "value": "1.1s",
+        "purpose": "La foto del retablo se abre desde el centro al cargar la portada."
+      },
+      {
+        "name": "ayp-florecer",
+        "value": "1s",
+        "purpose": "El paso actual del seguimiento florece una vez (escala y giro)."
+      },
+      {
+        "name": "ayp-subir",
+        "value": ".4s–.6s, escalonado .06s",
+        "purpose": "Entrada de tarjetas, diálogos y barra del carrito."
+      },
+      {
+        "name": "hover-tarjeta",
+        "value": ".35s, translateY(-3px)",
+        "purpose": "La tarjeta sube y la foto crece 4 %."
+      },
+      {
+        "name": "reducido",
+        "value": "1ms",
+        "purpose": "Con prefers-reduced-motion todo se reduce a 1 ms."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compacto",
+        "value": "38rem"
+      },
+      {
+        "name": "panel-compacto",
+        "value": "40rem"
+      },
+      {
+        "name": "una-columna",
+        "value": "50rem"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Botón principal",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Acción arcilla en píldora de 48 px, con flecha cuando lleva a otra página.",
+      "html": "<button class=\"ds-btn-principal\">Explorar restaurantes <svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h15m-6-6 6 6-6 6\"/></svg></button>",
+      "css": ".ds-btn-principal { display: inline-flex; align-items: center; gap: .6rem; min-height: 48px; padding: .75rem 1.4rem; border: 1.5px solid transparent; border-radius: 999px; background: var(--arcilla, #d6084c); color: var(--marfil, #f7f5f2); font: 700 1rem/1.2 \"Barlow\", system-ui, sans-serif; box-shadow: 0 6px 16px -8px rgb(156 55 41 / .7); cursor: pointer; transition: transform .25s cubic-bezier(.16,1,.3,1), background .2s, box-shadow .25s; } .ds-btn-principal svg { transition: transform .3s cubic-bezier(.16,1,.3,1); } .ds-btn-principal:hover { background: var(--arcilla-oscura, #a8063c); transform: translateY(-1px); } .ds-btn-principal:hover svg { transform: translateX(3px); } .ds-btn-principal:active { transform: translateY(1px); box-shadow: none; } .ds-btn-principal:focus-visible { outline: 3px solid var(--hoja, #26704f); outline-offset: 3px; }"
+    },
+    {
+      "name": "Botón secundario",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Papel con borde control para acciones de apoyo.",
+      "html": "<button class=\"ds-btn-secundario\">Actualizar estado</button>",
+      "css": ".ds-btn-secundario { min-height: 48px; padding: .75rem 1.4rem; border: 1.5px solid var(--control, #8a8592); border-radius: 999px; background: var(--papel, #ffffff); color: var(--tinta, #1d1b2f); font: 700 1rem/1.2 \"Barlow\", system-ui, sans-serif; cursor: pointer; transition: background .2s; } .ds-btn-secundario:hover { background: var(--hundido, #efedea); } .ds-btn-secundario:focus-visible { outline: 3px solid var(--hoja, #26704f); outline-offset: 3px; }"
+    },
+    {
+      "name": "Búsqueda",
+      "kind": "input",
+      "refersTo": "search",
+      "description": "Píldora papel de 52 px con lupa; en la portada ocupa todo el ancho en el celular.",
+      "html": "<label class=\"ds-busqueda\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" aria-hidden=\"true\"><circle cx=\"10.5\" cy=\"10.5\" r=\"6.5\"/><path d=\"m16 16 5 5\"/></svg><input type=\"search\" aria-label=\"Buscar restaurante\" placeholder=\"Busca un restaurante o un plato\"></label>",
+      "css": ".ds-busqueda { display: flex; align-items: center; gap: .6rem; width: min(100%, 28rem); min-height: 52px; padding: 0 1.1rem; background: var(--papel, #ffffff); border: 1.5px solid transparent; border-radius: 999px; color: var(--pardo, #5e5a66); box-shadow: 0 1px 2px rgb(48 36 32 / .07), 0 2px 6px -2px rgb(48 36 32 / .08); transition: border-color .2s, box-shadow .25s; } .ds-busqueda input { width: 100%; border: 0; background: none; color: var(--tinta, #1d1b2f); padding: .6rem 0; outline: none; font: 500 1rem \"Barlow\", system-ui, sans-serif; } .ds-busqueda input::placeholder { color: var(--pardo, #5e5a66); } .ds-busqueda:focus-within { border-color: var(--arcilla, #d6084c); box-shadow: 0 0 0 4px rgb(156 55 41 / .14); } .ds-busqueda:has(input:focus-visible) { outline: 3px solid var(--hoja, #26704f); outline-offset: 2px; }"
+    },
+    {
+      "name": "Campo",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Campo blanco de 48 px con borde control y foco arcilla.",
+      "html": "<label class=\"ds-campo\">Celular<input type=\"tel\" placeholder=\"9XX XXX XXX\"></label>",
+      "css": ".ds-campo { display: grid; gap: .3rem; font: 700 1rem \"Barlow\", system-ui, sans-serif; color: var(--tinta, #1d1b2f); } .ds-campo input { min-height: 48px; padding: .55rem .8rem; background: #fff; border: 1.5px solid var(--control, #8a8592); border-radius: .6rem; color: var(--tinta, #1d1b2f); font: 400 1rem \"Barlow\", system-ui, sans-serif; caret-color: var(--arcilla, #d6084c); transition: border-color .2s, box-shadow .2s; } .ds-campo input:focus { border-color: var(--arcilla, #d6084c); box-shadow: 0 0 0 4px rgb(156 55 41 / .12); outline: none; } .ds-campo input:focus-visible { outline: 3px solid var(--hoja, #26704f); outline-offset: 2px; }"
+    },
+    {
+      "name": "Chip de categoría",
+      "kind": "chip",
+      "refersTo": "chip-filter",
+      "description": "Filtro en píldora de 48 px con icono en círculo; seleccionado en arcilla.",
+      "html": "<div class=\"ds-chips\"><button class=\"ds-chip\" aria-pressed=\"true\"><span class=\"ds-chip-icono\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" aria-hidden=\"true\"><path d=\"M5 15a7 7 0 0 1 14 0M12 8V6m-2 0h4\"/><path d=\"M2.5 15h19M4 19h16\"/></svg></span>Todos</button><button class=\"ds-chip\" aria-pressed=\"false\"><span class=\"ds-chip-icono\"><svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" aria-hidden=\"true\"><path d=\"M5 15a7 7 0 0 1 14 0M12 8V6m-2 0h4\"/><path d=\"M2.5 15h19M4 19h16\"/></svg></span>Pollería</button></div>",
+      "css": ".ds-chips { display: flex; gap: .55rem; } .ds-chip { display: inline-flex; align-items: center; gap: .45rem; min-height: 48px; padding: .4rem 1.1rem .4rem .5rem; background: var(--papel, #ffffff); border: 1.5px solid var(--borde, #e3e0db); border-radius: 999px; color: var(--tinta, #1d1b2f); font: 700 1rem \"Barlow\", system-ui, sans-serif; box-shadow: 0 1px 2px rgb(48 36 32 / .07), 0 2px 6px -2px rgb(48 36 32 / .08); cursor: pointer; transition: background .2s, border-color .2s, transform .25s cubic-bezier(.16,1,.3,1); } .ds-chip:hover { border-color: var(--control, #8a8592); } .ds-chip:active { transform: scale(.97); } .ds-chip-icono { display: grid; place-items: center; width: 2.1rem; height: 2.1rem; border-radius: 50%; background: var(--hundido, #efedea); color: var(--arcilla, #d6084c); } .ds-chip[aria-pressed=\"true\"] { background: var(--arcilla, #d6084c); border-color: var(--arcilla, #d6084c); color: var(--marfil, #f7f5f2); } .ds-chip[aria-pressed=\"true\"] .ds-chip-icono { background: rgb(255 255 255 / .16); color: var(--marfil, #f7f5f2); } .ds-chip:focus-visible { outline: 3px solid var(--hoja, #26704f); outline-offset: 3px; }"
+    },
+    {
+      "name": "Tarjeta de restaurante",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "La foto manda: sello de estado sobre la foto, nombre condensado, dirección y medios de pago.",
+      "html": "<a class=\"ds-ficha\" href=\"#\"><div class=\"ds-ficha-foto\"><span class=\"ds-sello\">Abierto</span></div><div class=\"ds-ficha-cuerpo\"><div><h3>Pollería Prueba</h3><span class=\"ds-tipo\">Pollería · Sede A1</span><span class=\"ds-dir\"><svg width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z\"/><circle cx=\"12\" cy=\"10\" r=\"2.5\"/></svg>Calle Prueba 100</span><ul class=\"ds-datos\"><li>Efectivo</li><li>Yape</li><li>Plin</li></ul></div><span class=\"ds-ir\"><svg width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 12h15m-6-6 6 6-6 6\"/></svg></span></div></a>",
+      "css": ".ds-ficha { display: flex; flex-direction: column; max-width: 22rem; text-decoration: none; color: var(--tinta, #1d1b2f); border-radius: 1.4rem; background: var(--papel, #ffffff); box-shadow: 0 1px 2px rgb(48 36 32 / .07), 0 2px 6px -2px rgb(48 36 32 / .08); overflow: hidden; font-family: \"Barlow\", system-ui, sans-serif; transition: transform .35s cubic-bezier(.16,1,.3,1), box-shadow .35s; } .ds-ficha:hover { transform: translateY(-3px); box-shadow: 0 2px 4px rgb(48 36 32 / .06), 0 12px 28px -14px rgb(48 36 32 / .32); } .ds-ficha:focus-visible { outline: 3px solid var(--hoja, #26704f); outline-offset: 3px; } .ds-ficha-foto { position: relative; aspect-ratio: 16 / 10; background: var(--ocre-tenue, #feebd3); } .ds-sello { position: absolute; left: .75rem; top: .75rem; display: inline-flex; align-items: center; gap: .35rem; min-height: 1.9rem; padding: 0 .7rem; border-radius: 999px; background: var(--papel, #ffffff); color: var(--hoja, #26704f); font-size: .85rem; font-weight: 700; } .ds-sello::before { content: \"\"; width: .5rem; height: .5rem; border-radius: 50%; background: currentColor; } .ds-ficha-cuerpo { display: flex; justify-content: space-between; align-items: flex-start; gap: .8rem; padding: .95rem 1.1rem 1.1rem; } .ds-ficha-cuerpo > div { display: grid; gap: .3rem; } .ds-ficha h3 { margin: 0; font: 700 1.6rem/1.05 \"Barlow Condensed\", \"Arial Narrow\", sans-serif; } .ds-tipo { color: var(--pardo, #5e5a66); font-size: .85rem; font-weight: 700; } .ds-dir { display: flex; align-items: center; gap: .35rem; color: var(--pardo, #5e5a66); font-size: .95rem; } .ds-datos { display: flex; gap: .35rem; list-style: none; padding: 0; margin: .25rem 0 0; } .ds-datos li { display: inline-flex; align-items: center; min-height: 1.75rem; padding: 0 .6rem; border-radius: 999px; background: var(--hundido, #efedea); font-size: .82rem; font-weight: 700; } .ds-ir { display: flex; align-items: center; justify-content: center; flex: none; width: 2.75rem; height: 2.75rem; border: 1.5px solid var(--borde, #e3e0db); border-radius: 50%; color: var(--arcilla, #d6084c); transition: background .2s, color .2s; } .ds-ficha:hover .ds-ir { background: var(--arcilla, #d6084c); border-color: var(--arcilla, #d6084c); color: var(--marfil, #f7f5f2); }"
+    },
+    {
+      "name": "Chip de estado del pedido",
+      "kind": "chip",
+      "refersTo": "estado-en-curso",
+      "description": "Estado con color, palabra y la flor que abre pétalos según el avance.",
+      "html": "<div class=\"ds-estados\"><span class=\"ds-estado\" data-estado=\"recibido\"><svg viewBox=\"0 0 100 100\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path transform=\"rotate(0 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><path transform=\"rotate(45 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><path transform=\"rotate(90 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><path transform=\"rotate(135 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><path transform=\"rotate(180 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><path transform=\"rotate(225 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><path transform=\"rotate(270 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><path transform=\"rotate(315 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><circle cx=\"50\" cy=\"50\" r=\"8\" fill=\"#F28C1B\"/></svg>recibido</span><span class=\"ds-estado\" data-estado=\"preparacion\"><svg viewBox=\"0 0 100 100\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path transform=\"rotate(0 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><path transform=\"rotate(45 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><path transform=\"rotate(90 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><path transform=\"rotate(135 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><path transform=\"rotate(180 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><path transform=\"rotate(225 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><path transform=\"rotate(270 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><path transform=\"rotate(315 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><circle cx=\"50\" cy=\"50\" r=\"8\" fill=\"#F28C1B\"/></svg>en preparación</span><span class=\"ds-estado\" data-estado=\"listo\"><svg viewBox=\"0 0 100 100\" width=\"16\" height=\"16\" aria-hidden=\"true\"><path transform=\"rotate(0 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><path transform=\"rotate(45 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><path transform=\"rotate(90 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><path transform=\"rotate(135 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><path transform=\"rotate(180 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><path transform=\"rotate(225 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><path transform=\"rotate(270 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><path transform=\"rotate(315 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><circle cx=\"50\" cy=\"50\" r=\"8\" fill=\"#F28C1B\"/></svg>listo</span><span class=\"ds-estado\" data-estado=\"cancelado\"><svg width=\"14\" height=\"14\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linecap=\"round\" aria-hidden=\"true\"><path d=\"M6 6l12 12M18 6 6 18\"/></svg>cancelado</span></div>",
+      "css": ".ds-estados { display: flex; flex-wrap: wrap; gap: .5rem; } .ds-estado { display: inline-flex; align-items: center; gap: .3rem; min-height: 2rem; padding: 0 .75rem; border-radius: 999px; font: 700 1rem \"Barlow\", system-ui, sans-serif; white-space: nowrap; background: var(--ocre-tenue, #feebd3); color: var(--tinta, #1d1b2f); } .ds-estado[data-estado=\"recibido\"] { background: var(--ocre, #f28c1b); } .ds-estado[data-estado=\"listo\"] { background: var(--hoja-tenue, #e3f2ea); color: var(--hoja, #26704f); } .ds-estado[data-estado=\"cancelado\"] { background: var(--arcilla-tenue, #fce4ec); color: var(--arcilla-oscura, #a8063c); }"
+    },
+    {
+      "name": "Pasos del pedido",
+      "kind": "custom",
+      "refersTo": "estado-listo",
+      "description": "Cada paso alcanzado florece en ocre; el actual late una vez; el final actual va en hoja.",
+      "html": "<ol class=\"ds-pasos\"><li data-estado=\"hecho\"><span class=\"ds-flor\"><svg viewBox=\"0 0 100 100\" width=\"24\" height=\"24\" aria-hidden=\"true\"><path transform=\"rotate(0 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><path transform=\"rotate(45 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><path transform=\"rotate(90 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><path transform=\"rotate(135 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><path transform=\"rotate(180 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><path transform=\"rotate(225 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><path transform=\"rotate(270 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><path transform=\"rotate(315 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><circle cx=\"50\" cy=\"50\" r=\"8\" fill=\"#F28C1B\"/></svg></span>Recibido</li><li data-estado=\"actual\"><span class=\"ds-flor\"><svg viewBox=\"0 0 100 100\" width=\"24\" height=\"24\" aria-hidden=\"true\"><path transform=\"rotate(0 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><path transform=\"rotate(45 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><path transform=\"rotate(90 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><path transform=\"rotate(135 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><path transform=\"rotate(180 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><path transform=\"rotate(225 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><path transform=\"rotate(270 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><path transform=\"rotate(315 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><circle cx=\"50\" cy=\"50\" r=\"8\" fill=\"#F28C1B\"/></svg></span>Confirmado</li><li><span class=\"ds-flor\"><svg viewBox=\"0 0 100 100\" width=\"24\" height=\"24\" aria-hidden=\"true\"><path transform=\"rotate(0 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><path transform=\"rotate(45 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><path transform=\"rotate(90 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><path transform=\"rotate(135 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><path transform=\"rotate(180 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><path transform=\"rotate(225 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><path transform=\"rotate(270 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><path transform=\"rotate(315 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><circle cx=\"50\" cy=\"50\" r=\"8\" fill=\"#F28C1B\"/></svg></span>En preparación</li><li><span class=\"ds-flor\"><svg viewBox=\"0 0 100 100\" width=\"24\" height=\"24\" aria-hidden=\"true\"><path transform=\"rotate(0 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><path transform=\"rotate(45 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><path transform=\"rotate(90 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><path transform=\"rotate(135 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><path transform=\"rotate(180 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><path transform=\"rotate(225 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><path transform=\"rotate(270 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><path transform=\"rotate(315 50 50)\" d=\"M50 45C41 34 36 23 43 12c2 5 5 7 7 8 3-2 5-5 7-8 7 12 2 22-7 33Z\" fill=\"currentColor\"/><circle cx=\"50\" cy=\"50\" r=\"8\" fill=\"#F28C1B\"/></svg></span>Listo</li></ol>",
+      "css": ".ds-pasos { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); max-width: 30rem; font-family: \"Barlow\", system-ui, sans-serif; } .ds-pasos li { display: grid; justify-items: center; gap: .4rem; text-align: center; font-size: .82rem; font-weight: 600; color: var(--pardo, #5e5a66); } .ds-flor { display: grid; place-items: center; width: 2.5rem; height: 2.5rem; border-radius: 50%; background: var(--papel, #ffffff); box-shadow: inset 0 0 0 2px var(--borde, #e3e0db); color: var(--borde, #e3e0db); } .ds-pasos li[data-estado=\"hecho\"] .ds-flor { background: var(--ocre-tenue, #feebd3); box-shadow: inset 0 0 0 2px var(--ocre, #f28c1b); color: var(--arcilla, #d6084c); } .ds-pasos li[data-estado=\"actual\"] { color: var(--tinta, #1d1b2f); font-weight: 800; } .ds-pasos li[data-estado=\"actual\"] .ds-flor { background: var(--arcilla, #d6084c); box-shadow: 0 0 0 5px var(--arcilla-tenue, #fce4ec); color: var(--ocre, #f28c1b); animation: ds-florecer 1s cubic-bezier(.16,1,.3,1) both; } @keyframes ds-florecer { 0% { transform: scale(.6) rotate(-40deg); } 60% { transform: scale(1.12) rotate(6deg); } 100% { transform: none; } } @media (prefers-reduced-motion: reduce) { .ds-flor { animation: none !important; } }"
+    },
+    {
+      "name": "Navegación del panel",
+      "kind": "nav",
+      "refersTo": "nav-panel-activa",
+      "description": "Pestañas en una píldora papel; la activa en arcilla.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Vistas\"><button aria-current=\"page\">Pedidos</button><button>Carta</button><button>Atención</button><button>Reportes</button></nav>",
+      "css": ".ds-nav { display: flex; gap: .35rem; padding: .35rem; overflow-x: auto; background: var(--papel, #ffffff); border-radius: 999px; box-shadow: 0 1px 2px rgb(48 36 32 / .07), 0 2px 6px -2px rgb(48 36 32 / .08); } .ds-nav button { flex: none; min-height: 48px; padding: .65rem 1rem; border: 0; border-radius: 999px; background: transparent; color: var(--tinta, #1d1b2f); font: 700 1rem \"Barlow\", system-ui, sans-serif; cursor: pointer; transition: background .2s; } .ds-nav button:hover { background: var(--hundido, #efedea); } .ds-nav button[aria-current] { background: var(--arcilla, #d6084c); color: var(--marfil, #f7f5f2); } .ds-nav button:focus-visible { outline: 3px solid var(--hoja, #26704f); outline-offset: 3px; }"
+    },
+    {
+      "name": "Barra del carrito",
+      "kind": "custom",
+      "refersTo": "barra-carrito",
+      "description": "Píldora tinta fija al pie en el celular, con la cuenta en ocre y la acción en arcilla.",
+      "html": "<a class=\"ds-barra\" href=\"#\"><span class=\"ds-cuenta\">2</span>S/ 48.00<span class=\"ds-ir-carrito\">Ver carrito</span></a>",
+      "css": ".ds-barra { display: flex; align-items: center; gap: .75rem; max-width: 24rem; min-height: 56px; padding: .5rem .6rem .5rem 1.1rem; border-radius: 999px; background: var(--tinta, #1d1b2f); color: var(--marfil, #f7f5f2); text-decoration: none; font: 700 1rem \"Barlow\", system-ui, sans-serif; font-variant-numeric: tabular-nums; box-shadow: 0 14px 30px -12px rgb(48 36 32 / .7); } .ds-cuenta { display: grid; place-items: center; min-width: 1.9rem; height: 1.9rem; padding: 0 .4rem; border-radius: 999px; background: var(--ocre, #f28c1b); color: var(--tinta, #1d1b2f); font-size: .9rem; } .ds-ir-carrito { margin-left: auto; display: inline-flex; align-items: center; min-height: 44px; padding: 0 1rem; border-radius: 999px; background: var(--arcilla, #d6084c); } .ds-barra:hover .ds-ir-carrito { background: var(--arcilla-oscura, #a8063c); } .ds-barra:focus-visible { outline: 3px solid var(--ocre, #f28c1b); outline-offset: 3px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "El retablo de la plaza",
+    "overview": "AYP Huamanga es una app de pedidos al nivel de las grandes, pero se reconoce como de Huamanga. La comida del comercio manda en fotos grandes y la plataforma la enmarca como un retablo ayacuchano: un campo de arcilla, un arco ocre, una flor de ocho pétalos. Los colores son los engobes de la cerámica de Quinua (marfil, tinta, arcilla, ocre, hoja y pardo) y los titulares tienen la voz condensada de los letreros pintados del mercado.\n\nLa densidad es de app de compra en el celular: una columna a 360–412 px, tarjetas cálidas fáciles de recorrer con el pulgar, controles de 48 px y una barra fija del carrito al pie. De Uber Eats, PedidosYa y Rappi se toman solo patrones de uso (búsqueda destacada, chips de categoría, tarjeta con foto y sello de estado, barra del carrito, pasos de seguimiento), nunca su marca. Los paneles de gestión, aliado y administración usan el mismo sistema con prioridad de lectura durante el turno: banda tinta, tarjetas claras, estados con color y palabra.\n\nEl fundador rechazó la interfaz anterior por genérica: tarjetas grises con un acento suelto. Este sistema existe para que eso no vuelva. Cada web de comercio conserva su propio diseño; el sistema de la plataforma la enmarca, no la reemplaza.",
+    "keyCharacteristics": [
+      "Fondo marfil, tarjetas papel con sombra cálida y suave, nunca gris neutro.",
+      "Arcilla para la acción y la portada de la vitrina; tinta para bandas de cabecera; ocre escaso; hoja solo para abierto y listo.",
+      "Barlow Condensed 700 en titulares y nombres; Barlow 400–700 en la interfaz. Fuentes locales con licencia OFL.",
+      "Todo control táctil en píldora y de 48 px como mínimo.",
+      "La flor del retablo de ocho pétalos es el marcador de estado."
+    ],
+    "rules": [
+      {
+        "name": "The Ocre Escaso Rule",
+        "body": "El ocre marca: el centro de la flor, lo destacado y los avisos. No es fondo de portada ni de superficies grandes, y nunca es texto sobre marfil o papel.",
+        "section": "colors"
+      },
+      {
+        "name": "The Hoja Es Listo Rule",
+        "body": "El verde hoja significa abierto, listo, confirmado o foco. Un pedido que solo avanza va en ocre; uno que falló va en arcilla.",
+        "section": "colors"
+      },
+      {
+        "name": "The Color Con Palabra Rule",
+        "body": "Ningún estado se comunica solo con color: cada sello, chip o paso lleva su palabra, y en los estados del pedido también la flor o una cruz dibujada.",
+        "section": "colors"
+      },
+      {
+        "name": "The Letrero Rule",
+        "body": "La condensada es solo para h1, h2, nombres de restaurante, la marca y cifras grandes. Botones, campos, precios y texto corrido van en Barlow.",
+        "section": "typography"
+      },
+      {
+        "name": "The Ocre Grande Rule",
+        "body": "Ocre sobre arcilla da 3,7:1: solo vale como texto grande en negrita 700 y nunca por debajo de 20 px, como «hoy?» en la portada.",
+        "section": "typography"
+      },
+      {
+        "name": "The Cifra Tabular Rule",
+        "body": "Precios, totales, cantidades y referencias de pedido usan cifras tabulares; los importes se escriben `S/ 40.00`.",
+        "section": "typography"
+      },
+      {
+        "name": "The Pulgar Rule",
+        "body": "Todo control táctil principal mide 48 px de lado como mínimo; la barra del carrito, 56 px. A 360 y 412 px, con el texto al 200 %, nada desborda en horizontal.",
+        "section": "layout"
+      },
+      {
+        "name": "The Sombra Cálida Rule",
+        "body": "Toda sombra está teñida de tinta o arcilla, es suave y cae hacia abajo. Nada de sombras grises neutras ni desplazamientos duros.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** usar los tokens de `src/app/base.css` (o `movil/lib/tema.dart`) y no escribir valores hexadecimales nuevos en los componentes.",
+      "**Do** dejar que la foto del plato o del comercio sea lo más grande de cada tarjeta y de cada página de comercio.",
+      "**Do** acompañar cada estado de su palabra: «Abierto», «Cerrado ahora», «Listo para recoger», «recibido».",
+      "**Do** dar a todo control táctil 48 px de lado y foco visible con el anillo hoja de 3 px (ocre sobre tinta).",
+      "**Do** medir cada par de color nuevo: 4,5:1 para texto, 3:1 para iconos y bordes de control.",
+      "**Do** usar la flor del retablo para marcar estado, avance, vacío o marca, y el arco con dos flores solo en la portada de la vitrina.",
+      "**Do** respetar `prefers-reduced-motion`: las entradas, el florecimiento y la apertura del retablo se reducen a 1 ms.",
+      "**Do** dejar que cada web de comercio use su propio diseño, manteniendo reconocibles el punto de recojo, el total y la acción de confirmar."
+    ],
+    "donts": [
+      "**Don't** volver a la pantalla genérica: tarjetas grises con un único acento suelto.",
+      "**Don't** usar ocre como campo de portada o fondo grande, ni como texto sobre marfil o papel.",
+      "**Don't** usar hoja para estados que solo avanzan; hoja es abierto, listo, confirmado o foco.",
+      "**Don't** marcar estados con signos Unicode (○ ◉ ◐ ✓ ×) ni con color solo.",
+      "**Don't** dejar la flor suelta junto a títulos o listas como adorno.",
+      "**Don't** poner rótulos decorativos encima de los titulares; un rótulo solo nombra un dato, como «Referencia del pedido».",
+      "**Don't** cargar fuentes, mapas o imágenes desde servidores externos; las fuentes son Barlow y Barlow Condensed locales.",
+      "**Don't** usar sombras grises neutras o desplazadas en duro.",
+      "**Don't** tomar la marca, colores o ilustraciones de Uber Eats, PedidosYa o Rappi; solo sus patrones de uso.",
+      "**Don't** imponer la paleta de la plataforma a las webs propias de los comercios (brasas, pizzas)."
+    ]
+  }
+}

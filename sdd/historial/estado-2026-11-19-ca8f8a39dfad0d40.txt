@@ -1,0 +1,66 @@
+# Estado del proyecto AYP Huamanga
+
+**Corte del 19 de noviembre de 2026, hora de Lima.** La instalación local permite comprar para recojo o delivery en dos webs de marca y en la vitrina. El comercio prepara el pedido, el aliado de ensayo despacha y el dueño cierra las contraentregas. La caja propia y la evaluación por corredor tienen herramientas locales. [Abrir la vitrina](http://127.0.0.1:3000/) · [Probar el turno completo](README.md) · [Resultados de operación](sdd/evaluacion/acta-operacion-local.md)
+
+## Desde dónde retomar
+
+| Frente | Situación al cierre | Próxima acción y responsable |
+| --- | --- | --- |
+| Desarrollo de la 001 | Webs, QR, carrito, seguimiento, panel y comisiones funcionan en local. Se verificaron pagos ficticios de S/ 40 por cada canal, S/ 80 en caja y S/ 1,60 de comisión total. Las pruebas también cubren el cambio de diseño, los permisos y los reintentos sin duplicar pedidos. | **T007 y T012 · Implementador y persona evaluadora.** En un teléfono, escanear el QR y hacer un pedido con lector de pantalla. Registrar lo que se oye al cambiar cantidades, confirmar y encontrar la referencia y el estado. Completar los tiempos de asistencia con un turno observado. [Acta por escenario](sdd/evaluacion/acta-001-local.md) · [Tareas](specs/001-pedido-con-recojo/tasks.md) |
+| Validación con comercios | El plan de campo y el registro están preparados. Las observaciones y los cobros reales siguen pendientes. | El fundador prepara la visita a un restaurante del corredor, usando el [guion y el registro](sdd/investigacion/plan-de-campo.md). |
+| Caja del fundador | El registro admite altas, mensualidades, renovaciones, webs, soporte, comisiones y retenciones cobradas. Descuenta costos y retiros y conserva reversiones. La meta personal sigue en S/ 3.999 por mes. | El fundador concilia los comprobantes efectivos y confirma sus meses de cobertura personal. [Caja por periodo](sdd/operacion/caja-de-la-plataforma.md) |
+| Despacho y liquidación | Desde ambos canales se cotizan las franjas de la sede, se guarda el domicilio y se confirma un pedido con viaje único. El aliado tiene su propio portal. El dueño puede rendir, ajustar y cerrar cada fecha por sede. Se probó el alta y la pausa de otro operador sin interrumpir los viajes en curso. | El fundador y el futuro operador acuerdan zona, franja, capacidad, custodia, incidencias y fecha del primer cierre real. [Despacho](specs/002-despacho-local/spec.md) · [Liquidación](specs/003-liquidacion-local/spec.md) · [Ficha del aliado](sdd/investigacion/preparacion-del-delivery.md) |
+| Compra móvil | La vitrina web incluye instalación y recuperación tras desconexión en Chromium. El cliente Flutter incorpora recojo y delivery sobre la misma API. El QR y su página respondieron desde un emulador Android 17. | El implementador compila y prueba el cliente Flutter con su SDK. iOS requiere macOS con Xcode. El evaluador contrasta el uso de lector de pantalla en teléfono. [Cliente móvil](movil/README.md) · [Expediente 004](specs/004-compradores-movil/spec.md) |
+| Operación y expansión | Se restauraron pedidos, viaje, liquidación y caja en una base independiente. El informe del corredor mide actividad y explicita qué observaciones faltan para evaluar puntualidad, cupos y renovaciones. | El fundador completa un periodo de campo con su comercio y su aliado cuando autorice el piloto. La publicación, la primera liquidación real y la expansión siguen abiertas. [Recuperación](sdd/operacion/publicacion-y-soporte.md) · [Evaluación del corredor](sdd/operacion/evaluar-corredor.md) |
+
+**Versión comprobada.** La compilación local `RI0mhXTizHnRSh83_vBKC` pasó 47 de 47 pruebas. Se conservan la [salida de la suite](.ayp-local/evidencia-operacion/validacion-final.txt), la [constancia de una entrega](.ayp-local/evidencia-operacion/003-constancia.json) y el [acta con los límites de validación](sdd/evaluacion/acta-operacion-local.md). El siguiente recorrido de aceptación requiere un teléfono y una persona que use lector de pantalla.
+
+## Avance de implementación
+
+Este cuadro se calcula a partir de las casillas de cada archivo de tareas. La primera casilla abierta indica el orden del plan. Los escenarios de aceptación y los hitos comerciales se comprueban por separado.
+
+<!-- sdd:progreso-inicio -->
+| Entrega | Tareas completadas | IDs completados | Primera abierta |
+| --- | --- | --- | --- |
+| [001-pedido-con-recojo](specs/001-pedido-con-recojo/tasks.md) | 10 de 12 | T001, T002, T003, T004, T005, T006, T008, T009, T010, T011 | T007 |
+| [002-despacho-local](specs/002-despacho-local/tasks.md) | 6 de 7 | T001, T002, T003, T004, T006, T007 | T005 |
+| [003-liquidacion-local](specs/003-liquidacion-local/tasks.md) | 3 de 4 | T001, T002, T003 | T004 |
+| [004-compradores-movil](specs/004-compradores-movil/tasks.md) | 2 de 3 | T001, T002 | T003 |
+| [005-caja-plataforma](specs/005-caja-plataforma/tasks.md) | 4 de 4 | T001, T002, T003, T004 | Todas cerradas |
+<!-- sdd:progreso-fin -->
+
+## Decisiones que conviene recordar al retomar
+
+- **Una plataforma para varios negocios.** Cada local puede rediseñar su web. La vitrina comparte la identidad ayacuchana y el panel comprueba los permisos por comercio y sede. [Alta por comercio](10_Implementacion_por_Negocio.md) · [Guía visual](sdd/diseno/guia-visual-ayacucho.md)
+- **El origen se conserva.** El QR de la web propia sigue siendo directo aunque la compra continúe en la app. La comisión de venta directa es 0%. En marketplace se aplica la tasa acordada cuando se completa el pedido. [Modelo de negocio vigente](09_Modelo_de_Negocio_Huamanga.md)
+- **La salida se decide por evidencia.** El piloto de recojo, el reparto con aliado, la conciliación, las tiendas móviles y la expansión tienen responsables y condiciones de salida en la [ruta hasta operación](sdd/ruta-hasta-operacion.md). El presupuesto previsto y las tasas de ejemplo no son ventas, gastos ni acuerdos realizados.
+
+## Bitácora de relevo
+
+Conservar los cortes anteriores. Añadir una fila cuando cambie una decisión, termine una tarea, aparezca un impedimento o se ejecute una prueba que cambie el siguiente paso.
+
+| Fecha (Lima) | Cambio y evidencia | Qué queda y quién continúa |
+| --- | --- | --- |
+| 19 nov 2026 | Se consolidó el modelo con dos canales, identidad visual ayacuchana y socio de reparto. La 001 tiene requisitos, plan, tareas y casos trazables. [Expediente 001](specs/001-pedido-con-recojo/spec.md) | Implementador inicia el entorno local. Fundador prepara la validación de campo. |
+| 19 nov 2026 | Se organizó el expediente hasta operación y se fijó este archivo como punto de relevo. El fundador indicó trabajo exclusivamente local. [Ruta](sdd/ruta-hasta-operacion.md) | Mantener los archivos de trabajo y las evidencias en la carpeta del proyecto. La publicación o una copia externa requieren una instrucción posterior del fundador. |
+| 19 nov 2026 | **T001 cerrada.** Instalación reproducida desde la caché local, comprobación de tipos y compilación correctas. La ruta de salud devolvió HTTP 200 con la base disponible, 503 al detenerla y 200 al reanudarla. Se documentó la decisión de sesiones del personal. [Evidencia técnica](sdd/desarrollo-local.md) | Implementador retoma en T002. Usar los datos de Pollería Prueba y Pizzería Prueba de la [ficha de aceptación](specs/001-pedido-con-recojo/aceptacion.md). La prueba móvil con comprador y los pedidos reales corresponden a etapas posteriores. |
+| 19 nov 2026 | Las webs, la vitrina y el panel superaron el turno de recojo local. Un lector óptico decodificó el PNG del QR y el navegador móvil simulado llegó a la sede A1. Se verificaron contraste, texto ampliado y nombres accesibles. [Acta y pruebas](sdd/evaluacion/acta-001-local.md) | Implementador y evaluador retoman en T007 y T012 con teléfono y lector de pantalla. El fundador registra tiempo de soporte y señales reales del piloto cuando autorice el trabajo de campo. |
+| 19 nov 2026 | Se ensayó reparto y liquidación con dinero ficticio. Se escribió el cliente Flutter de compradores y se verificó su contrato HTTP contra la misma plataforma. [Laboratorio](sdd/investigacion/ensayo-tecnico-reparto.md) · [Cliente móvil](movil/README.md) | Falta acordar la operación real y validar el código móvil en Android e iOS. |
+| 19 nov 2026 | La compilación local `feMCF38t4vqdF3YgDDGl3` incluye cuatro migraciones. Se restauró una copia ficticia en otra base y se comprobaron cuatro imágenes, los permisos, cinco eventos de un pedido y su comisión de S/ 1,60. La recuperación con validaciones tomó 1,24 segundos con estos datos de muestra. [Ensayo de recuperación](sdd/operacion/publicacion-y-soporte.md) · [Registro de pruebas](.ayp-local/evidencia-001/verificacion.txt) | Reanudar con la evaluación asistida de recojo. Para repetir el cierre técnico, usar la [guía local](sdd/desarrollo-local.md). |
+| 19 nov 2026 | El reparto y el cierre se integraron a las compras normales de las dos webs y de la vitrina. Se comprobó un total ficticio de S/ 49 con S/ 38,40 para el comercio, S/ 8 para el aliado y S/ 2,60 para AYP. El flujo directo conserva comisión de captación cero. [Acta del corte local](sdd/evaluacion/acta-operacion-local.md) | La preparación técnica continúa desde los casos abiertos por entrega. Los responsables del piloto deben acordar las condiciones efectivas. |
+| 19 nov 2026 | Se incorporaron el registro de caja del fundador, la evaluación por corredor y la recuperación de la vitrina instalable tras una desconexión. Se documentó la diferencia entre ensayos, efectivo recibido y evidencia de expansión. | El implementador retoma en [validación móvil](specs/004-compradores-movil/tasks.md). El fundador usa la [ruta de operación](sdd/ruta-hasta-operacion.md) para registrar la primera evidencia comercial. |
+
+## Cómo mantenerlo al día
+
+1. **Al empezar una sesión**, leer «Desde dónde retomar», la última fila de la bitácora y el documento de la tarea activa. El [índice de la carpeta](README.md) identifica los documentos vigentes y los antecedentes.
+2. **Al terminar o interrumpir una tarea**, guardar la evidencia en su documento de origen. Marcar la casilla únicamente cuando se cumpla su criterio. Si fue parcial, anotar el último paso que funcionó, el fallo concreto y la acción para reanudarlo.
+3. **En el mismo corte**, actualizar la fecha, la fila del frente afectado y la bitácora con el responsable y la próxima acción. El implementador actualiza el desarrollo. El fundador registra decisiones comerciales y de publicación. Usar referencias locales y datos ficticios o anonimizados.
+4. **Recalcular y verificar**, desde la raíz en PowerShell. El primer comando actualiza el cuadro generado y guarda una copia de lectura del estado en `sdd/historial/`. El segundo comprueba que el cuadro coincide con las casillas. El tercero revisa la trazabilidad de la función activa.
+
+```powershell
+pwsh -NoProfile -File ./sdd/actualizar-estado.ps1 -GuardarCorte
+pwsh -NoProfile -File ./sdd/actualizar-estado.ps1 -Comprobar
+pwsh -NoProfile -File ./sdd/verificar.ps1
+```
+
+Para consultar un corte anterior, abrir el archivo de texto de la fecha correspondiente en `sdd/historial/`. Para retomar tras una interrupción, comparar ese corte con las casillas y las evidencias actuales y registrar el nuevo punto de partida en este documento.

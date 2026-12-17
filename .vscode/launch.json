@@ -1,0 +1,92 @@
+{
+  // Qatu Food · todos los modos de uso. Antes de lanzar, abrir la plataforma local en http://127.0.0.1:3000
+  // (tarea «AYP · plataforma local (puerto 3000)» o scripts/servicio-local.ps1) con QATU_DEMO=1 y QATU_CORS_LOCAL=1 en .env.local.
+  // Cada modo web abre Edge en tamaño de teléfono con su propio perfil (en .ayp-local/perfiles), así se puede tener a la vez
+  // al cliente, al restaurante y al repartidor con sesión iniciada. «/demo» entra a cada rol ficticio con un clic.
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Qatu Food · demo de todos los modos",
+      "type": "msedge", "request": "launch", "url": "http://127.0.0.1:3000/demo",
+      "runtimeArgs": ["--window-size=1280,900"], "userDataDir": "${workspaceFolder}/.ayp-local/perfiles/demo"
+    },
+    {
+      "name": "Qatu Food · cliente (web, teléfono)",
+      "type": "msedge", "request": "launch", "url": "http://127.0.0.1:3000/",
+      "runtimeArgs": ["--window-size=430,960"], "userDataDir": "${workspaceFolder}/.ayp-local/perfiles/cliente"
+    },
+    {
+      "name": "Qatu Food · Envíos (web, teléfono)",
+      "type": "msedge", "request": "launch", "url": "http://127.0.0.1:3000/envios",
+      "runtimeArgs": ["--window-size=430,960"], "userDataDir": "${workspaceFolder}/.ayp-local/perfiles/cliente"
+    },
+    {
+      "name": "Qatu Food Socios · restaurante (teléfono)",
+      "type": "msedge", "request": "launch", "url": "http://127.0.0.1:3000/gestion",
+      "runtimeArgs": ["--window-size=430,960"], "userDataDir": "${workspaceFolder}/.ayp-local/perfiles/socios"
+    },
+    {
+      "name": "Qatu Food Socios · cocina (tablet)",
+      "type": "msedge", "request": "launch", "url": "http://127.0.0.1:3000/gestion",
+      "runtimeArgs": ["--window-size=1280,800"], "userDataDir": "${workspaceFolder}/.ayp-local/perfiles/cocina"
+    },
+    {
+      "name": "Qatu Food Repartidor (teléfono)",
+      "type": "msedge", "request": "launch", "url": "http://127.0.0.1:3000/aliado",
+      "runtimeArgs": ["--window-size=430,960"], "userDataDir": "${workspaceFolder}/.ayp-local/perfiles/repartidor"
+    },
+    {
+      "name": "Qatu Food · administración",
+      "type": "msedge", "request": "launch", "url": "http://127.0.0.1:3000/admin",
+      "runtimeArgs": ["--window-size=1280,900"], "userDataDir": "${workspaceFolder}/.ayp-local/perfiles/admin"
+    },
+    {
+      "name": "Qatu Food · web propia del comercio",
+      "type": "msedge", "request": "launch", "url": "http://127.0.0.1:3000/r/polleria?sede=A1",
+      "runtimeArgs": ["--window-size=430,960"], "userDataDir": "${workspaceFolder}/.ayp-local/perfiles/cliente"
+    },
+    {
+      "name": "Qatu Food · app móvil (web)",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "movil",
+      "program": "lib/main.dart",
+      "deviceId": "edge",
+      "args": ["--web-port", "5050", "--web-hostname", "localhost", "--no-web-resources-cdn", "--dart-define=QATU_API=http://127.0.0.1:3000"]
+    },
+    {
+      "name": "Qatu Food · app móvil (Chrome)",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "movil",
+      "program": "lib/main.dart",
+      "deviceId": "chrome",
+      "args": ["--web-port", "5050", "--web-hostname", "localhost", "--no-web-resources-cdn", "--dart-define=QATU_API=http://127.0.0.1:3000"]
+    },
+    {
+      "name": "Qatu Food · app móvil (Windows, requiere Visual Studio C++)",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "movil",
+      "program": "lib/main.dart",
+      "deviceId": "windows",
+      "args": ["--dart-define=QATU_API=http://127.0.0.1:3000"]
+    },
+    {
+      "name": "Qatu Food · app móvil (emulador o teléfono Android)",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "movil",
+      "program": "lib/main.dart",
+      "args": ["--dart-define=QATU_API=http://127.0.0.1:3000"],
+      "preLaunchTask": "AYP · adb reverse 3000"
+    }
+  ],
+  "compounds": [
+    {
+      "name": "Qatu Food · todos los modos a la vez",
+      "configurations": ["Qatu Food · cliente (web, teléfono)", "Qatu Food Socios · restaurante (teléfono)", "Qatu Food Repartidor (teléfono)", "Qatu Food · administración"],
+      "stopAll": true
+    }
+  ]
+}

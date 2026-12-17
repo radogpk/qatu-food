@@ -1,0 +1,40 @@
+/* 027 · Envíos punto a punto. Usa los tokens de publico.css. */
+.qf-envios { padding-bottom: 3rem; }
+.qf-envios h1 { margin-bottom: .2rem; }
+.qf-envios-lema { color: var(--pardo); margin: 0 0 1rem; max-width: 60ch; }
+.qf-envios-form { display: grid; gap: 1rem; max-width: 40rem; }
+.qf-envios-form fieldset { min-width: 0; }
+.qf-bloque { border: 0; background: var(--papel); border-radius: var(--radio-m); padding: .6rem .9rem .9rem; box-shadow: var(--sombra-1); }
+.qf-bloque legend, .qf-envios-form legend { font-weight: 800; padding: 0 .3rem; }
+.qf-provisional { margin: 0; padding: .75rem .9rem; border-radius: var(--radio-m); background: color-mix(in srgb, var(--ocre) 30%, var(--papel)); color: var(--tinta); }
+.qf-alterna { display: flex; gap: .4rem; }
+.qf-alterna button { flex: 1; min-height: 44px; border-radius: 999px; border: 1.5px solid var(--control); background: var(--papel); color: var(--tinta); font-weight: 700; }
+.qf-alterna button[aria-pressed="true"] { background: var(--tinta); border-color: var(--tinta); color: var(--papel); }
+.qf-origen { fill: var(--hoja); stroke: #fff; stroke-width: 2; }
+.qf-tamanos { display: grid; gap: .5rem; grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); }
+.ayp-formulario .qf-opcion { display: flex; gap: .6rem; align-items: flex-start; margin: 0; padding: .7rem .8rem; border: 1.5px solid var(--control); border-radius: var(--radio-s); font-weight: 500; cursor: pointer; }
+.ayp-formulario .qf-opcion:has(input:checked) { border-color: var(--arcilla); background: color-mix(in srgb, var(--arcilla) 7%, var(--papel)); }
+.ayp-formulario .qf-opcion input { width: 1.15rem; min-height: 0; height: 1.15rem; margin-top: .15rem; accent-color: var(--arcilla); flex: none; }
+.qf-opcion span { display: grid; gap: .1rem; }
+.qf-opcion small { color: var(--pardo); font-size: .82rem; }
+.qf-prohibidos { margin: .6rem 0; }
+.qf-prohibidos summary { font-weight: 700; cursor: pointer; }
+.qf-prohibidos ul { margin: .4rem 0 0; padding-left: 1.2rem; color: var(--pardo); font-size: .92rem; }
+.ayp-formulario .qf-check { display: flex; gap: .6rem; align-items: flex-start; font-weight: 500; }
+.ayp-formulario .qf-check input { width: 1.2rem; min-height: 0; height: 1.2rem; flex: none; margin-top: .15rem; accent-color: var(--arcilla); }
+.qf-pasos { display: grid; grid-template-columns: repeat(4, 1fr); gap: .3rem; list-style: none; padding: 0; margin: 1rem 0; }
+.qf-pasos li { text-align: center; font-size: .82rem; color: var(--pardo); padding-top: .55rem; border-top: 4px solid var(--control); }
+.qf-pasos li[data-hecho="true"] { color: var(--tinta); font-weight: 700; border-color: var(--hoja); }
+.qf-bloque > legend { float: left; width: 100%; padding: .2rem 0 0; margin-bottom: .1rem; }
+.qf-bloque > legend + * { clear: both; }
+.qf-barrio { font-size: 9.5px; fill: #8a8592; font-weight: 600; }
+.qf-calle { stroke: #dcd8d2; stroke-width: 6; stroke-linecap: round; fill: none; }
+
+/* Recargo por tamaño sin cortes y etiquetas del croquis legibles sobre las calles. */
+.qf-opcion .qf-recargo { display: inline; white-space: nowrap; font-weight: 500; color: var(--pardo); }
+.qf-halo { paint-order: stroke; stroke: #faf5ec; stroke-width: 4px; stroke-linejoin: round; font-weight: 700; }
+.qf-barrios { display: grid; gap: 0 .6rem; grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); }
+.qf-barrios label { min-width: 0; }
+.qf-barrios select { width: 100%; min-width: 0; min-height: 48px; background: #fff; border: 1.5px solid var(--control); border-radius: var(--radio-s); padding: .55rem .6rem; color: var(--tinta); text-overflow: ellipsis; }
+.qf-barrios select:focus { border-color: var(--arcilla); box-shadow: 0 0 0 4px rgb(214 8 76 / .12); outline: none; }
+.qf-barrios select:focus-visible { outline: 3px solid var(--hoja); outline-offset: 2px; }

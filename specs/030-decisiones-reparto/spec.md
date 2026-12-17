@@ -1,0 +1,13 @@
+# 030 · Decisiones de reparto según las grandes apps
+
+El fundador delegó tres decisiones de 029 («Para esas decisiones analiza los grandes y tomemos las mejores opciones»). Se adoptó la práctica común de Uber Eats, DiDi Food, Rappi y PedidosYa.
+
+## Requisitos
+
+- FR-01 — Soltar un viaje. El repartidor puede soltar un viaje o Envío aceptado solo antes de recogerlo, con un motivo de una lista cerrada (vehículo averiado, accidente, demora en el local u otro con detalle). El pedido no se cancela: vuelve a la asignación automática con prioridad sobre lo nuevo, nunca se le vuelve a ofrecer a quien lo soltó y se avisa al local. No cobra nada de ese viaje. Después del recojo el repartidor no puede soltarlo ni cancelarlo; solo el despachador lo reasigna, registrando la incidencia con motivo y decidiendo quién cobra el viaje (el que lo recogió o el que lo entrega).
+- FR-02 — Tasas y alertas. El despachador ve por repartidor la tasa de aceptación y la de soltados (7 días) y los soltados del día. Si alguien llega al umbral configurable (3 por defecto), alerta al despachador. Sin castigos automáticos.
+- FR-03 — Saldo y tope de efectivo. El efectivo en mano de cada repartidor es lo cobrado en efectivo menos la ganancia que retiene menos lo ya rendido. Con un tope por operador (S/ 300 por defecto; configurable o sin tope), quien llega al tope no recibe ofertas en efectivo hasta rendir; sí las pagadas con Yape o Plin.
+- FR-04 — Horario sin efectivo. El operador puede fijar un horario nocturno sin efectivo (hora de Lima, puede cruzar la medianoche). En ese horario el pedido con delivery, la venta externa y el Envío con ese operador se pagan con Yape o Plin.
+- FR-05 — Liquidación del operador. La rendición de cada repartidor entra en la liquidación del operador: suma lo rendido, lo cruza con lo que corresponde a los comercios (pedidos en efectivo, como en 003), a la plataforma (su parte de Envíos en efectivo) y al operador, muestra diferencias por repartidor y emite una constancia con huella.
+- FR-06 — Avisos push. Oferta de viaje al repartidor (urgente, con la vida de la oferta), pedido nuevo y viaje soltado al local, y estado del pedido al comprador. Proveedor intercambiable: simulado por defecto; Web Push estándar (RFC 8291/8292, claves VAPID del equipo); FCM preparado en el servidor y en la app Flutter. Sin nombre, teléfono ni dirección en los textos. Respeta el permiso del navegador y lo que cada persona elige recibir. Los servicios de avisos externos (Google, Microsoft, Mozilla, Apple) quedan retenidos hasta una autorización expresa del fundador.
+- FR-07 — Plazo y ciclo. Un ciclo de fondo cada 3 s vence las ofertas sin respuesta y envía los avisos; el plazo de cada oferta sigue siendo el del operador (60 s por defecto).

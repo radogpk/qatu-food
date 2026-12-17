@@ -1,0 +1,11 @@
+# Plan técnico de avisos de pedidos nuevos
+
+**Sondeo ligero en lugar de SSE.** La aplicación corre en un solo proceso Next.js local y el panel ya consultaba pedidos cada 15 s en primer plano. Un `GET` pequeño cada 8 s (incluso en segundo plano, donde el navegador puede espaciarlo hasta 1 por minuto) es suficiente para un turno de restaurante, no mantiene conexiones abiertas y no requiere `LISTEN/NOTIFY`. La detección no depende de marcas de tiempo: el cliente compara el conjunto de referencias pendientes con el de la consulta anterior, por lo que un pedido confirmado en una transacción lenta no se pierde.
+
+- `src/gestion/avisos.ts` (servidor): `avisosGestion(personal)` filtra por `personal.sede` y por rol (`recibido` para gestión, `confirmado` para cocina) y proyecta solo datos operativos. Se expone en `src/app/api/v1/gestion/[...ruta]/route.ts` como `GET avisos`.
+- `src/avisos/novedades.ts` (lógica pura, probada en integración): `detectarNuevas`, `tituloConContador`, `celularPeruano` y `enlaceWhatsApp`.
+- `src/avisos/cliente.tsx` (navegador): `useAvisos` (sondeo, novedades, contador en el título, sonido con Web Audio y preferencia en `localStorage`), `notificar` (constructor `Notification` y, si el navegador lo exige como en Android, `ServiceWorkerRegistration.showNotification`) y el componente `ControlesAvisos` (activar notificaciones y silenciar sonido).
+- `public/avisos-sw.js`: trabajador mínimo registrado con alcance `/gestion`, `/aliado` o `/seguimiento` que solo maneja `notificationclick` para enfocar o abrir la página. No intercepta peticiones ni guarda datos.
+- `src/app/gestion/panel.tsx`, `src/app/aliado/portal.tsx` y `src/compra/seguimiento.tsx` integran los avisos; `TarjetaPedido` añade el enlace `wa.me`.
+
+**Límites conocidos.** Las notificaciones del navegador y los trabajadores de servicio solo funcionan en contexto seguro (`localhost`/`127.0.0.1` o HTTPS). En el modo LAN por IP (`-RedLocal`) siguen funcionando el aviso visible, el sonido y el contador del título, pero no la notificación del sistema. Un navegador cerrado no recibe avisos; las notificaciones push con servidor quedan fuera de esta versión local. [Especificación](spec.md) · [Escenarios](aceptacion.md)

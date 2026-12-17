@@ -1,0 +1,17 @@
+{
+  "id": "/aliado",
+  "name": "Qatu Food Repartidor",
+  "short_name": "Repartidor",
+  "lang": "es-PE",
+  "description": "Turno, viajes, Envíos y ganancias del día para repartidores de Qatu Food.",
+  "start_url": "/aliado",
+  "scope": "/aliado",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#faf5ec",
+  "theme_color": "#f28c1b",
+  "icons": [
+    { "src": "/marca/qatu-repartidor-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/marca/qatu-repartidor-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

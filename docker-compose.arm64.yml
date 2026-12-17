@@ -1,0 +1,7 @@
+services:
+  app1:
+    image: ayp-app1:arm64
+    platform: linux/arm64
+  app2:
+    image: ayp-app1:arm64
+    platform: linux/arm64
